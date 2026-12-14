@@ -175736,6 +175736,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "4cc6c2be-1d5b-4c34-acf7-3dc90297daca",
+      "createdAt": "2026-12-14T02:25:59.679560Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "motion sickness",
+        "startOffset": 31,
+        "endOffset": 46,
+        "cueIndex": 46,
+        "cueStart": 130.864,
+        "cueEnd": 134.367,
+        "cueText": "The long hours in the car, the motion sickness, the smell..."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 134.69,
+        "bottomCueIndex": 46,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "motion sickness",
+      "context": {
+        "bottom": [
+          {
+            "index": 36,
+            "start": 101.101,
+            "end": 102.836,
+            "text": "Drank nothing but Tantrum."
+          },
+          {
+            "index": 37,
+            "start": 102.869,
+            "end": 104.705,
+            "text": "OLDER TED: Ah, Tantrum."
+          },
+          {
+            "index": 38,
+            "start": 104.738,
+            "end": 107.674,
+            "text": "Tantrum was a soft drink with the highest caffeine content"
+          },
+          {
+            "index": 39,
+            "start": 107.708,
+            "end": 109.91,
+            "text": "legally available over the counter."
+          },
+          {
+            "index": 40,
+            "start": 109.943,
+            "end": 113.413,
+            "text": "It was eventually discontinued after an extensive study by the FDA ."
+          },
+          {
+            "index": 41,
+            "start": 117.518,
+            "end": 120.621,
+            "text": "Oh, man, we went through a whole case of Tantrum one trip."
+          },
+          {
+            "index": 42,
+            "start": 120.654,
+            "end": 123.189,
+            "text": "I was color‐blind for two weeks after that."
+          },
+          {
+            "index": 43,
+            "start": 123.223,
+            "end": 126.627,
+            "text": "I think that's the reason that I pass out when I hear church bells."
+          },
+          {
+            "index": 44,
+            "start": 126.66,
+            "end": 128.995,
+            "text": "It's probably a good thing they're closing Gazzola's."
+          },
+          {
+            "index": 45,
+            "start": 129.029,
+            "end": 130.831,
+            "text": "Those trips were brutal, right?"
+          },
+          {
+            "index": 46,
+            "start": 130.864,
+            "end": 134.367,
+            "text": "The long hours in the car, the motion sickness, the smell..."
+          },
+          {
+            "index": 47,
+            "start": 134.4,
+            "end": 135.802,
+            "text": "So, what time are we leaving for Gazzola's tomorrow?"
+          },
+          {
+            "index": 48,
+            "start": 135.836,
+            "end": 137.203,
+            "text": "I was thinking 9:00, 9:30. Hmm."
+          },
+          {
+            "index": 49,
+            "start": 151.084,
+            "end": 153.654,
+            "text": "I am ready to hit the road. I got baby wipes."
+          },
+          {
+            "index": 50,
+            "start": 153.687,
+            "end": 157.457,
+            "text": "I got a variety of jerky. I got six cans of Tantrum."
+          },
+          {
+            "index": 51,
+            "start": 157.49,
+            "end": 160.026,
+            "text": "Well, four. One burned through the can, the other one I drank already."
+          },
+          {
+            "index": 52,
+            "start": 160.06,
+            "end": 163.163,
+            "text": "(GRUNTS) Tantrum!"
+          },
+          {
+            "index": 53,
+            "start": 163.196,
+            "end": 165.532,
+            "text": "I am so psyched! Marshall and I haven't done something"
+          },
+          {
+            "index": 54,
+            "start": 165.566,
+            "end": 167.467,
+            "text": "just the two of us for so long."
+          },
+          {
+            "index": 55,
+            "start": 167.501,
+            "end": 170.571,
+            "text": "Ever since he got married, he's turned from an \"I\" to a \"we.\""
+          },
+          {
+            "index": 56,
+            "start": 170.604,
+            "end": 172.806,
+            "text": "What do you mean? Think about it."
+          }
+        ]
+      }
     }
   ]
 }
