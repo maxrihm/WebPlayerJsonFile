@@ -180785,6 +180785,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "fb0d9c65-a426-44cc-8a95-8ef352d2a58c",
+      "createdAt": "2026-12-14T02:58:12.502085Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "back rub",
+        "startOffset": 14,
+        "endOffset": 22,
+        "cueIndex": 254,
+        "cueStart": 700.5,
+        "cueEnd": 702.302,
+        "cueText": "She'll have a back rub and a crumpet."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 701.344,
+        "bottomCueIndex": 254,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "back rub",
+      "context": {
+        "bottom": [
+          {
+            "index": 244,
+            "start": 667.067,
+            "end": 668.869,
+            "text": "(SOFT CLASSICAL MUSIC PLAYING)"
+          },
+          {
+            "index": 245,
+            "start": 668.902,
+            "end": 670.904,
+            "text": "Lily is asleep."
+          },
+          {
+            "index": 246,
+            "start": 670.937,
+            "end": 673.674,
+            "text": "I suppose I could reschedule my pedicure."
+          },
+          {
+            "index": 247,
+            "start": 673.707,
+            "end": 675.676,
+            "text": "What the hell? But only light beer"
+          },
+          {
+            "index": 248,
+            "start": 675.709,
+            "end": 676.877,
+            "text": "because we have a couples' hike in the morning."
+          },
+          {
+            "index": 249,
+            "start": 681.982,
+            "end": 683.083,
+            "text": "Dude, why are we pulling onto the highway?"
+          },
+          {
+            "index": 250,
+            "start": 686.052,
+            "end": 688.354,
+            "text": "Ted, where exactly are we going to get this beer?"
+          },
+          {
+            "index": 251,
+            "start": 689.389,
+            "end": 690.857,
+            "text": "Chicago."
+          },
+          {
+            "index": 252,
+            "start": 696.73,
+            "end": 698.732,
+            "text": "What are you doing? We can't just leave Lily."
+          },
+          {
+            "index": 253,
+            "start": 698.765,
+            "end": 700.466,
+            "text": "When she wakes up, she's going to freak!"
+          },
+          {
+            "index": 254,
+            "start": 700.5,
+            "end": 702.302,
+            "text": "She'll have a back rub and a crumpet."
+          },
+          {
+            "index": 255,
+            "start": 702.335,
+            "end": 705.639,
+            "text": "She'll be fine. Relax. Have some fun."
+          },
+          {
+            "index": 256,
+            "start": 705.672,
+            "end": 709.543,
+            "text": "I just abandoned my wife. How am I supposed to have fun?"
+          },
+          {
+            "index": 257,
+            "start": 709.576,
+            "end": 712.713,
+            "text": "(BOTH SINGING ALONG) ♪ And I would walk 500 miles"
+          },
+          {
+            "index": 258,
+            "start": 712.746,
+            "end": 716.216,
+            "text": "♪ And I would walk 500 more... ♪"
+          },
+          {
+            "index": 259,
+            "start": 716.249,
+            "end": 717.45,
+            "text": "Hey, you really think Lily's pissed?"
+          },
+          {
+            "index": 260,
+            "start": 717.483,
+            "end": 719.185,
+            "text": "If she's pissed, she's pissed."
+          },
+          {
+            "index": 261,
+            "start": 722.022,
+            "end": 724.124,
+            "text": "OLDER TED: When Barney finally tracked down your Aunt Robin,"
+          },
+          {
+            "index": 262,
+            "start": 724.157,
+            "end": 725.826,
+            "text": "it wasn't a pretty sight."
+          },
+          {
+            "index": 263,
+            "start": 725.859,
+            "end": 727.093,
+            "text": "Good morning."
+          },
+          {
+            "index": 264,
+            "start": 727.761,
+            "end": 729.029,
+            "text": "(GROANS)"
+          }
+        ]
+      }
     }
   ]
 }
