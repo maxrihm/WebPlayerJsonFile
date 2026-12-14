@@ -169271,6 +169271,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "9316eff3-2f43-4aed-931c-b97151a1c246",
+      "createdAt": "2026-12-14T01:24:27.859279Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "rushing",
+        "startOffset": 13,
+        "endOffset": 20,
+        "cueIndex": 66,
+        "cueStart": 212.849,
+        "cueEnd": 214.954,
+        "cueText": "The poison's rushing to my head!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 214.792,
+        "bottomCueIndex": 66,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "rushing",
+      "context": {
+        "bottom": [
+          {
+            "index": 56,
+            "start": 191.428,
+            "end": 194.166,
+            "text": "And all these Monkey Bird Monthly magazines."
+          },
+          {
+            "index": 57,
+            "start": 194.264,
+            "end": 196.101,
+            "text": "Whoever lives here is a real pig!"
+          },
+          {
+            "index": 58,
+            "start": 196.2,
+            "end": 197.869,
+            "text": "No offense, pal."
+          },
+          {
+            "index": 59,
+            "start": 197.969,
+            "end": 199.004,
+            "text": "[screaming]"
+          },
+          {
+            "index": 60,
+            "start": 199.103,
+            "end": 200.94,
+            "text": "[hissing]"
+          },
+          {
+            "index": 61,
+            "start": 201.038,
+            "end": 203.203,
+            "text": "I've been bitten by a snake!"
+          },
+          {
+            "index": 62,
+            "start": 203.307,
+            "end": 205.377,
+            "text": "You have to suck out the poison!"
+          },
+          {
+            "index": 63,
+            "start": 205.477,
+            "end": 207.146,
+            "text": "Suck poison?"
+          },
+          {
+            "index": 64,
+            "start": 207.244,
+            "end": 209.648,
+            "text": "Hurry, chum. Everything's going dark."
+          },
+          {
+            "index": 65,
+            "start": 211.015,
+            "end": 212.751,
+            "text": "[sucking]"
+          },
+          {
+            "index": 66,
+            "start": 212.849,
+            "end": 214.954,
+            "text": "The poison's rushing to my head!"
+          },
+          {
+            "index": 67,
+            "start": 215.052,
+            "end": 217.122,
+            "text": "-Hurry! -[sucking]"
+          },
+          {
+            "index": 68,
+            "start": 217.221,
+            "end": 218.924,
+            "text": "It's all over!"
+          },
+          {
+            "index": 69,
+            "start": 219.023,
+            "end": 220.059,
+            "text": "I'll save you, Daffy."
+          },
+          {
+            "index": 70,
+            "start": 220.157,
+            "end": 221.36,
+            "text": "Keep sucking."
+          },
+          {
+            "index": 71,
+            "start": 221.459,
+            "end": 224.629,
+            "text": "Suck! Suck! Put your back into it!"
+          },
+          {
+            "index": 72,
+            "start": 224.729,
+            "end": 225.597,
+            "text": "[sucking]"
+          },
+          {
+            "index": 73,
+            "start": 225.696,
+            "end": 227.967,
+            "text": "Okay, I got the treasure, let's go."
+          },
+          {
+            "index": 74,
+            "start": 228.065,
+            "end": 229.568,
+            "text": "Uh, whose leg is that?"
+          },
+          {
+            "index": 75,
+            "start": 233.103,
+            "end": 235.874,
+            "text": "[caws and whistles]"
+          },
+          {
+            "index": 76,
+            "start": 235.974,
+            "end": 237.237,
+            "text": "[both] The Monkey Bird!"
+          }
+        ]
+      }
     }
   ]
 }
