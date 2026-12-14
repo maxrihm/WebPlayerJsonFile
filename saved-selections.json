@@ -169577,6 +169577,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "9d207ef8-9cc8-410b-9acd-9ed5eb1d0801",
+      "createdAt": "2026-12-14T01:27:58.334423Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "caws",
+        "startOffset": 1,
+        "endOffset": 5,
+        "cueIndex": 75,
+        "cueStart": 233.103,
+        "cueEnd": 235.874,
+        "cueText": "[caws and whistles]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 234.696,
+        "bottomCueIndex": 75,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "caws",
+      "context": {
+        "bottom": [
+          {
+            "index": 65,
+            "start": 211.015,
+            "end": 212.751,
+            "text": "[sucking]"
+          },
+          {
+            "index": 66,
+            "start": 212.849,
+            "end": 214.954,
+            "text": "The poison's rushing to my head!"
+          },
+          {
+            "index": 67,
+            "start": 215.052,
+            "end": 217.122,
+            "text": "-Hurry! -[sucking]"
+          },
+          {
+            "index": 68,
+            "start": 217.221,
+            "end": 218.924,
+            "text": "It's all over!"
+          },
+          {
+            "index": 69,
+            "start": 219.023,
+            "end": 220.059,
+            "text": "I'll save you, Daffy."
+          },
+          {
+            "index": 70,
+            "start": 220.157,
+            "end": 221.36,
+            "text": "Keep sucking."
+          },
+          {
+            "index": 71,
+            "start": 221.459,
+            "end": 224.629,
+            "text": "Suck! Suck! Put your back into it!"
+          },
+          {
+            "index": 72,
+            "start": 224.729,
+            "end": 225.597,
+            "text": "[sucking]"
+          },
+          {
+            "index": 73,
+            "start": 225.696,
+            "end": 227.967,
+            "text": "Okay, I got the treasure, let's go."
+          },
+          {
+            "index": 74,
+            "start": 228.065,
+            "end": 229.568,
+            "text": "Uh, whose leg is that?"
+          },
+          {
+            "index": 75,
+            "start": 233.103,
+            "end": 235.874,
+            "text": "[caws and whistles]"
+          },
+          {
+            "index": 76,
+            "start": 235.974,
+            "end": 237.237,
+            "text": "[both] The Monkey Bird!"
+          },
+          {
+            "index": 77,
+            "start": 237.341,
+            "end": 238.643,
+            "text": "[both scream]"
+          },
+          {
+            "index": 78,
+            "start": 240.077,
+            "end": 241.613,
+            "text": "[both screaming]"
+          },
+          {
+            "index": 79,
+            "start": 243.081,
+            "end": 244.883,
+            "text": "[cawing]"
+          },
+          {
+            "index": 80,
+            "start": 246.384,
+            "end": 247.752,
+            "text": "[growling]"
+          },
+          {
+            "index": 81,
+            "start": 251.221,
+            "end": 252.357,
+            "text": "[both scream]"
+          },
+          {
+            "index": 82,
+            "start": 253.792,
+            "end": 254.693,
+            "text": "[grunts]"
+          },
+          {
+            "index": 83,
+            "start": 255.326,
+            "end": 256.361,
+            "text": "[both chuckling]"
+          },
+          {
+            "index": 84,
+            "start": 256.46,
+            "end": 258.83,
+            "text": "[both] So long, Monkey Bird!"
+          },
+          {
+            "index": 85,
+            "start": 258.929,
+            "end": 260.665,
+            "text": "[growling]"
+          }
+        ]
+      }
     }
   ]
 }
