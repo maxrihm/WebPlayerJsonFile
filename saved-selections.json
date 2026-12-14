@@ -186446,6 +186446,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "f53ab6ba-9a40-45bb-922f-a22a29d13814",
+      "createdAt": "2026-12-14T04:37:09.684357Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "grunts",
+        "startOffset": 2,
+        "endOffset": 8,
+        "cueIndex": 59,
+        "cueStart": 204.412,
+        "cueEnd": 205.872,
+        "cueText": "-[grunts] -[TV smashes]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 207.893,
+        "bottomCueIndex": 59,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "grunts",
+      "context": {
+        "bottom": [
+          {
+            "index": 49,
+            "start": 165.54,
+            "end": 167,
+            "text": "Huh? [growls]"
+          },
+          {
+            "index": 50,
+            "start": 167.042,
+            "end": 168.835,
+            "text": "[pants]"
+          },
+          {
+            "index": 51,
+            "start": 168.877,
+            "end": 171.004,
+            "text": "Huh? [growls]"
+          },
+          {
+            "index": 52,
+            "start": 183.641,
+            "end": 184.684,
+            "text": "[razor switches off]"
+          },
+          {
+            "index": 53,
+            "start": 184.726,
+            "end": 186.227,
+            "text": "[whistling]"
+          },
+          {
+            "index": 54,
+            "start": 187.896,
+            "end": 190.148,
+            "text": "[vocalizing]"
+          },
+          {
+            "index": 55,
+            "start": 192.067,
+            "end": 194.235,
+            "text": "[toilet flushes]"
+          },
+          {
+            "index": 56,
+            "start": 197.447,
+            "end": 200.033,
+            "text": "-[high-pitched frequency] -[baseball music playing on TV]"
+          },
+          {
+            "index": 57,
+            "start": 200.075,
+            "end": 202.535,
+            "text": "Come on, DiBraggio, strike 'em out!"
+          },
+          {
+            "index": 58,
+            "start": 202.577,
+            "end": 204.329,
+            "text": "-[rumbling] -[electricity crackles]"
+          },
+          {
+            "index": 59,
+            "start": 204.412,
+            "end": 205.872,
+            "text": "-[grunts] -[TV smashes]"
+          },
+          {
+            "index": 60,
+            "start": 205.914,
+            "end": 207.082,
+            "text": "[snorting, panting]"
+          },
+          {
+            "index": 61,
+            "start": 208.166,
+            "end": 209.584,
+            "text": "Good gravy, Doc!"
+          },
+          {
+            "index": 62,
+            "start": 209.667,
+            "end": 211.461,
+            "text": "What's goin' on with those shoes?"
+          },
+          {
+            "index": 63,
+            "start": 211.544,
+            "end": 214.047,
+            "text": "I mean, what year is this, anyway?"
+          },
+          {
+            "index": 64,
+            "start": 214.13,
+            "end": 216.758,
+            "text": "You are way out of style."
+          },
+          {
+            "index": 65,
+            "start": 218.802,
+            "end": 220.011,
+            "text": "But you're in luck, Mac!"
+          },
+          {
+            "index": 66,
+            "start": 220.095,
+            "end": 221.429,
+            "text": "We got a brand-new selection of kicks"
+          },
+          {
+            "index": 67,
+            "start": 221.471,
+            "end": 222.931,
+            "text": "that just came in this week!"
+          },
+          {
+            "index": 68,
+            "start": 222.972,
+            "end": 224.766,
+            "text": "Let's get you sized for fitting."
+          },
+          {
+            "index": 69,
+            "start": 225.558,
+            "end": 227.018,
+            "text": "[retches, coughs]"
+          }
+        ]
+      }
     }
   ]
 }
