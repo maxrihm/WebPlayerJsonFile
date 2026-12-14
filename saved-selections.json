@@ -179255,6 +179255,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "b60fec4a-dc2d-47b8-b655-8365ae2042bc",
+      "createdAt": "2026-12-14T02:53:43.169331Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "globbed",
+        "startOffset": 18,
+        "endOffset": 25,
+        "cueIndex": 225,
+        "cueStart": 604.204,
+        "cueEnd": 607.207,
+        "cueText": "Marshall and Lily globbed into one big married glob."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 606.334,
+        "bottomCueIndex": 225,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "globbed",
+      "context": {
+        "bottom": [
+          {
+            "index": 215,
+            "start": 577.377,
+            "end": 579.179,
+            "text": "Look who's back from the wishing well."
+          },
+          {
+            "index": 216,
+            "start": 581.081,
+            "end": 583.517,
+            "text": "It didn't work, I'm still here."
+          },
+          {
+            "index": 217,
+            "start": 583.55,
+            "end": 586.52,
+            "text": "Marshall, what are we doing? We should be on the road."
+          },
+          {
+            "index": 218,
+            "start": 586.553,
+            "end": 588.121,
+            "text": "Look, Ted, we're not in college anymore, okay?"
+          },
+          {
+            "index": 219,
+            "start": 588.154,
+            "end": 589.89,
+            "text": "We don't have to drive all night."
+          },
+          {
+            "index": 220,
+            "start": 589.923,
+            "end": 591.291,
+            "text": "Yeah, and besides, they have a spa."
+          },
+          {
+            "index": 221,
+            "start": 591.324,
+            "end": 593.66,
+            "text": "What kind of treatments do you offer?"
+          },
+          {
+            "index": 222,
+            "start": 593.694,
+            "end": 596.73,
+            "text": "All of our spa treatments are designed for couples."
+          },
+          {
+            "index": 223,
+            "start": 596.763,
+            "end": 602.068,
+            "text": "Would you be interested in the two‐person, cornmeal body scrub?"
+          },
+          {
+            "index": 224,
+            "start": 602.102,
+            "end": 604.17,
+            "text": "OLDER TED: And then finally it happened."
+          },
+          {
+            "index": 225,
+            "start": 604.204,
+            "end": 607.207,
+            "text": "Marshall and Lily globbed into one big married glob."
+          },
+          {
+            "index": 226,
+            "start": 607.24,
+            "end": 610.176,
+            "text": "We'd love a cornmeal body scrub!"
+          },
+          {
+            "index": 227,
+            "start": 611.444,
+            "end": 613.614,
+            "text": "Whoa!"
+          },
+          {
+            "index": 228,
+            "start": 613.647,
+            "end": 617.383,
+            "text": "I got to dial back on the Tantrum."
+          },
+          {
+            "index": 229,
+            "start": 617.417,
+            "end": 620.086,
+            "text": "ROBIN: Oh, yeah, I'm gonna be an American, y'all."
+          },
+          {
+            "index": 230,
+            "start": 622.155,
+            "end": 625.191,
+            "text": "Maybe I'll rob a liquor store. Maybe I won't. My choice."
+          },
+          {
+            "index": 231,
+            "start": 625.659,
+            "end": 627.093,
+            "text": "Learn English!"
+          },
+          {
+            "index": 232,
+            "start": 630.363,
+            "end": 631.231,
+            "text": "The Hoser Hut."
+          },
+          {
+            "index": 233,
+            "start": 633.033,
+            "end": 634.568,
+            "text": "I can duck in for a drink."
+          },
+          {
+            "index": 234,
+            "start": 634.601,
+            "end": 638.071,
+            "text": "No, no, that life's behind me. Forget it."
+          },
+          {
+            "index": 235,
+            "start": 638.104,
+            "end": 641.842,
+            "text": "Well, I could go in for just one beer. What's the harm in that?"
+          }
+        ]
+      }
     }
   ]
 }
