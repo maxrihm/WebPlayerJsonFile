@@ -189506,6 +189506,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "ce480558-5bfb-4199-9964-fd7e1ffd3b47",
+      "createdAt": "2026-12-14T18:27:05.327619Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "showdown",
+        "startOffset": 15,
+        "endOffset": 23,
+        "cueIndex": 102,
+        "cueStart": 315.523,
+        "cueEnd": 317.734,
+        "cueText": "It's the final showdown and the pressure is on!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 317.327,
+        "bottomCueIndex": 102,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "showdown",
+      "context": {
+        "bottom": [
+          {
+            "index": 92,
+            "start": 296.921,
+            "end": 298.131,
+            "text": "Huh?"
+          },
+          {
+            "index": 93,
+            "start": 298.214,
+            "end": 299.758,
+            "text": "Uh-uh-uh!"
+          },
+          {
+            "index": 94,
+            "start": 299.841,
+            "end": 301.426,
+            "text": "[grunts, exclaims]"
+          },
+          {
+            "index": 95,
+            "start": 302.135,
+            "end": 303.803,
+            "text": "[blows landing]"
+          },
+          {
+            "index": 96,
+            "start": 304.512,
+            "end": 306.431,
+            "text": "How'd that grab you, Doc?"
+          },
+          {
+            "index": 97,
+            "start": 306.514,
+            "end": 307.891,
+            "text": "[laughs]"
+          },
+          {
+            "index": 98,
+            "start": 307.974,
+            "end": 310.018,
+            "text": "Now, uh, where were we?"
+          },
+          {
+            "index": 99,
+            "start": 310.06,
+            "end": 312.145,
+            "text": "[sports commentator] And it's all tied up at the bottom of the ninth."
+          },
+          {
+            "index": 100,
+            "start": 312.729,
+            "end": 313.938,
+            "text": "Hey!"
+          },
+          {
+            "index": 101,
+            "start": 314.022,
+            "end": 315.44,
+            "text": "Birdwelder's at the plate."
+          },
+          {
+            "index": 102,
+            "start": 315.523,
+            "end": 317.734,
+            "text": "It's the final showdown and the pressure is on!"
+          },
+          {
+            "index": 103,
+            "start": 317.817,
+            "end": 319.027,
+            "text": "[metal crushing, creaking]"
+          },
+          {
+            "index": 104,
+            "start": 319.069,
+            "end": 320.362,
+            "text": "[growls]"
+          },
+          {
+            "index": 105,
+            "start": 320.403,
+            "end": 323.406,
+            "text": "Gossamer's on the mound the count is 0-0."
+          },
+          {
+            "index": 106,
+            "start": 323.49,
+            "end": 326.576,
+            "text": "He's getting the signal from the catcher."
+          },
+          {
+            "index": 107,
+            "start": 326.618,
+            "end": 329.579,
+            "text": "He's asking for Gossamer's famous twister ball!"
+          },
+          {
+            "index": 108,
+            "start": 330.58,
+            "end": 332.04,
+            "text": "Mmm-hmm."
+          },
+          {
+            "index": 109,
+            "start": 332.082,
+            "end": 334.209,
+            "text": "-There's the wind-up and the pitch! -[Gossamer grunts]"
+          },
+          {
+            "index": 110,
+            "start": 334.25,
+            "end": 336.795,
+            "text": "Oh! A swing and a miss!"
+          },
+          {
+            "index": 111,
+            "start": 336.878,
+            "end": 339.089,
+            "text": "Steee-rike one!"
+          },
+          {
+            "index": 112,
+            "start": 339.172,
+            "end": 340.715,
+            "text": "Gossamer's next up to bat..."
+          }
+        ]
+      }
     }
   ]
 }
