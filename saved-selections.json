@@ -169883,6 +169883,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "1722e29d-d726-4081-bbff-ec9d9b89fd36",
+      "createdAt": "2026-12-14T01:29:20.246853Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "ravishing",
+        "startOffset": 27,
+        "endOffset": 36,
+        "cueIndex": 95,
+        "cueStart": 290.093,
+        "cueEnd": 293.732,
+        "cueText": "[calmly] you have the most ravishing eyes I have ever seen!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 292.895,
+        "bottomCueIndex": 95,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "ravishing",
+      "context": {
+        "bottom": [
+          {
+            "index": 85,
+            "start": 258.929,
+            "end": 260.665,
+            "text": "[growling]"
+          },
+          {
+            "index": 86,
+            "start": 260.76,
+            "end": 262.001,
+            "text": "[both screaming]"
+          },
+          {
+            "index": 87,
+            "start": 263,
+            "end": 264.736,
+            "text": "[both whimpering]"
+          },
+          {
+            "index": 88,
+            "start": 267.005,
+            "end": 268.44,
+            "text": "[growling]"
+          },
+          {
+            "index": 89,
+            "start": 268.54,
+            "end": 271.776,
+            "text": "[both screaming]"
+          },
+          {
+            "index": 90,
+            "start": 273.277,
+            "end": 276.515,
+            "text": "[all chuckling]"
+          },
+          {
+            "index": 91,
+            "start": 276.608,
+            "end": 279.618,
+            "text": "Look at your face. You look like a complete idiot!"
+          },
+          {
+            "index": 92,
+            "start": 283.12,
+            "end": 284.456,
+            "text": "[both whimpering]"
+          },
+          {
+            "index": 93,
+            "start": 285.489,
+            "end": 286.691,
+            "text": "[Monkey Bird growling]"
+          },
+          {
+            "index": 94,
+            "start": 286.79,
+            "end": 289.995,
+            "text": "Before you destroy us, I must say..."
+          },
+          {
+            "index": 95,
+            "start": 290.093,
+            "end": 293.732,
+            "text": "[calmly] you have the most ravishing eyes I have ever seen!"
+          },
+          {
+            "index": 96,
+            "start": 293.826,
+            "end": 295.367,
+            "text": "[growls] Huh?"
+          },
+          {
+            "index": 97,
+            "start": 296.434,
+            "end": 298.37,
+            "text": "Aah, that beak!"
+          },
+          {
+            "index": 98,
+            "start": 298.47,
+            "end": 300.205,
+            "text": "Your plumage."
+          },
+          {
+            "index": 99,
+            "start": 300.304,
+            "end": 302.041,
+            "text": "You're beautiful."
+          },
+          {
+            "index": 100,
+            "start": 304.508,
+            "end": 307.446,
+            "text": "[laughing coyly]"
+          },
+          {
+            "index": 101,
+            "start": 307.544,
+            "end": 310.049,
+            "text": "You know, we've been going around for a while,"
+          },
+          {
+            "index": 102,
+            "start": 310.147,
+            "end": 311.45,
+            "text": "and I was wondering,"
+          },
+          {
+            "index": 103,
+            "start": 311.548,
+            "end": 313.618,
+            "text": "will you wear my letterman's jacket?"
+          },
+          {
+            "index": 104,
+            "start": 313.718,
+            "end": 314.886,
+            "text": "[Monkey Bird yells]"
+          },
+          {
+            "index": 105,
+            "start": 316.888,
+            "end": 317.99,
+            "text": "[grunting]"
+          }
+        ]
+      }
     }
   ]
 }
