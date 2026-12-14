@@ -183845,6 +183845,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "6da602a9-8d77-4b2f-900e-9a061b6605a6",
+      "createdAt": "2026-12-14T04:12:40.114146Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "splattered",
+        "startOffset": 8,
+        "endOffset": 18,
+        "cueIndex": 388,
+        "cueStart": 1092.158,
+        "cueEnd": 1093.994,
+        "cueText": "and got splattered like a watermelon"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1093.054,
+        "bottomCueIndex": 388,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "splattered",
+      "context": {
+        "bottom": [
+          {
+            "index": 378,
+            "start": 1063.196,
+            "end": 1065.732,
+            "text": "For so long, it had been just me and him,"
+          },
+          {
+            "index": 379,
+            "start": 1065.766,
+            "end": 1069.87,
+            "text": "but now he suddenly felt like Helen had taken his place."
+          },
+          {
+            "index": 380,
+            "start": 1069.903,
+            "end": 1073.306,
+            "text": "What Sparky didn't realize was, even though I loved Helen,"
+          },
+          {
+            "index": 381,
+            "start": 1073.339,
+            "end": 1075.642,
+            "text": "I still loved him, too."
+          },
+          {
+            "index": 382,
+            "start": 1075.676,
+            "end": 1078.679,
+            "text": "I had room in my heart for both of them."
+          },
+          {
+            "index": 383,
+            "start": 1078.712,
+            "end": 1080.313,
+            "text": "But maybe I should have put aside"
+          },
+          {
+            "index": 384,
+            "start": 1080.346,
+            "end": 1083.349,
+            "text": "some special ball‐tossing time just for the two of us"
+          },
+          {
+            "index": 385,
+            "start": 1083.383,
+            "end": 1086.152,
+            "text": "to make sure Sparky knew that he was a good boy."
+          },
+          {
+            "index": 386,
+            "start": 1087.22,
+            "end": 1089.055,
+            "text": "I wish now I had,"
+          },
+          {
+            "index": 387,
+            "start": 1089.089,
+            "end": 1092.125,
+            "text": "'cause old Sparky ran out in front of a Cadillac"
+          },
+          {
+            "index": 388,
+            "start": 1092.158,
+            "end": 1093.994,
+            "text": "and got splattered like a watermelon"
+          },
+          {
+            "index": 389,
+            "start": 1094.027,
+            "end": 1096.329,
+            "text": "in one of them Gallagher shows."
+          },
+          {
+            "index": 390,
+            "start": 1096.362,
+            "end": 1098.231,
+            "text": "I'm sorry, Ted! I'm sorry! No, I'm sorry."
+          },
+          {
+            "index": 391,
+            "start": 1098.264,
+            "end": 1099.966,
+            "text": "I never should have been mad at you!"
+          },
+          {
+            "index": 392,
+            "start": 1100,
+            "end": 1101.735,
+            "text": "No, I never should have brought Lily. She pees all the time,"
+          },
+          {
+            "index": 393,
+            "start": 1101.768,
+            "end": 1102.936,
+            "text": "even at the apartment."
+          },
+          {
+            "index": 394,
+            "start": 1104.838,
+            "end": 1105.706,
+            "text": "Still bros?"
+          },
+          {
+            "index": 395,
+            "start": 1106.773,
+            "end": 1107.541,
+            "text": "Best bros."
+          },
+          {
+            "index": 396,
+            "start": 1110.343,
+            "end": 1111.878,
+            "text": "Hey, you want to crank some Van Halen just like old times?"
+          },
+          {
+            "index": 397,
+            "start": 1111.912,
+            "end": 1112.979,
+            "text": "Hells, yeah!"
+          },
+          {
+            "index": 398,
+            "start": 1114.414,
+            "end": 1115.549,
+            "text": "Or listen to the Sparky book again?"
+          }
+        ]
+      }
     }
   ]
 }
