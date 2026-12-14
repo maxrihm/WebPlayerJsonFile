@@ -168200,6 +168200,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "2916a5c2-63c0-4971-8fcc-eab05397cd1a",
+      "createdAt": "2026-12-14T01:19:47.756485Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "prevails",
+        "startOffset": 25,
+        "endOffset": 33,
+        "cueIndex": 31,
+        "cueStart": 122.459,
+        "cueEnd": 126.031,
+        "cueText": "Curse, schmurse! Science prevails!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 125.086,
+        "bottomCueIndex": 31,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "prevails",
+      "context": {
+        "bottom": [
+          {
+            "index": 21,
+            "start": 97.334,
+            "end": 98.903,
+            "text": "You're hysterical!"
+          },
+          {
+            "index": 22,
+            "start": 99.003,
+            "end": 100.205,
+            "text": "I don't want to die here."
+          },
+          {
+            "index": 23,
+            "start": 100.304,
+            "end": 102.274,
+            "text": "[Daffy crying]"
+          },
+          {
+            "index": 24,
+            "start": 102.372,
+            "end": 104.409,
+            "text": "We'll never find the temple!"
+          },
+          {
+            "index": 25,
+            "start": 105.81,
+            "end": 107.879,
+            "text": "Oh, there is it."
+          },
+          {
+            "index": 26,
+            "start": 107.978,
+            "end": 111.516,
+            "text": "[suspenseful music playing]"
+          },
+          {
+            "index": 27,
+            "start": 111.615,
+            "end": 115.754,
+            "text": "Beware of the Monkey Bird Curse!"
+          },
+          {
+            "index": 28,
+            "start": 116.554,
+            "end": 118.723,
+            "text": "The Monkey Bird Curse!"
+          },
+          {
+            "index": 29,
+            "start": 118.822,
+            "end": 120.859,
+            "text": "Maybe we should just forget about it."
+          },
+          {
+            "index": 30,
+            "start": 120.958,
+            "end": 122.361,
+            "text": "I don't want to be cursed!"
+          },
+          {
+            "index": 31,
+            "start": 122.459,
+            "end": 126.031,
+            "text": "Curse, schmurse! Science prevails!"
+          },
+          {
+            "index": 32,
+            "start": 126.13,
+            "end": 128.367,
+            "text": "There's no such things as curses."
+          },
+          {
+            "index": 33,
+            "start": 129.166,
+            "end": 130.602,
+            "text": "[Daffy screaming]"
+          },
+          {
+            "index": 34,
+            "start": 132.202,
+            "end": 134.173,
+            "text": "Now, then, you first, pal."
+          },
+          {
+            "index": 35,
+            "start": 138.408,
+            "end": 140.479,
+            "text": "No curses yet."
+          },
+          {
+            "index": 36,
+            "start": 140.578,
+            "end": 143.615,
+            "text": "The map says to watch out for booby traps, though."
+          },
+          {
+            "index": 37,
+            "start": 143.713,
+            "end": 145.884,
+            "text": "Looks like they're marked pretty clearly."
+          },
+          {
+            "index": 38,
+            "start": 149.686,
+            "end": 151.79,
+            "text": "Kind of a bad time for acupuncture."
+          },
+          {
+            "index": 39,
+            "start": 155.727,
+            "end": 156.695,
+            "text": "[grunts]"
+          },
+          {
+            "index": 40,
+            "start": 156.794,
+            "end": 158.097,
+            "text": "Ooh, a torch!"
+          },
+          {
+            "index": 41,
+            "start": 158.196,
+            "end": 159.564,
+            "text": "Daffy!"
+          }
+        ]
+      }
     }
   ]
 }
