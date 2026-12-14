@@ -178337,6 +178337,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "2a90c2b0-ad96-45a3-bc9f-5db832642de3",
+      "createdAt": "2026-12-14T02:50:06.302999Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "buzzing on",
+        "startOffset": 9,
+        "endOffset": 19,
+        "cueIndex": 198,
+        "cueStart": 524.658,
+        "cueEnd": 526.527,
+        "cueText": "God, I'm buzzing on America right now!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 525.751,
+        "bottomCueIndex": 198,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "buzzing on",
+      "context": {
+        "bottom": [
+          {
+            "index": 188,
+            "start": 498.532,
+            "end": 502.468,
+            "text": "And we have catered to couples ever since."
+          },
+          {
+            "index": 189,
+            "start": 502.503,
+            "end": 504.705,
+            "text": "Well, I mean, single people can have fun here, too, right?"
+          },
+          {
+            "index": 190,
+            "start": 504.738,
+            "end": 507.808,
+            "text": "Oh, I suppose I could arrange a little recreation."
+          },
+          {
+            "index": 191,
+            "start": 507.841,
+            "end": 509.209,
+            "text": "Do you enjoy sitting on a bench?"
+          },
+          {
+            "index": 192,
+            "start": 511.612,
+            "end": 512.813,
+            "text": "OLDER TED: And by the end of the night,"
+          },
+          {
+            "index": 193,
+            "start": 512.846,
+            "end": 515.682,
+            "text": "Barney had turned Robin into a real American."
+          },
+          {
+            "index": 194,
+            "start": 515.716,
+            "end": 518.318,
+            "text": "I want to say... Jefferson?"
+          },
+          {
+            "index": 195,
+            "start": 518.351,
+            "end": 519.953,
+            "text": "Correct. (EXCLAIMS HAPPILY)"
+          },
+          {
+            "index": 196,
+            "start": 519.986,
+            "end": 522.556,
+            "text": "Archie Bunker's neighbor was George Jefferson."
+          },
+          {
+            "index": 197,
+            "start": 522.589,
+            "end": 524.625,
+            "text": "(EXCLAIMS) I am nailing this."
+          },
+          {
+            "index": 198,
+            "start": 524.658,
+            "end": 526.527,
+            "text": "God, I'm buzzing on America right now!"
+          },
+          {
+            "index": 199,
+            "start": 526.56,
+            "end": 528.128,
+            "text": "All right, hold your horses."
+          },
+          {
+            "index": 200,
+            "start": 528.161,
+            "end": 531.064,
+            "text": "Now to prove that you are as American as apple pie,"
+          },
+          {
+            "index": 201,
+            "start": 531.097,
+            "end": 535.035,
+            "text": "and the childhood obesity it leads to, who is this?"
+          },
+          {
+            "index": 202,
+            "start": 536.77,
+            "end": 538.171,
+            "text": "That, Barney,"
+          },
+          {
+            "index": 203,
+            "start": 539.906,
+            "end": 543.243,
+            "text": "is the American actor, beloved by millions,"
+          },
+          {
+            "index": 204,
+            "start": 543.276,
+            "end": 547.18,
+            "text": "the \"Hey, Vern\" guy from the popular series of Ernest films."
+          },
+          {
+            "index": 205,
+            "start": 547.213,
+            "end": 552.218,
+            "text": "And his name, Jeff Foxworthy. Thank you."
+          },
+          {
+            "index": 206,
+            "start": 552.252,
+            "end": 555.556,
+            "text": "Jeff... No, it's Jim Varney."
+          },
+          {
+            "index": 207,
+            "start": 555.589,
+            "end": 557.624,
+            "text": "You're kidding me. You don't know that?"
+          },
+          {
+            "index": 208,
+            "start": 557.658,
+            "end": 559.392,
+            "text": "That's Jeff Foxworthy, dumbass."
+          }
+        ]
+      }
     }
   ]
 }
