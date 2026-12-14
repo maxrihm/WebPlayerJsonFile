@@ -178184,6 +178184,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "cc7b7ec8-8135-4ad4-b12c-065823a767da",
+      "createdAt": "2026-12-14T02:49:03.812180Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "recreation",
+        "startOffset": 39,
+        "endOffset": 49,
+        "cueIndex": 190,
+        "cueStart": 504.738,
+        "cueEnd": 507.808,
+        "cueText": "Oh, I suppose I could arrange a little recreation."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 506.687,
+        "bottomCueIndex": 190,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "recreation",
+      "context": {
+        "bottom": [
+          {
+            "index": 180,
+            "start": 475.008,
+            "end": 476.543,
+            "text": "ROGERS: Lacrosse ball, volleyball..."
+          },
+          {
+            "index": 181,
+            "start": 476.577,
+            "end": 478.645,
+            "text": "Oh, my God, Lily, please tell me you have to go pee!"
+          },
+          {
+            "index": 182,
+            "start": 478.679,
+            "end": 481.481,
+            "text": "(CHUCKLES) Yeah, I do."
+          },
+          {
+            "index": 183,
+            "start": 481.515,
+            "end": 484.851,
+            "text": "OLDER TED: It was the worst trip ever, but then it got worse."
+          },
+          {
+            "index": 184,
+            "start": 484.885,
+            "end": 487.688,
+            "text": "Well, don't worry, the next exit's the hotel. We can go there."
+          },
+          {
+            "index": 185,
+            "start": 487.721,
+            "end": 490.056,
+            "text": "Hotel?"
+          },
+          {
+            "index": 186,
+            "start": 490.09,
+            "end": 494.194,
+            "text": "Crumpet Manor is listed in the American registry of historic bed and breakfasts ."
+          },
+          {
+            "index": 187,
+            "start": 494.227,
+            "end": 498.498,
+            "text": "Our doors opened on Christmas day, 1881."
+          },
+          {
+            "index": 188,
+            "start": 498.532,
+            "end": 502.468,
+            "text": "And we have catered to couples ever since."
+          },
+          {
+            "index": 189,
+            "start": 502.503,
+            "end": 504.705,
+            "text": "Well, I mean, single people can have fun here, too, right?"
+          },
+          {
+            "index": 190,
+            "start": 504.738,
+            "end": 507.808,
+            "text": "Oh, I suppose I could arrange a little recreation."
+          },
+          {
+            "index": 191,
+            "start": 507.841,
+            "end": 509.209,
+            "text": "Do you enjoy sitting on a bench?"
+          },
+          {
+            "index": 192,
+            "start": 511.612,
+            "end": 512.813,
+            "text": "OLDER TED: And by the end of the night,"
+          },
+          {
+            "index": 193,
+            "start": 512.846,
+            "end": 515.682,
+            "text": "Barney had turned Robin into a real American."
+          },
+          {
+            "index": 194,
+            "start": 515.716,
+            "end": 518.318,
+            "text": "I want to say... Jefferson?"
+          },
+          {
+            "index": 195,
+            "start": 518.351,
+            "end": 519.953,
+            "text": "Correct. (EXCLAIMS HAPPILY)"
+          },
+          {
+            "index": 196,
+            "start": 519.986,
+            "end": 522.556,
+            "text": "Archie Bunker's neighbor was George Jefferson."
+          },
+          {
+            "index": 197,
+            "start": 522.589,
+            "end": 524.625,
+            "text": "(EXCLAIMS) I am nailing this."
+          },
+          {
+            "index": 198,
+            "start": 524.658,
+            "end": 526.527,
+            "text": "God, I'm buzzing on America right now!"
+          },
+          {
+            "index": 199,
+            "start": 526.56,
+            "end": 528.128,
+            "text": "All right, hold your horses."
+          },
+          {
+            "index": 200,
+            "start": 528.161,
+            "end": 531.064,
+            "text": "Now to prove that you are as American as apple pie,"
+          }
+        ]
+      }
     }
   ]
 }
