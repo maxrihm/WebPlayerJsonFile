@@ -185681,6 +185681,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "98cd6cb1-546e-4515-94a4-299f9ecf8a86",
+      "createdAt": "2026-12-14T04:35:54.604962Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "growls",
+        "startOffset": 6,
+        "endOffset": 12,
+        "cueIndex": 49,
+        "cueStart": 165.54,
+        "cueEnd": 167,
+        "cueText": "Huh? [growls]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 168.097,
+        "bottomCueIndex": 49,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "growls",
+      "context": {
+        "bottom": [
+          {
+            "index": 39,
+            "start": 148.606,
+            "end": 149.733,
+            "text": "Huh?"
+          },
+          {
+            "index": 40,
+            "start": 149.816,
+            "end": 151.151,
+            "text": "[snarls]"
+          },
+          {
+            "index": 41,
+            "start": 151.568,
+            "end": 152.652,
+            "text": "Hmm?"
+          },
+          {
+            "index": 42,
+            "start": 153.069,
+            "end": 154.237,
+            "text": "[growls]"
+          },
+          {
+            "index": 43,
+            "start": 154.32,
+            "end": 155.28,
+            "text": "Hmm?"
+          },
+          {
+            "index": 44,
+            "start": 158.575,
+            "end": 160.118,
+            "text": "[grunts]"
+          },
+          {
+            "index": 45,
+            "start": 160.201,
+            "end": 161.911,
+            "text": "-Hey, Mac, give this a try. -[razor buzzing]"
+          },
+          {
+            "index": 46,
+            "start": 161.953,
+            "end": 163.246,
+            "text": "[grunts]"
+          },
+          {
+            "index": 47,
+            "start": 163.288,
+            "end": 164.039,
+            "text": "Hmm?"
+          },
+          {
+            "index": 48,
+            "start": 164.08,
+            "end": 165.457,
+            "text": "-[grunts] -[shearing]"
+          },
+          {
+            "index": 49,
+            "start": 165.54,
+            "end": 167,
+            "text": "Huh? [growls]"
+          },
+          {
+            "index": 50,
+            "start": 167.042,
+            "end": 168.835,
+            "text": "[pants]"
+          },
+          {
+            "index": 51,
+            "start": 168.877,
+            "end": 171.004,
+            "text": "Huh? [growls]"
+          },
+          {
+            "index": 52,
+            "start": 183.641,
+            "end": 184.684,
+            "text": "[razor switches off]"
+          },
+          {
+            "index": 53,
+            "start": 184.726,
+            "end": 186.227,
+            "text": "[whistling]"
+          },
+          {
+            "index": 54,
+            "start": 187.896,
+            "end": 190.148,
+            "text": "[vocalizing]"
+          },
+          {
+            "index": 55,
+            "start": 192.067,
+            "end": 194.235,
+            "text": "[toilet flushes]"
+          },
+          {
+            "index": 56,
+            "start": 197.447,
+            "end": 200.033,
+            "text": "-[high-pitched frequency] -[baseball music playing on TV]"
+          },
+          {
+            "index": 57,
+            "start": 200.075,
+            "end": 202.535,
+            "text": "Come on, DiBraggio, strike 'em out!"
+          },
+          {
+            "index": 58,
+            "start": 202.577,
+            "end": 204.329,
+            "text": "-[rumbling] -[electricity crackles]"
+          },
+          {
+            "index": 59,
+            "start": 204.412,
+            "end": 205.872,
+            "text": "-[grunts] -[TV smashes]"
+          }
+        ]
+      }
     }
   ]
 }
