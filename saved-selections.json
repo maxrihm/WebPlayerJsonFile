@@ -167894,6 +167894,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "4b2ceeee-8598-43eb-aef8-a4a36b024e53",
+      "createdAt": "2026-12-14T01:18:35.792984Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "chum",
+        "startOffset": 22,
+        "endOffset": 26,
+        "cueIndex": 15,
+        "cueStart": 80.517,
+        "cueEnd": 82.754,
+        "cueText": "So, how much further, chum?"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 84.153,
+        "bottomCueIndex": 15,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "chum",
+      "context": {
+        "bottom": [
+          {
+            "index": 5,
+            "start": 51.055,
+            "end": 53.053,
+            "text": "[rustling]"
+          },
+          {
+            "index": 6,
+            "start": 53.157,
+            "end": 54.959,
+            "text": "[cawing]"
+          },
+          {
+            "index": 7,
+            "start": 55.058,
+            "end": 56.361,
+            "text": "[roaring]"
+          },
+          {
+            "index": 8,
+            "start": 57.061,
+            "end": 58.83,
+            "text": "[leaves rustling]"
+          },
+          {
+            "index": 9,
+            "start": 64.768,
+            "end": 67.272,
+            "text": "[stuttering] Hiya, folks. Daffy and I are searching for"
+          },
+          {
+            "index": 10,
+            "start": 67.371,
+            "end": 70.674,
+            "text": "the lost temple of the Monkey Bird."
+          },
+          {
+            "index": 11,
+            "start": 70.774,
+            "end": 72.377,
+            "text": "We're gonna bring home the treasure."
+          },
+          {
+            "index": 12,
+            "start": 72.475,
+            "end": 75.346,
+            "text": "Fame and fortune! Hoo! Hoo! Hoo!"
+          },
+          {
+            "index": 13,
+            "start": 75.445,
+            "end": 77.582,
+            "text": "And we're gonna pay off those parking tickets."
+          },
+          {
+            "index": 14,
+            "start": 77.68,
+            "end": 80.419,
+            "text": "And another, and another, and another."
+          },
+          {
+            "index": 15,
+            "start": 80.517,
+            "end": 82.754,
+            "text": "So, how much further, chum?"
+          },
+          {
+            "index": 16,
+            "start": 82.852,
+            "end": 87.191,
+            "text": "[Porky] We just need to follow this trail all the way to the mark X."
+          },
+          {
+            "index": 17,
+            "start": 89.126,
+            "end": 90.528,
+            "text": "Our trail!"
+          },
+          {
+            "index": 18,
+            "start": 90.627,
+            "end": 92.796,
+            "text": "Lost. What are we gonna do?"
+          },
+          {
+            "index": 19,
+            "start": 92.897,
+            "end": 94.665,
+            "text": "We'll die in this jungle."
+          },
+          {
+            "index": 20,
+            "start": 95.566,
+            "end": 97.236,
+            "text": "Get a hold of yourself."
+          },
+          {
+            "index": 21,
+            "start": 97.334,
+            "end": 98.903,
+            "text": "You're hysterical!"
+          },
+          {
+            "index": 22,
+            "start": 99.003,
+            "end": 100.205,
+            "text": "I don't want to die here."
+          },
+          {
+            "index": 23,
+            "start": 100.304,
+            "end": 102.274,
+            "text": "[Daffy crying]"
+          },
+          {
+            "index": 24,
+            "start": 102.372,
+            "end": 104.409,
+            "text": "We'll never find the temple!"
+          },
+          {
+            "index": 25,
+            "start": 105.81,
+            "end": 107.879,
+            "text": "Oh, there is it."
+          }
+        ]
+      }
     }
   ]
 }
