@@ -181550,6 +181550,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "be14e806-3a6e-4533-8965-156999bf8b57",
+      "createdAt": "2026-12-14T03:59:13.015919Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "slipped up",
+        "startOffset": 17,
+        "endOffset": 27,
+        "cueIndex": 284,
+        "cueStart": 781.181,
+        "cueEnd": 784.384,
+        "cueText": "Now, listen. You slipped up. It's fine."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 783.874,
+        "bottomCueIndex": 284,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "slipped up",
+      "context": {
+        "bottom": [
+          {
+            "index": 274,
+            "start": 755.421,
+            "end": 759.359,
+            "text": "I went into the Hoser Hut"
+          },
+          {
+            "index": 275,
+            "start": 759.392,
+            "end": 762.062,
+            "text": "(SIGHS) and I met this women's curling team."
+          },
+          {
+            "index": 276,
+            "start": 762.929,
+            "end": 764.531,
+            "text": "We started drinking."
+          },
+          {
+            "index": 277,
+            "start": 764.565,
+            "end": 766.232,
+            "text": "And the next thing I know, they're inviting me"
+          },
+          {
+            "index": 278,
+            "start": 766.266,
+            "end": 768.669,
+            "text": "to a Bryan Adams\/Rich Little double bill in Toronto."
+          },
+          {
+            "index": 279,
+            "start": 770.036,
+            "end": 771.872,
+            "text": "But how did you find me, anyway?"
+          },
+          {
+            "index": 280,
+            "start": 771.905,
+            "end": 774.708,
+            "text": "You called me, said you were never coming back."
+          },
+          {
+            "index": 281,
+            "start": 774.741,
+            "end": 777.243,
+            "text": "So, I jumped on a plane, flew across the Atlantic..."
+          },
+          {
+            "index": 282,
+            "start": 777.277,
+            "end": 779.012,
+            "text": "Canada isn't across the Atlantic."
+          },
+          {
+            "index": 283,
+            "start": 779.045,
+            "end": 781.147,
+            "text": "You're talking nonsense."
+          },
+          {
+            "index": 284,
+            "start": 781.181,
+            "end": 784.384,
+            "text": "Now, listen. You slipped up. It's fine."
+          },
+          {
+            "index": 285,
+            "start": 784.417,
+            "end": 785.619,
+            "text": "The test is in a few hours..."
+          },
+          {
+            "index": 286,
+            "start": 785.652,
+            "end": 787.821,
+            "text": "Barney, I'm not taking the test."
+          },
+          {
+            "index": 287,
+            "start": 787.854,
+            "end": 789.455,
+            "text": "God, you're still drunk."
+          },
+          {
+            "index": 288,
+            "start": 789.489,
+            "end": 791.525,
+            "text": "(SIGHS)"
+          },
+          {
+            "index": 289,
+            "start": 791.558,
+            "end": 794.327,
+            "text": "Look, I appreciate your help, but who am I kidding?"
+          },
+          {
+            "index": 290,
+            "start": 794.36,
+            "end": 797.397,
+            "text": "I'm Canadian. I always will be."
+          },
+          {
+            "index": 291,
+            "start": 797.43,
+            "end": 800,
+            "text": "Now, that's ridiculous."
+          },
+          {
+            "index": 292,
+            "start": 800.033,
+            "end": 803.169,
+            "text": "We're gonna get some coffee in you, we'll sober you up,"
+          },
+          {
+            "index": 293,
+            "start": 803.203,
+            "end": 805.572,
+            "text": "and get you back to New York for that test."
+          },
+          {
+            "index": 294,
+            "start": 805.606,
+            "end": 809.342,
+            "text": "But, before any of that, we're gonna do it on this bed"
+          }
+        ]
+      }
     }
   ]
 }
