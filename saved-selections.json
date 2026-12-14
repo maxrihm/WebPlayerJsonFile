@@ -173402,6 +173402,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "33e34d36-2573-4d91-91a6-5acf54a2d6ae",
+      "createdAt": "2026-12-14T01:59:36.267722Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "varmint",
+        "startOffset": 13,
+        "endOffset": 20,
+        "cueIndex": 158,
+        "cueStart": 512.007,
+        "cueEnd": 514.043,
+        "cueText": "Ooh! Ya dang varmint!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 513.741,
+        "bottomCueIndex": 158,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "varmint",
+      "context": {
+        "bottom": [
+          {
+            "index": 148,
+            "start": 480.571,
+            "end": 482.044,
+            "text": "I just want a drink."
+          },
+          {
+            "index": 149,
+            "start": 482.143,
+            "end": 485.682,
+            "text": "Well, you're drinking a tall, frosty glass of arm wrestlin'."
+          },
+          {
+            "index": 150,
+            "start": 485.781,
+            "end": 486.916,
+            "text": "Catch my drift?"
+          },
+          {
+            "index": 151,
+            "start": 487.016,
+            "end": 489.118,
+            "text": "All right, bud, I'll participate."
+          },
+          {
+            "index": 152,
+            "start": 489.218,
+            "end": 492.121,
+            "text": "This picture's only a few minutes long, anyways."
+          },
+          {
+            "index": 153,
+            "start": 494.623,
+            "end": 496.459,
+            "text": "What the-- Eww!"
+          },
+          {
+            "index": 154,
+            "start": 496.558,
+            "end": 499.562,
+            "text": "Those are some filthy fingernails, Doc."
+          },
+          {
+            "index": 155,
+            "start": 499.662,
+            "end": 500.897,
+            "text": "Oh, no, they are?"
+          },
+          {
+            "index": 156,
+            "start": 500.996,
+            "end": 502.399,
+            "text": "That's not very sanitary."
+          },
+          {
+            "index": 157,
+            "start": 502.498,
+            "end": 504.2,
+            "text": "Wash 'em off in here, first."
+          },
+          {
+            "index": 158,
+            "start": 512.007,
+            "end": 514.043,
+            "text": "Ooh! Ya dang varmint!"
+          },
+          {
+            "index": 159,
+            "start": 514.142,
+            "end": 516.413,
+            "text": "Stop boondogglin' and square up."
+          },
+          {
+            "index": 160,
+            "start": 518.147,
+            "end": 519.782,
+            "text": "[Bugs] Coochie- coochie-coo!"
+          },
+          {
+            "index": 161,
+            "start": 519.883,
+            "end": 522.251,
+            "text": "[laughing]"
+          },
+          {
+            "index": 162,
+            "start": 522.35,
+            "end": 524.654,
+            "text": "-Stop that! -Uh, no problem, Doc."
+          },
+          {
+            "index": 163,
+            "start": 527.723,
+            "end": 529.191,
+            "text": "[chuckling]"
+          },
+          {
+            "index": 164,
+            "start": 529.291,
+            "end": 531.293,
+            "text": "Quit yer fooling, yer crazy rabbit!"
+          },
+          {
+            "index": 165,
+            "start": 531.394,
+            "end": 533.363,
+            "text": "You got it, bub. Scout's honor."
+          },
+          {
+            "index": 166,
+            "start": 535.664,
+            "end": 536.566,
+            "text": "[cracks]"
+          },
+          {
+            "index": 167,
+            "start": 538.9,
+            "end": 540.336,
+            "text": "[sizzling]"
+          },
+          {
+            "index": 168,
+            "start": 540.436,
+            "end": 543.139,
+            "text": "All right, no more funny business."
+          }
+        ]
+      }
     }
   ]
 }
