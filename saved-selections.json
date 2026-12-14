@@ -183080,6 +183080,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "a67e5b6b-9ae2-4bca-92c8-1e585ea93a67",
+      "createdAt": "2026-12-14T04:07:53.735278Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "I don't belong",
+        "startOffset": 4,
+        "endOffset": 18,
+        "cueIndex": 356,
+        "cueStart": 987.42,
+        "cueEnd": 989.523,
+        "cueText": "and I don't belong."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 989.729,
+        "bottomCueIndex": 356,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "I don't belong",
+      "context": {
+        "bottom": [
+          {
+            "index": 346,
+            "start": 946.813,
+            "end": 949.883,
+            "text": "You know what? That mushroom's not the only thing that's leaving."
+          },
+          {
+            "index": 347,
+            "start": 952.886,
+            "end": 953.854,
+            "text": "Car keys, please."
+          },
+          {
+            "index": 348,
+            "start": 961.995,
+            "end": 962.996,
+            "text": "(GRUNTS)"
+          },
+          {
+            "index": 349,
+            "start": 968.669,
+            "end": 970.403,
+            "text": "Look at this money!"
+          },
+          {
+            "index": 350,
+            "start": 970.436,
+            "end": 973.139,
+            "text": "This one has a moose, this one has a beaver,"
+          },
+          {
+            "index": 351,
+            "start": 973.173,
+            "end": 974.174,
+            "text": "and they all have Elton John on the back."
+          },
+          {
+            "index": 352,
+            "start": 976.409,
+            "end": 977.978,
+            "text": "When I moved to the States,"
+          },
+          {
+            "index": 353,
+            "start": 978.011,
+            "end": 980.547,
+            "text": "I swore to myself, I wasn't going to change."
+          },
+          {
+            "index": 354,
+            "start": 980.581,
+            "end": 983.85,
+            "text": "And yet, here I am, in the most Canadian place in the universe,"
+          },
+          {
+            "index": 355,
+            "start": 983.884,
+            "end": 987.387,
+            "text": "Tim Hortons, around the corner from the Hockey Hall of Fame,"
+          },
+          {
+            "index": 356,
+            "start": 987.42,
+            "end": 989.523,
+            "text": "and I don't belong."
+          },
+          {
+            "index": 357,
+            "start": 989.556,
+            "end": 991.057,
+            "text": "It's like I don't have a country."
+          },
+          {
+            "index": 358,
+            "start": 992.559,
+            "end": 993.56,
+            "text": "Okay, that's it."
+          },
+          {
+            "index": 359,
+            "start": 995.896,
+            "end": 997.163,
+            "text": "Attention, Canada!"
+          },
+          {
+            "index": 360,
+            "start": 998.231,
+            "end": 1000.967,
+            "text": "I am Barney from America."
+          },
+          {
+            "index": 361,
+            "start": 1001.001,
+            "end": 1003.369,
+            "text": "And I'm here to fix your backward‐ass country."
+          },
+          {
+            "index": 362,
+            "start": 1003.403,
+            "end": 1006.072,
+            "text": "Number one. Get real money."
+          },
+          {
+            "index": 363,
+            "start": 1006.106,
+            "end": 1009.91,
+            "text": "Don't know what board game this came from, but it's a joke."
+          },
+          {
+            "index": 364,
+            "start": 1009.943,
+            "end": 1012.713,
+            "text": "Number two, and this is the biggie,"
+          },
+          {
+            "index": 365,
+            "start": 1012.746,
+            "end": 1016.517,
+            "text": "quit letting awesome chicks like Robin Scherbatsky get away"
+          },
+          {
+            "index": 366,
+            "start": 1016.55,
+            "end": 1018.218,
+            "text": "because, guess what? You don't want her?"
+          }
+        ]
+      }
     }
   ]
 }
