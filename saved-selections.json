@@ -176042,6 +176042,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "ffa71529-5309-4ac0-9c3c-1be0465c9081",
+      "createdAt": "2026-12-14T02:27:56.161038Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "most certainly",
+        "startOffset": 3,
+        "endOffset": 17,
+        "cueIndex": 60,
+        "cueStart": 178.579,
+        "cueEnd": 180.013,
+        "cueText": "We most certainly did."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 179.842,
+        "bottomCueIndex": 60,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "most certainly",
+      "context": {
+        "bottom": [
+          {
+            "index": 50,
+            "start": 153.687,
+            "end": 157.457,
+            "text": "I got a variety of jerky. I got six cans of Tantrum."
+          },
+          {
+            "index": 51,
+            "start": 157.49,
+            "end": 160.026,
+            "text": "Well, four. One burned through the can, the other one I drank already."
+          },
+          {
+            "index": 52,
+            "start": 160.06,
+            "end": 163.163,
+            "text": "(GRUNTS) Tantrum!"
+          },
+          {
+            "index": 53,
+            "start": 163.196,
+            "end": 165.532,
+            "text": "I am so psyched! Marshall and I haven't done something"
+          },
+          {
+            "index": 54,
+            "start": 165.566,
+            "end": 167.467,
+            "text": "just the two of us for so long."
+          },
+          {
+            "index": 55,
+            "start": 167.501,
+            "end": 170.571,
+            "text": "Ever since he got married, he's turned from an \"I\" to a \"we.\""
+          },
+          {
+            "index": 56,
+            "start": 170.604,
+            "end": 172.806,
+            "text": "What do you mean? Think about it."
+          },
+          {
+            "index": 57,
+            "start": 172.839,
+            "end": 174.908,
+            "text": "Hey, haven't seen you all week. How you doing?"
+          },
+          {
+            "index": 58,
+            "start": 174.941,
+            "end": 177.21,
+            "text": "We're doing great."
+          },
+          {
+            "index": 59,
+            "start": 177.243,
+            "end": 178.545,
+            "text": "Did you watch the Jets game?"
+          },
+          {
+            "index": 60,
+            "start": 178.579,
+            "end": 180.013,
+            "text": "We most certainly did."
+          },
+          {
+            "index": 61,
+            "start": 181.515,
+            "end": 183.183,
+            "text": "How'd things go at the doctor?"
+          },
+          {
+            "index": 62,
+            "start": 183.216,
+            "end": 185.652,
+            "text": "We no longer have a hemorrhoid problem."
+          },
+          {
+            "index": 63,
+            "start": 188.689,
+            "end": 189.79,
+            "text": "Hmm."
+          },
+          {
+            "index": 64,
+            "start": 189.823,
+            "end": 190.991,
+            "text": "You guys will not believe this."
+          },
+          {
+            "index": 65,
+            "start": 191.024,
+            "end": 193.493,
+            "text": "I've been talking to my lawyer all morning."
+          },
+          {
+            "index": 66,
+            "start": 193.527,
+            "end": 195.529,
+            "text": "You know that guy I had a slight disagreement with at the Hoser Hut?"
+          },
+          {
+            "index": 67,
+            "start": 195.562,
+            "end": 197.13,
+            "text": "He's filing assault charges."
+          },
+          {
+            "index": 68,
+            "start": 197.163,
+            "end": 198.364,
+            "text": "(SCREAMING) Come on!"
+          },
+          {
+            "index": 69,
+            "start": 198.398,
+            "end": 200.967,
+            "text": "I broke his nose with a chair."
+          },
+          {
+            "index": 70,
+            "start": 201.001,
+            "end": 203.069,
+            "text": "And now, apparently, I might end up getting deported."
+          }
+        ]
+      }
     }
   ]
 }
