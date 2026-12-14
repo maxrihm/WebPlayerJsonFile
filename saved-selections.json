@@ -168965,6 +168965,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "037875d0-2426-4985-82b4-ee95976ba8c4",
+      "createdAt": "2026-12-14T01:22:49.832020Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "tweeting",
+        "startOffset": 14,
+        "endOffset": 22,
+        "cueIndex": 47,
+        "cueStart": 169.173,
+        "cueEnd": 170.575,
+        "cueText": "-Ooh! -[birds tweeting]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 173.619,
+        "bottomCueIndex": 47,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "tweeting",
+      "context": {
+        "bottom": [
+          {
+            "index": 37,
+            "start": 143.713,
+            "end": 145.884,
+            "text": "Looks like they're marked pretty clearly."
+          },
+          {
+            "index": 38,
+            "start": 149.686,
+            "end": 151.79,
+            "text": "Kind of a bad time for acupuncture."
+          },
+          {
+            "index": 39,
+            "start": 155.727,
+            "end": 156.695,
+            "text": "[grunts]"
+          },
+          {
+            "index": 40,
+            "start": 156.794,
+            "end": 158.097,
+            "text": "Ooh, a torch!"
+          },
+          {
+            "index": 41,
+            "start": 158.196,
+            "end": 159.564,
+            "text": "Daffy!"
+          },
+          {
+            "index": 42,
+            "start": 160.497,
+            "end": 161.934,
+            "text": "Huh, a light switch!"
+          },
+          {
+            "index": 43,
+            "start": 162.033,
+            "end": 163.335,
+            "text": "Wha..."
+          },
+          {
+            "index": 44,
+            "start": 163.434,
+            "end": 164.769,
+            "text": "You know, I've been wanting to read this."
+          },
+          {
+            "index": 45,
+            "start": 166.237,
+            "end": 167.772,
+            "text": "Hmm, kind of crooked."
+          },
+          {
+            "index": 46,
+            "start": 167.872,
+            "end": 169.074,
+            "text": "[horse neighing]"
+          },
+          {
+            "index": 47,
+            "start": 169.173,
+            "end": 170.575,
+            "text": "-Ooh! -[birds tweeting]"
+          },
+          {
+            "index": 48,
+            "start": 171.743,
+            "end": 173.412,
+            "text": "[bell dings]"
+          },
+          {
+            "index": 49,
+            "start": 173.511,
+            "end": 175.214,
+            "text": "Nice to meet you, chum."
+          },
+          {
+            "index": 50,
+            "start": 177.347,
+            "end": 179.318,
+            "text": "[Porky screaming]"
+          },
+          {
+            "index": 51,
+            "start": 179.416,
+            "end": 180.885,
+            "text": "[elevator bell dings]"
+          },
+          {
+            "index": 52,
+            "start": 181.919,
+            "end": 183.155,
+            "text": "Porky, look!"
+          },
+          {
+            "index": 53,
+            "start": 183.248,
+            "end": 185.925,
+            "text": "The treasure of the Monkey Bird Temple!"
+          },
+          {
+            "index": 54,
+            "start": 186.924,
+            "end": 188.393,
+            "text": "[both yelping]"
+          },
+          {
+            "index": 55,
+            "start": 189.793,
+            "end": 191.33,
+            "text": "What's with all the banana peels?"
+          },
+          {
+            "index": 56,
+            "start": 191.428,
+            "end": 194.166,
+            "text": "And all these Monkey Bird Monthly magazines."
+          },
+          {
+            "index": 57,
+            "start": 194.264,
+            "end": 196.101,
+            "text": "Whoever lives here is a real pig!"
+          }
+        ]
+      }
     }
   ]
 }
