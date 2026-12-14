@@ -175277,6 +175277,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "1ac7b41b-c638-4a18-bcad-9fff1d9dd5f7",
+      "createdAt": "2026-12-14T02:22:02.442850Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "cantaloupe",
+        "startOffset": 29,
+        "endOffset": 39,
+        "cueIndex": 33,
+        "cueStart": 92.258,
+        "cueEnd": 94.728,
+        "cueText": "and had a bong made out of a cantaloupe."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 93.706,
+        "bottomCueIndex": 33,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "cantaloupe",
+      "context": {
+        "bottom": [
+          {
+            "index": 23,
+            "start": 65.866,
+            "end": 68.201,
+            "text": "Anyway, speaking of food, Marshall, I've got some bad news."
+          },
+          {
+            "index": 24,
+            "start": 68.234,
+            "end": 70.637,
+            "text": "Just read online, Gazzola's is closing."
+          },
+          {
+            "index": 25,
+            "start": 70.671,
+            "end": 72.806,
+            "text": "No! What's Gazzola's?"
+          },
+          {
+            "index": 26,
+            "start": 72.839,
+            "end": 75.842,
+            "text": "A filthy mecca of spectacular if undercooked pizza"
+          },
+          {
+            "index": 27,
+            "start": 75.876,
+            "end": 78.912,
+            "text": "located at 316 Kinzie Street, Chicago, Illinois."
+          },
+          {
+            "index": 28,
+            "start": 78.945,
+            "end": 81.548,
+            "text": "Back in college, Ted and I used to take these crazy road trips"
+          },
+          {
+            "index": 29,
+            "start": 81.582,
+            "end": 84.384,
+            "text": "from Connecticut all the way to Chicago just for a Gazzola's pizza."
+          },
+          {
+            "index": 30,
+            "start": 84.417,
+            "end": 88.288,
+            "text": "Twenty‐two hours. No map. We'd just jump in the Fiero and drive."
+          },
+          {
+            "index": 31,
+            "start": 88.321,
+            "end": 90.19,
+            "text": "We were like Lewis and Clark,"
+          },
+          {
+            "index": 32,
+            "start": 90.223,
+            "end": 92.225,
+            "text": "if Lewis and Clark peed in empty soda bottles"
+          },
+          {
+            "index": 33,
+            "start": 92.258,
+            "end": 94.728,
+            "text": "and had a bong made out of a cantaloupe."
+          },
+          {
+            "index": 34,
+            "start": 94.761,
+            "end": 99.232,
+            "text": "Man, those Gazzola's trips, that's when we really became bros."
+          },
+          {
+            "index": 35,
+            "start": 99.265,
+            "end": 101.067,
+            "text": "We ate nothing but jerky."
+          },
+          {
+            "index": 36,
+            "start": 101.101,
+            "end": 102.836,
+            "text": "Drank nothing but Tantrum."
+          },
+          {
+            "index": 37,
+            "start": 102.869,
+            "end": 104.705,
+            "text": "OLDER TED: Ah, Tantrum."
+          },
+          {
+            "index": 38,
+            "start": 104.738,
+            "end": 107.674,
+            "text": "Tantrum was a soft drink with the highest caffeine content"
+          },
+          {
+            "index": 39,
+            "start": 107.708,
+            "end": 109.91,
+            "text": "legally available over the counter."
+          },
+          {
+            "index": 40,
+            "start": 109.943,
+            "end": 113.413,
+            "text": "It was eventually discontinued after an extensive study by the FDA ."
+          },
+          {
+            "index": 41,
+            "start": 117.518,
+            "end": 120.621,
+            "text": "Oh, man, we went through a whole case of Tantrum one trip."
+          },
+          {
+            "index": 42,
+            "start": 120.654,
+            "end": 123.189,
+            "text": "I was color‐blind for two weeks after that."
+          },
+          {
+            "index": 43,
+            "start": 123.223,
+            "end": 126.627,
+            "text": "I think that's the reason that I pass out when I hear church bells."
+          }
+        ]
+      }
     }
   ]
 }
