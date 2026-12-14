@@ -176195,6 +176195,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "e11488db-a0cd-4217-9e2f-4afc0a31cd70",
+      "createdAt": "2026-12-14T02:29:57.625223Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "Welcome aboard",
+        "startOffset": 25,
+        "endOffset": 39,
+        "cueIndex": 76,
+        "cueStart": 214.28,
+        "cueEnd": 216.517,
+        "cueText": "Perfect. Problem solved. Welcome aboard."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 217.188,
+        "bottomCueIndex": 76,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "Welcome aboard",
+      "context": {
+        "bottom": [
+          {
+            "index": 66,
+            "start": 193.527,
+            "end": 195.529,
+            "text": "You know that guy I had a slight disagreement with at the Hoser Hut?"
+          },
+          {
+            "index": 67,
+            "start": 195.562,
+            "end": 197.13,
+            "text": "He's filing assault charges."
+          },
+          {
+            "index": 68,
+            "start": 197.163,
+            "end": 198.364,
+            "text": "(SCREAMING) Come on!"
+          },
+          {
+            "index": 69,
+            "start": 198.398,
+            "end": 200.967,
+            "text": "I broke his nose with a chair."
+          },
+          {
+            "index": 70,
+            "start": 201.001,
+            "end": 203.069,
+            "text": "And now, apparently, I might end up getting deported."
+          },
+          {
+            "index": 71,
+            "start": 203.103,
+            "end": 204.971,
+            "text": "Oh, my God, that sucks! Yeah."
+          },
+          {
+            "index": 72,
+            "start": 205.005,
+            "end": 206.873,
+            "text": "I'm gonna go do push‐ups in the kitchen."
+          },
+          {
+            "index": 73,
+            "start": 206.907,
+            "end": 208.675,
+            "text": "Tantrum! (GRUNTS)"
+          },
+          {
+            "index": 74,
+            "start": 208.709,
+            "end": 211.745,
+            "text": "Well, there's only one possible way to avoid getting deported."
+          },
+          {
+            "index": 75,
+            "start": 211.778,
+            "end": 214.247,
+            "text": "My lawyer said I can become an American citizen."
+          },
+          {
+            "index": 76,
+            "start": 214.28,
+            "end": 216.517,
+            "text": "Perfect. Problem solved. Welcome aboard."
+          },
+          {
+            "index": 77,
+            "start": 216.55,
+            "end": 220.186,
+            "text": "Well, it's not that simple. I'm a Canadian. I was born there."
+          },
+          {
+            "index": 78,
+            "start": 220.22,
+            "end": 222.789,
+            "text": "My family's there. It's who I am."
+          },
+          {
+            "index": 79,
+            "start": 222.823,
+            "end": 225.526,
+            "text": "I know, and it's provided us with a lot of laughs."
+          },
+          {
+            "index": 80,
+            "start": 225.559,
+            "end": 228.529,
+            "text": "But, Robin, if you want to live here, work here,"
+          },
+          {
+            "index": 81,
+            "start": 228.562,
+            "end": 231.832,
+            "text": "and throw chairs at people here, you have to do this."
+          },
+          {
+            "index": 82,
+            "start": 231.865,
+            "end": 234.3,
+            "text": "Well, there's a citizenship test tomorrow."
+          },
+          {
+            "index": 83,
+            "start": 234.334,
+            "end": 236.236,
+            "text": "(MUTTERING) I'll think about it."
+          },
+          {
+            "index": 84,
+            "start": 236.269,
+            "end": 238.639,
+            "text": "No, no, you have to do it. I'll help you study."
+          },
+          {
+            "index": 85,
+            "start": 238.672,
+            "end": 240.373,
+            "text": "We're gonna stay up all night long."
+          },
+          {
+            "index": 86,
+            "start": 240.406,
+            "end": 243.343,
+            "text": "I'm gonna drill you, and then we're gonna study."
+          }
+        ]
+      }
     }
   ]
 }
