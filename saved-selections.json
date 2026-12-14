@@ -189047,6 +189047,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "9798b1f0-fc7d-47fa-9e42-35e8a36e9ea5",
+      "createdAt": "2026-12-14T18:24:57.144070Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "exclaims",
+        "startOffset": 9,
+        "endOffset": 17,
+        "cueIndex": 94,
+        "cueStart": 299.841,
+        "cueEnd": 301.426,
+        "cueText": "[grunts, exclaims]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 302.679,
+        "bottomCueIndex": 94,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "exclaims",
+      "context": {
+        "bottom": [
+          {
+            "index": 84,
+            "start": 266.933,
+            "end": 268.143,
+            "text": "[people cheering]"
+          },
+          {
+            "index": 85,
+            "start": 268.184,
+            "end": 270.478,
+            "text": "Marvelous! Stupendous!"
+          },
+          {
+            "index": 86,
+            "start": 274.107,
+            "end": 275.734,
+            "text": "[fuse crackling]"
+          },
+          {
+            "index": 87,
+            "start": 282.866,
+            "end": 284.284,
+            "text": "[baseball game playing on TV]"
+          },
+          {
+            "index": 88,
+            "start": 285.535,
+            "end": 286.536,
+            "text": "Uh-oh."
+          },
+          {
+            "index": 89,
+            "start": 287.829,
+            "end": 288.872,
+            "text": "Whoop!"
+          },
+          {
+            "index": 90,
+            "start": 292.834,
+            "end": 294.502,
+            "text": "Whoa! Whoa!"
+          },
+          {
+            "index": 91,
+            "start": 295.462,
+            "end": 296.88,
+            "text": "Phew!"
+          },
+          {
+            "index": 92,
+            "start": 296.921,
+            "end": 298.131,
+            "text": "Huh?"
+          },
+          {
+            "index": 93,
+            "start": 298.214,
+            "end": 299.758,
+            "text": "Uh-uh-uh!"
+          },
+          {
+            "index": 94,
+            "start": 299.841,
+            "end": 301.426,
+            "text": "[grunts, exclaims]"
+          },
+          {
+            "index": 95,
+            "start": 302.135,
+            "end": 303.803,
+            "text": "[blows landing]"
+          },
+          {
+            "index": 96,
+            "start": 304.512,
+            "end": 306.431,
+            "text": "How'd that grab you, Doc?"
+          },
+          {
+            "index": 97,
+            "start": 306.514,
+            "end": 307.891,
+            "text": "[laughs]"
+          },
+          {
+            "index": 98,
+            "start": 307.974,
+            "end": 310.018,
+            "text": "Now, uh, where were we?"
+          },
+          {
+            "index": 99,
+            "start": 310.06,
+            "end": 312.145,
+            "text": "[sports commentator] And it's all tied up at the bottom of the ninth."
+          },
+          {
+            "index": 100,
+            "start": 312.729,
+            "end": 313.938,
+            "text": "Hey!"
+          },
+          {
+            "index": 101,
+            "start": 314.022,
+            "end": 315.44,
+            "text": "Birdwelder's at the plate."
+          },
+          {
+            "index": 102,
+            "start": 315.523,
+            "end": 317.734,
+            "text": "It's the final showdown and the pressure is on!"
+          },
+          {
+            "index": 103,
+            "start": 317.817,
+            "end": 319.027,
+            "text": "[metal crushing, creaking]"
+          },
+          {
+            "index": 104,
+            "start": 319.069,
+            "end": 320.362,
+            "text": "[growls]"
+          }
+        ]
+      }
     }
   ]
 }
