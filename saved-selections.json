@@ -172331,6 +172331,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "db5b77a0-a429-4b3a-9c2f-7c4e5682ac0d",
+      "createdAt": "2026-12-14T01:54:35.174493Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "boxed",
+        "startOffset": 29,
+        "endOffset": 34,
+        "cueIndex": 143,
+        "cueStart": 467.697,
+        "cueEnd": 471.067,
+        "cueText": "Wonder if this joint has any boxed carrot water."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 470.34,
+        "bottomCueIndex": 143,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "boxed",
+      "context": {
+        "bottom": [
+          {
+            "index": 133,
+            "start": 423.419,
+            "end": 425.355,
+            "text": "[guns firing]"
+          },
+          {
+            "index": 134,
+            "start": 427.856,
+            "end": 429.392,
+            "text": "[alarm buzzes]"
+          },
+          {
+            "index": 135,
+            "start": 429.492,
+            "end": 430.527,
+            "text": "[baby crying]"
+          },
+          {
+            "index": 136,
+            "start": 436.031,
+            "end": 438.134,
+            "text": "[heart beating]"
+          },
+          {
+            "index": 137,
+            "start": 440.769,
+            "end": 445.375,
+            "text": "Nobody can beat Yosemite Sam, the Arm Wrestling Champeen."
+          },
+          {
+            "index": 138,
+            "start": 446.542,
+            "end": 447.41,
+            "text": "[gulps]"
+          },
+          {
+            "index": 139,
+            "start": 449.612,
+            "end": 450.58,
+            "text": "[Sam] Next!"
+          },
+          {
+            "index": 140,
+            "start": 454.782,
+            "end": 459.556,
+            "text": "All right, which one of you stick-armed saddle suckers is next?"
+          },
+          {
+            "index": 141,
+            "start": 463.192,
+            "end": 465.962,
+            "text": "[panting] Phew!"
+          },
+          {
+            "index": 142,
+            "start": 466.062,
+            "end": 467.597,
+            "text": "It's hot out there."
+          },
+          {
+            "index": 143,
+            "start": 467.697,
+            "end": 471.067,
+            "text": "Wonder if this joint has any boxed carrot water."
+          },
+          {
+            "index": 144,
+            "start": 471.167,
+            "end": 473.636,
+            "text": "A-ha! A perfect victim."
+          },
+          {
+            "index": 145,
+            "start": 473.736,
+            "end": 477.139,
+            "text": "I'ma challenging you to an arm wrestlin' match, rabbit!"
+          },
+          {
+            "index": 146,
+            "start": 477.24,
+            "end": 479.008,
+            "text": "Arm wrestling? [chuckles]"
+          },
+          {
+            "index": 147,
+            "start": 479.108,
+            "end": 480.477,
+            "text": "No thanks, Doc."
+          },
+          {
+            "index": 148,
+            "start": 480.571,
+            "end": 482.044,
+            "text": "I just want a drink."
+          },
+          {
+            "index": 149,
+            "start": 482.143,
+            "end": 485.682,
+            "text": "Well, you're drinking a tall, frosty glass of arm wrestlin'."
+          },
+          {
+            "index": 150,
+            "start": 485.781,
+            "end": 486.916,
+            "text": "Catch my drift?"
+          },
+          {
+            "index": 151,
+            "start": 487.016,
+            "end": 489.118,
+            "text": "All right, bud, I'll participate."
+          },
+          {
+            "index": 152,
+            "start": 489.218,
+            "end": 492.121,
+            "text": "This picture's only a few minutes long, anyways."
+          },
+          {
+            "index": 153,
+            "start": 494.623,
+            "end": 496.459,
+            "text": "What the-- Eww!"
+          }
+        ]
+      }
     }
   ]
 }
