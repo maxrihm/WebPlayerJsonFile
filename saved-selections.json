@@ -180173,6 +180173,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "95ad17ac-0e00-493c-89a1-17dc5e267191",
+      "createdAt": "2026-12-14T02:56:27.849506Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "reschedule",
+        "startOffset": 18,
+        "endOffset": 28,
+        "cueIndex": 246,
+        "cueStart": 670.937,
+        "cueEnd": 673.674,
+        "cueText": "I suppose I could reschedule my pedicure."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 672.075,
+        "bottomCueIndex": 246,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "reschedule",
+      "context": {
+        "bottom": [
+          {
+            "index": 236,
+            "start": 641.875,
+            "end": 643.043,
+            "text": "It's a free country."
+          },
+          {
+            "index": 237,
+            "start": 643.076,
+            "end": 646.78,
+            "text": "(ALL SINGING) ♪ O Canada"
+          },
+          {
+            "index": 238,
+            "start": 646.813,
+            "end": 650.517,
+            "text": "♪ Our home and native land"
+          },
+          {
+            "index": 239,
+            "start": 650.551,
+            "end": 651.785,
+            "text": "(CRYING) Oh, God, I miss it."
+          },
+          {
+            "index": 240,
+            "start": 651.818,
+            "end": 654.988,
+            "text": "♪ True patriot love... ♪"
+          },
+          {
+            "index": 241,
+            "start": 655.021,
+            "end": 655.756,
+            "text": "(KNOCKING ON DOOR)"
+          },
+          {
+            "index": 242,
+            "start": 661.494,
+            "end": 664.898,
+            "text": "Hey, man. Sorry about what I said before. (SHUSHING)"
+          },
+          {
+            "index": 243,
+            "start": 664.931,
+            "end": 667.033,
+            "text": "You want to go to the store and get some beer?"
+          },
+          {
+            "index": 244,
+            "start": 667.067,
+            "end": 668.869,
+            "text": "(SOFT CLASSICAL MUSIC PLAYING)"
+          },
+          {
+            "index": 245,
+            "start": 668.902,
+            "end": 670.904,
+            "text": "Lily is asleep."
+          },
+          {
+            "index": 246,
+            "start": 670.937,
+            "end": 673.674,
+            "text": "I suppose I could reschedule my pedicure."
+          },
+          {
+            "index": 247,
+            "start": 673.707,
+            "end": 675.676,
+            "text": "What the hell? But only light beer"
+          },
+          {
+            "index": 248,
+            "start": 675.709,
+            "end": 676.877,
+            "text": "because we have a couples' hike in the morning."
+          },
+          {
+            "index": 249,
+            "start": 681.982,
+            "end": 683.083,
+            "text": "Dude, why are we pulling onto the highway?"
+          },
+          {
+            "index": 250,
+            "start": 686.052,
+            "end": 688.354,
+            "text": "Ted, where exactly are we going to get this beer?"
+          },
+          {
+            "index": 251,
+            "start": 689.389,
+            "end": 690.857,
+            "text": "Chicago."
+          },
+          {
+            "index": 252,
+            "start": 696.73,
+            "end": 698.732,
+            "text": "What are you doing? We can't just leave Lily."
+          },
+          {
+            "index": 253,
+            "start": 698.765,
+            "end": 700.466,
+            "text": "When she wakes up, she's going to freak!"
+          },
+          {
+            "index": 254,
+            "start": 700.5,
+            "end": 702.302,
+            "text": "She'll have a back rub and a crumpet."
+          },
+          {
+            "index": 255,
+            "start": 702.335,
+            "end": 705.639,
+            "text": "She'll be fine. Relax. Have some fun."
+          },
+          {
+            "index": 256,
+            "start": 705.672,
+            "end": 709.543,
+            "text": "I just abandoned my wife. How am I supposed to have fun?"
+          }
+        ]
+      }
     }
   ]
 }
