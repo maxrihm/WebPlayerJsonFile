@@ -183386,6 +183386,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "1d24ad3d-371f-49ae-8398-cec8f8259768",
+      "createdAt": "2026-12-14T04:09:16.602612Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "pointless",
+        "startOffset": 28,
+        "endOffset": 37,
+        "cueIndex": 370,
+        "cueStart": 1025.325,
+        "cueEnd": 1027.193,
+        "cueText": "You may now return to being pointless."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1027.402,
+        "bottomCueIndex": 370,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "pointless",
+      "context": {
+        "bottom": [
+          {
+            "index": 360,
+            "start": 998.231,
+            "end": 1000.967,
+            "text": "I am Barney from America."
+          },
+          {
+            "index": 361,
+            "start": 1001.001,
+            "end": 1003.369,
+            "text": "And I'm here to fix your backward‐ass country."
+          },
+          {
+            "index": 362,
+            "start": 1003.403,
+            "end": 1006.072,
+            "text": "Number one. Get real money."
+          },
+          {
+            "index": 363,
+            "start": 1006.106,
+            "end": 1009.91,
+            "text": "Don't know what board game this came from, but it's a joke."
+          },
+          {
+            "index": 364,
+            "start": 1009.943,
+            "end": 1012.713,
+            "text": "Number two, and this is the biggie,"
+          },
+          {
+            "index": 365,
+            "start": 1012.746,
+            "end": 1016.517,
+            "text": "quit letting awesome chicks like Robin Scherbatsky get away"
+          },
+          {
+            "index": 366,
+            "start": 1016.55,
+            "end": 1018.218,
+            "text": "because, guess what? You don't want her?"
+          },
+          {
+            "index": 367,
+            "start": 1018.251,
+            "end": 1020.286,
+            "text": "I'm planting my flag in her,"
+          },
+          {
+            "index": 368,
+            "start": 1020.32,
+            "end": 1022.355,
+            "text": "if you know what I mean, which you probably don't,"
+          },
+          {
+            "index": 369,
+            "start": 1022.388,
+            "end": 1025.291,
+            "text": "and getting her the hell out of here."
+          },
+          {
+            "index": 370,
+            "start": 1025.325,
+            "end": 1027.193,
+            "text": "You may now return to being pointless."
+          },
+          {
+            "index": 371,
+            "start": 1031.031,
+            "end": 1032.032,
+            "text": "(SIGHS)"
+          },
+          {
+            "index": 372,
+            "start": 1034.234,
+            "end": 1035.902,
+            "text": "Oh, this coffee is excellent."
+          },
+          {
+            "index": 373,
+            "start": 1038.772,
+            "end": 1040.273,
+            "text": "Oh, hey, fellas."
+          },
+          {
+            "index": 374,
+            "start": 1042.275,
+            "end": 1044.01,
+            "text": "It's called a tie."
+          },
+          {
+            "index": 375,
+            "start": 1055.155,
+            "end": 1057.29,
+            "text": "ROGERS: Sparky was my best friend,"
+          },
+          {
+            "index": 376,
+            "start": 1057.323,
+            "end": 1059.359,
+            "text": "but after I married Helen,"
+          },
+          {
+            "index": 377,
+            "start": 1059.392,
+            "end": 1063.163,
+            "text": "old Spark started to feel a little left out."
+          },
+          {
+            "index": 378,
+            "start": 1063.196,
+            "end": 1065.732,
+            "text": "For so long, it had been just me and him,"
+          },
+          {
+            "index": 379,
+            "start": 1065.766,
+            "end": 1069.87,
+            "text": "but now he suddenly felt like Helen had taken his place."
+          },
+          {
+            "index": 380,
+            "start": 1069.903,
+            "end": 1073.306,
+            "text": "What Sparky didn't realize was, even though I loved Helen,"
+          }
+        ]
+      }
     }
   ]
 }
