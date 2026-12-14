@@ -169424,6 +169424,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "ebbffd8c-d189-4e63-a7f7-7eda78ed1a18",
+      "createdAt": "2026-12-14T01:27:34.022976Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "Put your back into it",
+        "startOffset": 12,
+        "endOffset": 33,
+        "cueIndex": 71,
+        "cueStart": 221.459,
+        "cueEnd": 224.629,
+        "cueText": "Suck! Suck! Put your back into it!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 224.311,
+        "bottomCueIndex": 71,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "Put your back into it",
+      "context": {
+        "bottom": [
+          {
+            "index": 61,
+            "start": 201.038,
+            "end": 203.203,
+            "text": "I've been bitten by a snake!"
+          },
+          {
+            "index": 62,
+            "start": 203.307,
+            "end": 205.377,
+            "text": "You have to suck out the poison!"
+          },
+          {
+            "index": 63,
+            "start": 205.477,
+            "end": 207.146,
+            "text": "Suck poison?"
+          },
+          {
+            "index": 64,
+            "start": 207.244,
+            "end": 209.648,
+            "text": "Hurry, chum. Everything's going dark."
+          },
+          {
+            "index": 65,
+            "start": 211.015,
+            "end": 212.751,
+            "text": "[sucking]"
+          },
+          {
+            "index": 66,
+            "start": 212.849,
+            "end": 214.954,
+            "text": "The poison's rushing to my head!"
+          },
+          {
+            "index": 67,
+            "start": 215.052,
+            "end": 217.122,
+            "text": "-Hurry! -[sucking]"
+          },
+          {
+            "index": 68,
+            "start": 217.221,
+            "end": 218.924,
+            "text": "It's all over!"
+          },
+          {
+            "index": 69,
+            "start": 219.023,
+            "end": 220.059,
+            "text": "I'll save you, Daffy."
+          },
+          {
+            "index": 70,
+            "start": 220.157,
+            "end": 221.36,
+            "text": "Keep sucking."
+          },
+          {
+            "index": 71,
+            "start": 221.459,
+            "end": 224.629,
+            "text": "Suck! Suck! Put your back into it!"
+          },
+          {
+            "index": 72,
+            "start": 224.729,
+            "end": 225.597,
+            "text": "[sucking]"
+          },
+          {
+            "index": 73,
+            "start": 225.696,
+            "end": 227.967,
+            "text": "Okay, I got the treasure, let's go."
+          },
+          {
+            "index": 74,
+            "start": 228.065,
+            "end": 229.568,
+            "text": "Uh, whose leg is that?"
+          },
+          {
+            "index": 75,
+            "start": 233.103,
+            "end": 235.874,
+            "text": "[caws and whistles]"
+          },
+          {
+            "index": 76,
+            "start": 235.974,
+            "end": 237.237,
+            "text": "[both] The Monkey Bird!"
+          },
+          {
+            "index": 77,
+            "start": 237.341,
+            "end": 238.643,
+            "text": "[both scream]"
+          },
+          {
+            "index": 78,
+            "start": 240.077,
+            "end": 241.613,
+            "text": "[both screaming]"
+          },
+          {
+            "index": 79,
+            "start": 243.081,
+            "end": 244.883,
+            "text": "[cawing]"
+          },
+          {
+            "index": 80,
+            "start": 246.384,
+            "end": 247.752,
+            "text": "[growling]"
+          },
+          {
+            "index": 81,
+            "start": 251.221,
+            "end": 252.357,
+            "text": "[both scream]"
+          }
+        ]
+      }
     }
   ]
 }
