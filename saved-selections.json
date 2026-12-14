@@ -182621,6 +182621,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "a740f40f-8942-4c3e-af29-f567fcc10336",
+      "createdAt": "2026-12-14T04:06:15.361867Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "crawled away",
+        "startOffset": 33,
+        "endOffset": 45,
+        "cueIndex": 345,
+        "cueStart": 943.443,
+        "cueEnd": 944.545,
+        "cueText": "I think one of my mushrooms just crawled away."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 945.441,
+        "bottomCueIndex": 345,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "crawled away",
+      "context": {
+        "bottom": [
+          {
+            "index": 335,
+            "start": 915.816,
+            "end": 917.984,
+            "text": "This! This whole thing! We were having a perfectly nice trip,"
+          },
+          {
+            "index": 336,
+            "start": 918.018,
+            "end": 920.654,
+            "text": "and then you kidnapped me. You didn't even let me put on underwear!"
+          },
+          {
+            "index": 337,
+            "start": 920.687,
+            "end": 922.355,
+            "text": "We never used to put on underwear!"
+          },
+          {
+            "index": 338,
+            "start": 925.926,
+            "end": 928.028,
+            "text": "That was the fun of a bros' trip to Gazzola's!"
+          },
+          {
+            "index": 339,
+            "start": 928.061,
+            "end": 932.365,
+            "text": "We left everything and everyone behind. It was just you and me!"
+          },
+          {
+            "index": 340,
+            "start": 932.398,
+            "end": 934.801,
+            "text": "But now it's like you've disappeared into Lily."
+          },
+          {
+            "index": 341,
+            "start": 934.835,
+            "end": 936.67,
+            "text": "That is not true. It is true."
+          },
+          {
+            "index": 342,
+            "start": 936.703,
+            "end": 938.905,
+            "text": "You're not upset because you're worried she's mad."
+          },
+          {
+            "index": 343,
+            "start": 938.939,
+            "end": 940.574,
+            "text": "You're upset because you'd rather be with her, eating muffins"
+          },
+          {
+            "index": 344,
+            "start": 940.607,
+            "end": 943.409,
+            "text": "than here with me, eating this delicious..."
+          },
+          {
+            "index": 345,
+            "start": 943.443,
+            "end": 944.545,
+            "text": "I think one of my mushrooms just crawled away."
+          },
+          {
+            "index": 346,
+            "start": 946.813,
+            "end": 949.883,
+            "text": "You know what? That mushroom's not the only thing that's leaving."
+          },
+          {
+            "index": 347,
+            "start": 952.886,
+            "end": 953.854,
+            "text": "Car keys, please."
+          },
+          {
+            "index": 348,
+            "start": 961.995,
+            "end": 962.996,
+            "text": "(GRUNTS)"
+          },
+          {
+            "index": 349,
+            "start": 968.669,
+            "end": 970.403,
+            "text": "Look at this money!"
+          },
+          {
+            "index": 350,
+            "start": 970.436,
+            "end": 973.139,
+            "text": "This one has a moose, this one has a beaver,"
+          },
+          {
+            "index": 351,
+            "start": 973.173,
+            "end": 974.174,
+            "text": "and they all have Elton John on the back."
+          },
+          {
+            "index": 352,
+            "start": 976.409,
+            "end": 977.978,
+            "text": "When I moved to the States,"
+          },
+          {
+            "index": 353,
+            "start": 978.011,
+            "end": 980.547,
+            "text": "I swore to myself, I wasn't going to change."
+          },
+          {
+            "index": 354,
+            "start": 980.581,
+            "end": 983.85,
+            "text": "And yet, here I am, in the most Canadian place in the universe,"
+          },
+          {
+            "index": 355,
+            "start": 983.884,
+            "end": 987.387,
+            "text": "Tim Hortons, around the corner from the Hockey Hall of Fame,"
+          }
+        ]
+      }
     }
   ]
 }
