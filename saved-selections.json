@@ -172178,6 +172178,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "5cf1a353-1463-45d9-9274-db815adbeda6",
+      "createdAt": "2026-12-14T01:53:36.163810Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "Champeen",
+        "startOffset": 48,
+        "endOffset": 56,
+        "cueIndex": 137,
+        "cueStart": 440.769,
+        "cueEnd": 445.375,
+        "cueText": "Nobody can beat Yosemite Sam, the Arm Wrestling Champeen."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 444.092,
+        "bottomCueIndex": 137,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "Champeen",
+      "context": {
+        "bottom": [
+          {
+            "index": 127,
+            "start": 379.951,
+            "end": 381.987,
+            "text": "[music playing]"
+          },
+          {
+            "index": 128,
+            "start": 391.862,
+            "end": 394.934,
+            "text": "I claim this planet in the name of Mars."
+          },
+          {
+            "index": 129,
+            "start": 402.573,
+            "end": 405.177,
+            "text": "Aah, there we--"
+          },
+          {
+            "index": 130,
+            "start": 405.275,
+            "end": 407.446,
+            "text": "-Oh. -[blowing]"
+          },
+          {
+            "index": 131,
+            "start": 407.545,
+            "end": 409.148,
+            "text": "Well, that's deflating."
+          },
+          {
+            "index": 132,
+            "start": 415.844,
+            "end": 417.414,
+            "text": "[theme music playing]"
+          },
+          {
+            "index": 133,
+            "start": 423.419,
+            "end": 425.355,
+            "text": "[guns firing]"
+          },
+          {
+            "index": 134,
+            "start": 427.856,
+            "end": 429.392,
+            "text": "[alarm buzzes]"
+          },
+          {
+            "index": 135,
+            "start": 429.492,
+            "end": 430.527,
+            "text": "[baby crying]"
+          },
+          {
+            "index": 136,
+            "start": 436.031,
+            "end": 438.134,
+            "text": "[heart beating]"
+          },
+          {
+            "index": 137,
+            "start": 440.769,
+            "end": 445.375,
+            "text": "Nobody can beat Yosemite Sam, the Arm Wrestling Champeen."
+          },
+          {
+            "index": 138,
+            "start": 446.542,
+            "end": 447.41,
+            "text": "[gulps]"
+          },
+          {
+            "index": 139,
+            "start": 449.612,
+            "end": 450.58,
+            "text": "[Sam] Next!"
+          },
+          {
+            "index": 140,
+            "start": 454.782,
+            "end": 459.556,
+            "text": "All right, which one of you stick-armed saddle suckers is next?"
+          },
+          {
+            "index": 141,
+            "start": 463.192,
+            "end": 465.962,
+            "text": "[panting] Phew!"
+          },
+          {
+            "index": 142,
+            "start": 466.062,
+            "end": 467.597,
+            "text": "It's hot out there."
+          },
+          {
+            "index": 143,
+            "start": 467.697,
+            "end": 471.067,
+            "text": "Wonder if this joint has any boxed carrot water."
+          },
+          {
+            "index": 144,
+            "start": 471.167,
+            "end": 473.636,
+            "text": "A-ha! A perfect victim."
+          },
+          {
+            "index": 145,
+            "start": 473.736,
+            "end": 477.139,
+            "text": "I'ma challenging you to an arm wrestlin' match, rabbit!"
+          },
+          {
+            "index": 146,
+            "start": 477.24,
+            "end": 479.008,
+            "text": "Arm wrestling? [chuckles]"
+          },
+          {
+            "index": 147,
+            "start": 479.108,
+            "end": 480.477,
+            "text": "No thanks, Doc."
+          }
+        ]
+      }
     }
   ]
 }
