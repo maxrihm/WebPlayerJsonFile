@@ -172637,6 +172637,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "003dd4ec-823b-4452-8987-7341186fc384",
+      "createdAt": "2026-12-14T01:55:12.993031Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "frosty",
+        "startOffset": 30,
+        "endOffset": 36,
+        "cueIndex": 149,
+        "cueStart": 482.143,
+        "cueEnd": 485.682,
+        "cueText": "Well, you're drinking a tall, frosty glass of arm wrestlin'."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 485.315,
+        "bottomCueIndex": 149,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "frosty",
+      "context": {
+        "bottom": [
+          {
+            "index": 139,
+            "start": 449.612,
+            "end": 450.58,
+            "text": "[Sam] Next!"
+          },
+          {
+            "index": 140,
+            "start": 454.782,
+            "end": 459.556,
+            "text": "All right, which one of you stick-armed saddle suckers is next?"
+          },
+          {
+            "index": 141,
+            "start": 463.192,
+            "end": 465.962,
+            "text": "[panting] Phew!"
+          },
+          {
+            "index": 142,
+            "start": 466.062,
+            "end": 467.597,
+            "text": "It's hot out there."
+          },
+          {
+            "index": 143,
+            "start": 467.697,
+            "end": 471.067,
+            "text": "Wonder if this joint has any boxed carrot water."
+          },
+          {
+            "index": 144,
+            "start": 471.167,
+            "end": 473.636,
+            "text": "A-ha! A perfect victim."
+          },
+          {
+            "index": 145,
+            "start": 473.736,
+            "end": 477.139,
+            "text": "I'ma challenging you to an arm wrestlin' match, rabbit!"
+          },
+          {
+            "index": 146,
+            "start": 477.24,
+            "end": 479.008,
+            "text": "Arm wrestling? [chuckles]"
+          },
+          {
+            "index": 147,
+            "start": 479.108,
+            "end": 480.477,
+            "text": "No thanks, Doc."
+          },
+          {
+            "index": 148,
+            "start": 480.571,
+            "end": 482.044,
+            "text": "I just want a drink."
+          },
+          {
+            "index": 149,
+            "start": 482.143,
+            "end": 485.682,
+            "text": "Well, you're drinking a tall, frosty glass of arm wrestlin'."
+          },
+          {
+            "index": 150,
+            "start": 485.781,
+            "end": 486.916,
+            "text": "Catch my drift?"
+          },
+          {
+            "index": 151,
+            "start": 487.016,
+            "end": 489.118,
+            "text": "All right, bud, I'll participate."
+          },
+          {
+            "index": 152,
+            "start": 489.218,
+            "end": 492.121,
+            "text": "This picture's only a few minutes long, anyways."
+          },
+          {
+            "index": 153,
+            "start": 494.623,
+            "end": 496.459,
+            "text": "What the-- Eww!"
+          },
+          {
+            "index": 154,
+            "start": 496.558,
+            "end": 499.562,
+            "text": "Those are some filthy fingernails, Doc."
+          },
+          {
+            "index": 155,
+            "start": 499.662,
+            "end": 500.897,
+            "text": "Oh, no, they are?"
+          },
+          {
+            "index": 156,
+            "start": 500.996,
+            "end": 502.399,
+            "text": "That's not very sanitary."
+          },
+          {
+            "index": 157,
+            "start": 502.498,
+            "end": 504.2,
+            "text": "Wash 'em off in here, first."
+          },
+          {
+            "index": 158,
+            "start": 512.007,
+            "end": 514.043,
+            "text": "Ooh! Ya dang varmint!"
+          },
+          {
+            "index": 159,
+            "start": 514.142,
+            "end": 516.413,
+            "text": "Stop boondogglin' and square up."
+          }
+        ]
+      }
     }
   ]
 }
