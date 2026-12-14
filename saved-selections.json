@@ -176960,6 +176960,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "9a6dc2be-b67e-4ecf-be79-0e940c1248ad",
+      "createdAt": "2026-12-14T02:38:10.754178Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "trooper",
+        "startOffset": 19,
+        "endOffset": 26,
+        "cueIndex": 128,
+        "cueStart": 342.242,
+        "cueEnd": 344.244,
+        "cueText": "We'll pass a state trooper!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 344.99,
+        "bottomCueIndex": 128,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "trooper",
+      "context": {
+        "bottom": [
+          {
+            "index": 118,
+            "start": 309.71,
+            "end": 311.945,
+            "text": "I did. I just pee a lot. You'll see."
+          },
+          {
+            "index": 119,
+            "start": 319.82,
+            "end": 322.789,
+            "text": "Don't worry, we'll get out on the road, it'll be just like old times."
+          },
+          {
+            "index": 120,
+            "start": 322.823,
+            "end": 324.691,
+            "text": "OLDER TED: It wasn't."
+          },
+          {
+            "index": 121,
+            "start": 324.725,
+            "end": 327.794,
+            "text": "(BOTH SINGING ALONG) ♪ And I would walk 500 miles"
+          },
+          {
+            "index": 122,
+            "start": 327.828,
+            "end": 330.731,
+            "text": "♪ And I would walk 500 more... ♪"
+          },
+          {
+            "index": 123,
+            "start": 332.232,
+            "end": 334.167,
+            "text": "Sugar snap pea?"
+          },
+          {
+            "index": 124,
+            "start": 334.2,
+            "end": 336.202,
+            "text": "Pea, that reminds me. I have to pee."
+          },
+          {
+            "index": 125,
+            "start": 337.203,
+            "end": 338.404,
+            "text": "(BOTH LAUGHING)"
+          },
+          {
+            "index": 126,
+            "start": 338.438,
+            "end": 340.206,
+            "text": "Okay, straight, straight, straight."
+          },
+          {
+            "index": 127,
+            "start": 340.24,
+            "end": 342.208,
+            "text": "Now, wait, a little to the left."
+          },
+          {
+            "index": 128,
+            "start": 342.242,
+            "end": 344.244,
+            "text": "We'll pass a state trooper!"
+          },
+          {
+            "index": 129,
+            "start": 346.012,
+            "end": 347.18,
+            "text": "Punch buggy yellow!"
+          },
+          {
+            "index": 130,
+            "start": 347.213,
+            "end": 348.615,
+            "text": "(EXCLAIMS IN PAIN)"
+          },
+          {
+            "index": 131,
+            "start": 348.649,
+            "end": 350.083,
+            "text": "Yellow, that reminds me. I have to pee."
+          },
+          {
+            "index": 132,
+            "start": 351.417,
+            "end": 352.853,
+            "text": "(POP MUSIC BLARING ON RADIO)"
+          },
+          {
+            "index": 133,
+            "start": 353.987,
+            "end": 355.488,
+            "text": "Thank you!"
+          },
+          {
+            "index": 134,
+            "start": 358.825,
+            "end": 360.293,
+            "text": "Great."
+          },
+          {
+            "index": 135,
+            "start": 360.326,
+            "end": 361.995,
+            "text": "Hey, Ted... You can't have to go again."
+          },
+          {
+            "index": 136,
+            "start": 362.028,
+            "end": 364.164,
+            "text": "It's not humanly possible."
+          },
+          {
+            "index": 137,
+            "start": 364.197,
+            "end": 366.833,
+            "text": "No, I was just going to say maybe we should listen to something."
+          },
+          {
+            "index": 138,
+            "start": 366.867,
+            "end": 369.102,
+            "text": "That's a great idea. I think I have some Jerky Boys."
+          }
+        ]
+      }
     }
   ]
 }
