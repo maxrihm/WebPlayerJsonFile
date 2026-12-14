@@ -169730,6 +169730,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "7a8e2c39-2edd-4b47-8515-a2cb5a21a475",
+      "createdAt": "2026-12-14T01:28:35.706994Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "So long",
+        "startOffset": 7,
+        "endOffset": 14,
+        "cueIndex": 84,
+        "cueStart": 256.46,
+        "cueEnd": 258.83,
+        "cueText": "[both] So long, Monkey Bird!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 259.575,
+        "bottomCueIndex": 84,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "So long",
+      "context": {
+        "bottom": [
+          {
+            "index": 74,
+            "start": 228.065,
+            "end": 229.568,
+            "text": "Uh, whose leg is that?"
+          },
+          {
+            "index": 75,
+            "start": 233.103,
+            "end": 235.874,
+            "text": "[caws and whistles]"
+          },
+          {
+            "index": 76,
+            "start": 235.974,
+            "end": 237.237,
+            "text": "[both] The Monkey Bird!"
+          },
+          {
+            "index": 77,
+            "start": 237.341,
+            "end": 238.643,
+            "text": "[both scream]"
+          },
+          {
+            "index": 78,
+            "start": 240.077,
+            "end": 241.613,
+            "text": "[both screaming]"
+          },
+          {
+            "index": 79,
+            "start": 243.081,
+            "end": 244.883,
+            "text": "[cawing]"
+          },
+          {
+            "index": 80,
+            "start": 246.384,
+            "end": 247.752,
+            "text": "[growling]"
+          },
+          {
+            "index": 81,
+            "start": 251.221,
+            "end": 252.357,
+            "text": "[both scream]"
+          },
+          {
+            "index": 82,
+            "start": 253.792,
+            "end": 254.693,
+            "text": "[grunts]"
+          },
+          {
+            "index": 83,
+            "start": 255.326,
+            "end": 256.361,
+            "text": "[both chuckling]"
+          },
+          {
+            "index": 84,
+            "start": 256.46,
+            "end": 258.83,
+            "text": "[both] So long, Monkey Bird!"
+          },
+          {
+            "index": 85,
+            "start": 258.929,
+            "end": 260.665,
+            "text": "[growling]"
+          },
+          {
+            "index": 86,
+            "start": 260.76,
+            "end": 262.001,
+            "text": "[both screaming]"
+          },
+          {
+            "index": 87,
+            "start": 263,
+            "end": 264.736,
+            "text": "[both whimpering]"
+          },
+          {
+            "index": 88,
+            "start": 267.005,
+            "end": 268.44,
+            "text": "[growling]"
+          },
+          {
+            "index": 89,
+            "start": 268.54,
+            "end": 271.776,
+            "text": "[both screaming]"
+          },
+          {
+            "index": 90,
+            "start": 273.277,
+            "end": 276.515,
+            "text": "[all chuckling]"
+          },
+          {
+            "index": 91,
+            "start": 276.608,
+            "end": 279.618,
+            "text": "Look at your face. You look like a complete idiot!"
+          },
+          {
+            "index": 92,
+            "start": 283.12,
+            "end": 284.456,
+            "text": "[both whimpering]"
+          },
+          {
+            "index": 93,
+            "start": 285.489,
+            "end": 286.691,
+            "text": "[Monkey Bird growling]"
+          },
+          {
+            "index": 94,
+            "start": 286.79,
+            "end": 289.995,
+            "text": "Before you destroy us, I must say..."
+          }
+        ]
+      }
     }
   ]
 }
