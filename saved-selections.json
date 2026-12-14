@@ -184916,6 +184916,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "f10a82be-d946-45c9-a86e-5e64bc9556cf",
+      "createdAt": "2026-12-14T04:17:00.665431Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "pampered",
+        "startOffset": 18,
+        "endOffset": 26,
+        "cueIndex": 430,
+        "cueStart": 1205.271,
+        "cueEnd": 1206.873,
+        "cueText": "Crumpet Manor had pampered Lily"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1205.908,
+        "bottomCueIndex": 430,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "pampered",
+      "context": {
+        "bottom": [
+          {
+            "index": 420,
+            "start": 1171.104,
+            "end": 1173.306,
+            "text": "Instead of being a woman with no country,"
+          },
+          {
+            "index": 421,
+            "start": 1173.339,
+            "end": 1175.241,
+            "text": "I'm going to be a woman with two."
+          },
+          {
+            "index": 422,
+            "start": 1175.275,
+            "end": 1176.743,
+            "text": "I see."
+          },
+          {
+            "index": 423,
+            "start": 1176.777,
+            "end": 1178.545,
+            "text": "You understand?"
+          },
+          {
+            "index": 424,
+            "start": 1178.579,
+            "end": 1181.081,
+            "text": "No, I can see out of my left eye again."
+          },
+          {
+            "index": 425,
+            "start": 1189.756,
+            "end": 1192.292,
+            "text": "Hey, baby? Baby?"
+          },
+          {
+            "index": 426,
+            "start": 1192.325,
+            "end": 1194.127,
+            "text": "Mmm‐hmm? Yeah?"
+          },
+          {
+            "index": 427,
+            "start": 1194.16,
+            "end": 1195.829,
+            "text": "I'm so sorry that we left you."
+          },
+          {
+            "index": 428,
+            "start": 1198.398,
+            "end": 1199.866,
+            "text": "Did you go somewhere, sweetie?"
+          },
+          {
+            "index": 429,
+            "start": 1203.57,
+            "end": 1205.238,
+            "text": "OLDER TED: Yes, kids, it turns out"
+          },
+          {
+            "index": 430,
+            "start": 1205.271,
+            "end": 1206.873,
+            "text": "Crumpet Manor had pampered Lily"
+          },
+          {
+            "index": 431,
+            "start": 1206.907,
+            "end": 1209.576,
+            "text": "into a nearly comatose state of relaxation."
+          },
+          {
+            "index": 432,
+            "start": 1209.61,
+            "end": 1211.645,
+            "text": "She didn't even notice we were gone."
+          },
+          {
+            "index": 433,
+            "start": 1211.678,
+            "end": 1213.446,
+            "text": "(CELL PHONE VIBRATING)"
+          },
+          {
+            "index": 434,
+            "start": 1213.479,
+            "end": 1215.081,
+            "text": "(MOANING)"
+          },
+          {
+            "index": 435,
+            "start": 1216.55,
+            "end": 1217.518,
+            "text": "(CELL PHONE VIBRATING)"
+          },
+          {
+            "index": 436,
+            "start": 1217.551,
+            "end": 1219.019,
+            "text": "Oh!"
+          },
+          {
+            "index": 437,
+            "start": 1221.722,
+            "end": 1223.489,
+            "text": "Oh, yeah..."
+          },
+          {
+            "index": 438,
+            "start": 1224.658,
+            "end": 1226.693,
+            "text": "So, I had a great time, too."
+          },
+          {
+            "index": 439,
+            "start": 1226.727,
+            "end": 1229.696,
+            "text": "That's good. And I'm so sorry you didn't get any pizza."
+          },
+          {
+            "index": 440,
+            "start": 1229.73,
+            "end": 1231.397,
+            "text": "That's okay."
+          }
+        ]
+      }
     }
   ]
 }
