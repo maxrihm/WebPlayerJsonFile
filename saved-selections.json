@@ -167642,6 +167642,129 @@
           }
         ]
       }
+    },
+    {
+      "id": "56c0eee7-632c-43ce-b86c-7ffc0003fb74",
+      "createdAt": "2026-12-14T01:17:30.970766Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "rustling",
+        "startOffset": 1,
+        "endOffset": 9,
+        "cueIndex": 5,
+        "cueStart": 51.055,
+        "cueEnd": 53.053,
+        "cueText": "[rustling]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 52.985,
+        "bottomCueIndex": 5,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "rustling",
+      "context": {
+        "bottom": [
+          {
+            "index": 0,
+            "start": 0.417,
+            "end": 1.71,
+            "text": "♪ (SOUNDWAVE) ♪"
+          },
+          {
+            "index": 1,
+            "start": 11.944,
+            "end": 13.317,
+            "text": "[theme music playing]"
+          },
+          {
+            "index": 2,
+            "start": 41.178,
+            "end": 43.547,
+            "text": "[dramatic music playing]"
+          },
+          {
+            "index": 3,
+            "start": 45.249,
+            "end": 46.618,
+            "text": "[birds screeching]"
+          },
+          {
+            "index": 4,
+            "start": 48.185,
+            "end": 50.955,
+            "text": "[monkeys screeching]"
+          },
+          {
+            "index": 5,
+            "start": 51.055,
+            "end": 53.053,
+            "text": "[rustling]"
+          },
+          {
+            "index": 6,
+            "start": 53.157,
+            "end": 54.959,
+            "text": "[cawing]"
+          },
+          {
+            "index": 7,
+            "start": 55.058,
+            "end": 56.361,
+            "text": "[roaring]"
+          },
+          {
+            "index": 8,
+            "start": 57.061,
+            "end": 58.83,
+            "text": "[leaves rustling]"
+          },
+          {
+            "index": 9,
+            "start": 64.768,
+            "end": 67.272,
+            "text": "[stuttering] Hiya, folks. Daffy and I are searching for"
+          },
+          {
+            "index": 10,
+            "start": 67.371,
+            "end": 70.674,
+            "text": "the lost temple of the Monkey Bird."
+          },
+          {
+            "index": 11,
+            "start": 70.774,
+            "end": 72.377,
+            "text": "We're gonna bring home the treasure."
+          },
+          {
+            "index": 12,
+            "start": 72.475,
+            "end": 75.346,
+            "text": "Fame and fortune! Hoo! Hoo! Hoo!"
+          },
+          {
+            "index": 13,
+            "start": 75.445,
+            "end": 77.582,
+            "text": "And we're gonna pay off those parking tickets."
+          },
+          {
+            "index": 14,
+            "start": 77.68,
+            "end": 80.419,
+            "text": "And another, and another, and another."
+          },
+          {
+            "index": 15,
+            "start": 80.517,
+            "end": 82.754,
+            "text": "So, how much further, chum?"
+          }
+        ]
+      }
     }
   ]
 }
