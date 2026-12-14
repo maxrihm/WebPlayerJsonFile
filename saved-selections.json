@@ -175430,6 +175430,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "bfd41a41-4042-4173-ab9a-2c14d0302e7d",
+      "createdAt": "2026-12-14T02:22:50.094352Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "over the counter",
+        "startOffset": 18,
+        "endOffset": 34,
+        "cueIndex": 39,
+        "cueStart": 107.708,
+        "cueEnd": 109.91,
+        "cueText": "legally available over the counter."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 110.438,
+        "bottomCueIndex": 39,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "over the counter",
+      "context": {
+        "bottom": [
+          {
+            "index": 29,
+            "start": 81.582,
+            "end": 84.384,
+            "text": "from Connecticut all the way to Chicago just for a Gazzola's pizza."
+          },
+          {
+            "index": 30,
+            "start": 84.417,
+            "end": 88.288,
+            "text": "Twenty‐two hours. No map. We'd just jump in the Fiero and drive."
+          },
+          {
+            "index": 31,
+            "start": 88.321,
+            "end": 90.19,
+            "text": "We were like Lewis and Clark,"
+          },
+          {
+            "index": 32,
+            "start": 90.223,
+            "end": 92.225,
+            "text": "if Lewis and Clark peed in empty soda bottles"
+          },
+          {
+            "index": 33,
+            "start": 92.258,
+            "end": 94.728,
+            "text": "and had a bong made out of a cantaloupe."
+          },
+          {
+            "index": 34,
+            "start": 94.761,
+            "end": 99.232,
+            "text": "Man, those Gazzola's trips, that's when we really became bros."
+          },
+          {
+            "index": 35,
+            "start": 99.265,
+            "end": 101.067,
+            "text": "We ate nothing but jerky."
+          },
+          {
+            "index": 36,
+            "start": 101.101,
+            "end": 102.836,
+            "text": "Drank nothing but Tantrum."
+          },
+          {
+            "index": 37,
+            "start": 102.869,
+            "end": 104.705,
+            "text": "OLDER TED: Ah, Tantrum."
+          },
+          {
+            "index": 38,
+            "start": 104.738,
+            "end": 107.674,
+            "text": "Tantrum was a soft drink with the highest caffeine content"
+          },
+          {
+            "index": 39,
+            "start": 107.708,
+            "end": 109.91,
+            "text": "legally available over the counter."
+          },
+          {
+            "index": 40,
+            "start": 109.943,
+            "end": 113.413,
+            "text": "It was eventually discontinued after an extensive study by the FDA ."
+          },
+          {
+            "index": 41,
+            "start": 117.518,
+            "end": 120.621,
+            "text": "Oh, man, we went through a whole case of Tantrum one trip."
+          },
+          {
+            "index": 42,
+            "start": 120.654,
+            "end": 123.189,
+            "text": "I was color‐blind for two weeks after that."
+          },
+          {
+            "index": 43,
+            "start": 123.223,
+            "end": 126.627,
+            "text": "I think that's the reason that I pass out when I hear church bells."
+          },
+          {
+            "index": 44,
+            "start": 126.66,
+            "end": 128.995,
+            "text": "It's probably a good thing they're closing Gazzola's."
+          },
+          {
+            "index": 45,
+            "start": 129.029,
+            "end": 130.831,
+            "text": "Those trips were brutal, right?"
+          },
+          {
+            "index": 46,
+            "start": 130.864,
+            "end": 134.367,
+            "text": "The long hours in the car, the motion sickness, the smell..."
+          },
+          {
+            "index": 47,
+            "start": 134.4,
+            "end": 135.802,
+            "text": "So, what time are we leaving for Gazzola's tomorrow?"
+          },
+          {
+            "index": 48,
+            "start": 135.836,
+            "end": 137.203,
+            "text": "I was thinking 9:00, 9:30. Hmm."
+          },
+          {
+            "index": 49,
+            "start": 151.084,
+            "end": 153.654,
+            "text": "I am ready to hit the road. I got baby wipes."
+          }
+        ]
+      }
     }
   ]
 }
