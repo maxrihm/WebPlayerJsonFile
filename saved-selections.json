@@ -174578,6 +174578,123 @@
           }
         ]
       }
+    },
+    {
+      "id": "cef57fb2-069b-4f46-9d7e-0ac57c72d30c",
+      "createdAt": "2026-12-14T02:17:32.453286Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "hydro bill",
+        "startOffset": 10,
+        "endOffset": 20,
+        "cueIndex": 4,
+        "cueStart": 12.779,
+        "cueEnd": 16.349,
+        "cueText": "Ted, this hydro bill is bigger than Louis Cyr's biceps."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 15.221,
+        "bottomCueIndex": 4,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "hydro bill",
+      "context": {
+        "bottom": [
+          {
+            "index": 0,
+            "start": 1.364,
+            "end": 5.005,
+            "text": "OLDER TED: Kids, as you know, Aunt Robin grew up in Canada."
+          },
+          {
+            "index": 1,
+            "start": 5.038,
+            "end": 7.473,
+            "text": "That meant sometimes she dressed a little differently."
+          },
+          {
+            "index": 2,
+            "start": 7.508,
+            "end": 10.844,
+            "text": "Okay, let's do this!"
+          },
+          {
+            "index": 3,
+            "start": 10.877,
+            "end": 12.746,
+            "text": "Sometimes she talked a little differently."
+          },
+          {
+            "index": 4,
+            "start": 12.779,
+            "end": 16.349,
+            "text": "Ted, this hydro bill is bigger than Louis Cyr's biceps."
+          },
+          {
+            "index": 5,
+            "start": 16.382,
+            "end": 18.218,
+            "text": "What, you leave the garburator on all night, eh?"
+          },
+          {
+            "index": 6,
+            "start": 20.386,
+            "end": 22.623,
+            "text": "She hung out at different bars"
+          },
+          {
+            "index": 7,
+            "start": 22.656,
+            "end": 24.525,
+            "text": "and enjoyed leisure time a little differently."
+          },
+          {
+            "index": 8,
+            "start": 24.558,
+            "end": 28.494,
+            "text": "You want to go? You want to go? Come on!"
+          },
+          {
+            "index": 9,
+            "start": 28.529,
+            "end": 30.463,
+            "text": "Make fun of the Great White North all you want,"
+          },
+          {
+            "index": 10,
+            "start": 30.496,
+            "end": 31.665,
+            "text": "it's the best country in the world."
+          },
+          {
+            "index": 11,
+            "start": 32.365,
+            "end": 33.667,
+            "text": "Mmm‐hmm."
+          },
+          {
+            "index": 12,
+            "start": 33.7,
+            "end": 35.636,
+            "text": "Social experiment."
+          },
+          {
+            "index": 13,
+            "start": 35.669,
+            "end": 38.572,
+            "text": "U‐S‐A, U‐S‐A, U‐S‐A, U‐S‐A."
+          },
+          {
+            "index": 14,
+            "start": 38.605,
+            "end": 41.708,
+            "text": "(CROWD CHANTING)"
+          }
+        ]
+      }
     }
   ]
 }
