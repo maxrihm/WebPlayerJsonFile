@@ -174818,6 +174818,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "c7df1612-7f19-477c-8476-b8b4793b49eb",
+      "createdAt": "2026-12-14T02:19:52.895426Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "chant",
+        "startOffset": 4,
+        "endOffset": 9,
+        "cueIndex": 16,
+        "cueStart": 44.578,
+        "cueEnd": 46.079,
+        "cueText": "You chant anything, people will join in."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 47.224,
+        "bottomCueIndex": 16,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "chant",
+      "context": {
+        "bottom": [
+          {
+            "index": 6,
+            "start": 20.386,
+            "end": 22.623,
+            "text": "She hung out at different bars"
+          },
+          {
+            "index": 7,
+            "start": 22.656,
+            "end": 24.525,
+            "text": "and enjoyed leisure time a little differently."
+          },
+          {
+            "index": 8,
+            "start": 24.558,
+            "end": 28.494,
+            "text": "You want to go? You want to go? Come on!"
+          },
+          {
+            "index": 9,
+            "start": 28.529,
+            "end": 30.463,
+            "text": "Make fun of the Great White North all you want,"
+          },
+          {
+            "index": 10,
+            "start": 30.496,
+            "end": 31.665,
+            "text": "it's the best country in the world."
+          },
+          {
+            "index": 11,
+            "start": 32.365,
+            "end": 33.667,
+            "text": "Mmm‐hmm."
+          },
+          {
+            "index": 12,
+            "start": 33.7,
+            "end": 35.636,
+            "text": "Social experiment."
+          },
+          {
+            "index": 13,
+            "start": 35.669,
+            "end": 38.572,
+            "text": "U‐S‐A, U‐S‐A, U‐S‐A, U‐S‐A."
+          },
+          {
+            "index": 14,
+            "start": 38.605,
+            "end": 41.708,
+            "text": "(CROWD CHANTING)"
+          },
+          {
+            "index": 15,
+            "start": 41.742,
+            "end": 44.545,
+            "text": "Okay, okay. You know, what does that even prove, okay?"
+          },
+          {
+            "index": 16,
+            "start": 44.578,
+            "end": 46.079,
+            "text": "You chant anything, people will join in."
+          },
+          {
+            "index": 17,
+            "start": 47.247,
+            "end": 51.484,
+            "text": "(CHANTING) Canada, Canada..."
+          },
+          {
+            "index": 18,
+            "start": 51.518,
+            "end": 54.02,
+            "text": "Okay, they won't chant anything."
+          },
+          {
+            "index": 19,
+            "start": 54.054,
+            "end": 59.56,
+            "text": "Shrimp fried rice, shrimp fried rice, shrimp fried rice."
+          },
+          {
+            "index": 20,
+            "start": 59.593,
+            "end": 62.495,
+            "text": "(CROWD CHANTING) Shrimp fried rice, shrimp fried rice..."
+          },
+          {
+            "index": 21,
+            "start": 62.529,
+            "end": 63.63,
+            "text": "Shrimp fried rice, totally."
+          },
+          {
+            "index": 22,
+            "start": 63.664,
+            "end": 65.832,
+            "text": "(LAUGHS)"
+          },
+          {
+            "index": 23,
+            "start": 65.866,
+            "end": 68.201,
+            "text": "Anyway, speaking of food, Marshall, I've got some bad news."
+          },
+          {
+            "index": 24,
+            "start": 68.234,
+            "end": 70.637,
+            "text": "Just read online, Gazzola's is closing."
+          },
+          {
+            "index": 25,
+            "start": 70.671,
+            "end": 72.806,
+            "text": "No! What's Gazzola's?"
+          },
+          {
+            "index": 26,
+            "start": 72.839,
+            "end": 75.842,
+            "text": "A filthy mecca of spectacular if undercooked pizza"
+          }
+        ]
+      }
     }
   ]
 }
