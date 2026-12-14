@@ -187670,6 +187670,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "73e6b3b5-bc0c-4af1-a15d-2bc391a94b11",
+      "createdAt": "2026-12-14T11:38:06.747661Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "Show off",
+        "startOffset": 0,
+        "endOffset": 8,
+        "cueIndex": 81,
+        "cueStart": 252.46,
+        "cueEnd": 255.672,
+        "cueText": "Show off, gruesome! Strut your stuff!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 254.174,
+        "bottomCueIndex": 81,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "Show off",
+      "context": {
+        "bottom": [
+          {
+            "index": 71,
+            "start": 231.523,
+            "end": 233.608,
+            "text": "This little monsty went to market,"
+          },
+          {
+            "index": 72,
+            "start": 233.65,
+            "end": 235.61,
+            "text": "this little monsty skulked about,"
+          },
+          {
+            "index": 73,
+            "start": 235.694,
+            "end": 238.238,
+            "text": "this little monsty had rabbit stew,"
+          },
+          {
+            "index": 74,
+            "start": 238.279,
+            "end": 239.948,
+            "text": "and this little monsty went..."
+          },
+          {
+            "index": 75,
+            "start": 239.989,
+            "end": 240.865,
+            "text": "[bones crack]"
+          },
+          {
+            "index": 76,
+            "start": 240.949,
+            "end": 242.575,
+            "text": "[yells] Yow!"
+          },
+          {
+            "index": 77,
+            "start": 243.827,
+            "end": 244.786,
+            "text": "[growls menacingly]"
+          },
+          {
+            "index": 78,
+            "start": 244.828,
+            "end": 246.162,
+            "text": "Not to worry, Doc!"
+          },
+          {
+            "index": 79,
+            "start": 246.246,
+            "end": 248.623,
+            "text": "Now I can fit you into something real classy!"
+          },
+          {
+            "index": 80,
+            "start": 249.958,
+            "end": 252.377,
+            "text": "-Wow! You look great! -[camera shutters clicking]"
+          },
+          {
+            "index": 81,
+            "start": 252.46,
+            "end": 255.672,
+            "text": "Show off, gruesome! Strut your stuff!"
+          },
+          {
+            "index": 82,
+            "start": 255.755,
+            "end": 258.174,
+            "text": "-[disco music playing] -[camera shutter clicking]"
+          },
+          {
+            "index": 83,
+            "start": 260.969,
+            "end": 262.512,
+            "text": "[camera shutter clicking]"
+          },
+          {
+            "index": 84,
+            "start": 266.933,
+            "end": 268.143,
+            "text": "[people cheering]"
+          },
+          {
+            "index": 85,
+            "start": 268.184,
+            "end": 270.478,
+            "text": "Marvelous! Stupendous!"
+          },
+          {
+            "index": 86,
+            "start": 274.107,
+            "end": 275.734,
+            "text": "[fuse crackling]"
+          },
+          {
+            "index": 87,
+            "start": 282.866,
+            "end": 284.284,
+            "text": "[baseball game playing on TV]"
+          },
+          {
+            "index": 88,
+            "start": 285.535,
+            "end": 286.536,
+            "text": "Uh-oh."
+          },
+          {
+            "index": 89,
+            "start": 287.829,
+            "end": 288.872,
+            "text": "Whoop!"
+          },
+          {
+            "index": 90,
+            "start": 292.834,
+            "end": 294.502,
+            "text": "Whoa! Whoa!"
+          },
+          {
+            "index": 91,
+            "start": 295.462,
+            "end": 296.88,
+            "text": "Phew!"
+          }
+        ]
+      }
     }
   ]
 }
