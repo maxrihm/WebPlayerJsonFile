@@ -187364,6 +187364,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "2b789122-a6e8-4844-a353-50768ca927b5",
+      "createdAt": "2026-12-14T11:37:07.790271Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "monsty",
+        "startOffset": 12,
+        "endOffset": 18,
+        "cueIndex": 71,
+        "cueStart": 231.523,
+        "cueEnd": 233.608,
+        "cueText": "This little monsty went to market,"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 233.05,
+        "bottomCueIndex": 71,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "monsty",
+      "context": {
+        "bottom": [
+          {
+            "index": 61,
+            "start": 208.166,
+            "end": 209.584,
+            "text": "Good gravy, Doc!"
+          },
+          {
+            "index": 62,
+            "start": 209.667,
+            "end": 211.461,
+            "text": "What's goin' on with those shoes?"
+          },
+          {
+            "index": 63,
+            "start": 211.544,
+            "end": 214.047,
+            "text": "I mean, what year is this, anyway?"
+          },
+          {
+            "index": 64,
+            "start": 214.13,
+            "end": 216.758,
+            "text": "You are way out of style."
+          },
+          {
+            "index": 65,
+            "start": 218.802,
+            "end": 220.011,
+            "text": "But you're in luck, Mac!"
+          },
+          {
+            "index": 66,
+            "start": 220.095,
+            "end": 221.429,
+            "text": "We got a brand-new selection of kicks"
+          },
+          {
+            "index": 67,
+            "start": 221.471,
+            "end": 222.931,
+            "text": "that just came in this week!"
+          },
+          {
+            "index": 68,
+            "start": 222.972,
+            "end": 224.766,
+            "text": "Let's get you sized for fitting."
+          },
+          {
+            "index": 69,
+            "start": 225.558,
+            "end": 227.018,
+            "text": "[retches, coughs]"
+          },
+          {
+            "index": 70,
+            "start": 227.102,
+            "end": 231.481,
+            "text": "My goodness! What adorable little feet you got there, Mac."
+          },
+          {
+            "index": 71,
+            "start": 231.523,
+            "end": 233.608,
+            "text": "This little monsty went to market,"
+          },
+          {
+            "index": 72,
+            "start": 233.65,
+            "end": 235.61,
+            "text": "this little monsty skulked about,"
+          },
+          {
+            "index": 73,
+            "start": 235.694,
+            "end": 238.238,
+            "text": "this little monsty had rabbit stew,"
+          },
+          {
+            "index": 74,
+            "start": 238.279,
+            "end": 239.948,
+            "text": "and this little monsty went..."
+          },
+          {
+            "index": 75,
+            "start": 239.989,
+            "end": 240.865,
+            "text": "[bones crack]"
+          },
+          {
+            "index": 76,
+            "start": 240.949,
+            "end": 242.575,
+            "text": "[yells] Yow!"
+          },
+          {
+            "index": 77,
+            "start": 243.827,
+            "end": 244.786,
+            "text": "[growls menacingly]"
+          },
+          {
+            "index": 78,
+            "start": 244.828,
+            "end": 246.162,
+            "text": "Not to worry, Doc!"
+          },
+          {
+            "index": 79,
+            "start": 246.246,
+            "end": 248.623,
+            "text": "Now I can fit you into something real classy!"
+          },
+          {
+            "index": 80,
+            "start": 249.958,
+            "end": 252.377,
+            "text": "-Wow! You look great! -[camera shutters clicking]"
+          },
+          {
+            "index": 81,
+            "start": 252.46,
+            "end": 255.672,
+            "text": "Show off, gruesome! Strut your stuff!"
+          }
+        ]
+      }
     }
   ]
 }
