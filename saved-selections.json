@@ -174320,6 +174320,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "c8b63fb5-d126-402f-a6ac-1bbeedd46dc8",
+      "createdAt": "2026-12-14T02:06:10.156977Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "for reals",
+        "startOffset": 20,
+        "endOffset": 29,
+        "cueIndex": 196,
+        "cueStart": 605.7,
+        "cueEnd": 610.172,
+        "cueText": "We're arm wrestling for reals this time. Now, let's get to it."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 608.975,
+        "bottomCueIndex": 196,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "for reals",
+      "context": {
+        "bottom": [
+          {
+            "index": 186,
+            "start": 580.442,
+            "end": 582.039,
+            "text": "Oh, that does it, rabbit!"
+          },
+          {
+            "index": 187,
+            "start": 582.145,
+            "end": 583.446,
+            "text": "-I'm gonna-- -Ahem."
+          },
+          {
+            "index": 188,
+            "start": 583.913,
+            "end": 585.482,
+            "text": "Uh, Doc."
+          },
+          {
+            "index": 189,
+            "start": 587.25,
+            "end": 588.818,
+            "text": "[wolf-whistling]"
+          },
+          {
+            "index": 190,
+            "start": 591.152,
+            "end": 593.556,
+            "text": "Oh, uh, pardon me, folks."
+          },
+          {
+            "index": 191,
+            "start": 593.65,
+            "end": 594.824,
+            "text": "[laughs nervously]"
+          },
+          {
+            "index": 192,
+            "start": 594.924,
+            "end": 596.759,
+            "text": "[breaking wind]"
+          },
+          {
+            "index": 193,
+            "start": 598.127,
+            "end": 599.962,
+            "text": "Sorry, shorty, I was just playing."
+          },
+          {
+            "index": 194,
+            "start": 600.063,
+            "end": 601.431,
+            "text": "Play time's over."
+          },
+          {
+            "index": 195,
+            "start": 603.132,
+            "end": 605.602,
+            "text": "Gee, Doc, don't you think that's, uh, going a little overboard?"
+          },
+          {
+            "index": 196,
+            "start": 605.7,
+            "end": 610.172,
+            "text": "We're arm wrestling for reals this time. Now, let's get to it."
+          },
+          {
+            "index": 197,
+            "start": 610.272,
+            "end": 612.809,
+            "text": "Ready, steady, go!"
+          },
+          {
+            "index": 198,
+            "start": 612.909,
+            "end": 614.677,
+            "text": "[rattling]"
+          },
+          {
+            "index": 199,
+            "start": 614.777,
+            "end": 616.245,
+            "text": "[dramatic music playing]"
+          },
+          {
+            "index": 200,
+            "start": 624.02,
+            "end": 625.855,
+            "text": "Uh... [chomping]"
+          },
+          {
+            "index": 201,
+            "start": 625.954,
+            "end": 627.023,
+            "text": "Whatcha doin' there, Doc?"
+          },
+          {
+            "index": 202,
+            "start": 627.122,
+            "end": 629.125,
+            "text": "I'm arm wrestling this here rabbit."
+          },
+          {
+            "index": 203,
+            "start": 629.225,
+            "end": 631.127,
+            "text": "Oh, yeah? You gonna win?"
+          },
+          {
+            "index": 204,
+            "start": 631.227,
+            "end": 632.595,
+            "text": "Of course, I'm gonna win."
+          },
+          {
+            "index": 205,
+            "start": 632.695,
+            "end": 635.498,
+            "text": "Okay, I guess I'll bet on you then, Doc."
+          },
+          {
+            "index": 206,
+            "start": 635.592,
+            "end": 636.966,
+            "text": "Yeah, bet on me."
+          }
+        ]
+      }
     }
   ]
 }
