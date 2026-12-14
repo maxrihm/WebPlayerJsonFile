@@ -185375,6 +185375,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "d3735c94-1058-4d1d-84e7-d0e3b9520241",
+      "createdAt": "2026-12-14T04:33:35.875451Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "fiddlesticks",
+        "startOffset": 4,
+        "endOffset": 16,
+        "cueIndex": 16,
+        "cueStart": 79.662,
+        "cueEnd": 81.289,
+        "cueText": "Oh, fiddlesticks!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 80.835,
+        "bottomCueIndex": 16,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "fiddlesticks",
+      "context": {
+        "bottom": [
+          {
+            "index": 6,
+            "start": 48.965,
+            "end": 51.968,
+            "text": "Boy, oh, boy. This is gonna be great!"
+          },
+          {
+            "index": 7,
+            "start": 52.052,
+            "end": 53.803,
+            "text": "Here's the pitch, a swing, and--"
+          },
+          {
+            "index": 8,
+            "start": 53.887,
+            "end": 54.971,
+            "text": "[TV switches off]"
+          },
+          {
+            "index": 9,
+            "start": 55.638,
+            "end": 57.432,
+            "text": "[Bugs] Not again!"
+          },
+          {
+            "index": 10,
+            "start": 59.1,
+            "end": 62.103,
+            "text": "These darn rabbit ears!"
+          },
+          {
+            "index": 11,
+            "start": 62.145,
+            "end": 65.565,
+            "text": "Now how am I gonna watch the big game?"
+          },
+          {
+            "index": 12,
+            "start": 65.607,
+            "end": 69.444,
+            "text": "Say! Check out the satellite dish on that place!"
+          },
+          {
+            "index": 13,
+            "start": 69.527,
+            "end": 71.654,
+            "text": "[thunder cracks]"
+          },
+          {
+            "index": 14,
+            "start": 71.738,
+            "end": 73.323,
+            "text": "[crackling]"
+          },
+          {
+            "index": 15,
+            "start": 76.534,
+            "end": 78.37,
+            "text": "-[banging on door] -[chemicals searing]"
+          },
+          {
+            "index": 16,
+            "start": 79.662,
+            "end": 81.289,
+            "text": "Oh, fiddlesticks!"
+          },
+          {
+            "index": 17,
+            "start": 81.331,
+            "end": 83.166,
+            "text": "Who could that be at this hour?"
+          },
+          {
+            "index": 18,
+            "start": 83.208,
+            "end": 84.376,
+            "text": "-[door creaks open] -Hiya, neighbor!"
+          },
+          {
+            "index": 19,
+            "start": 84.459,
+            "end": 85.835,
+            "text": "The electricity went out in my place."
+          },
+          {
+            "index": 20,
+            "start": 85.877,
+            "end": 87.379,
+            "text": "You watching the big game? So am I!"
+          },
+          {
+            "index": 21,
+            "start": 87.462,
+            "end": 89.005,
+            "text": "Mind if I watch it here with you? Thanks, pal!"
+          },
+          {
+            "index": 22,
+            "start": 89.047,
+            "end": 90.757,
+            "text": "Mind if I grab a cold one, Doc?"
+          },
+          {
+            "index": 23,
+            "start": 90.84,
+            "end": 92.008,
+            "text": "Thanks!"
+          },
+          {
+            "index": 24,
+            "start": 93.927,
+            "end": 95.22,
+            "text": "[objects clatter]"
+          },
+          {
+            "index": 25,
+            "start": 95.303,
+            "end": 96.971,
+            "text": "[high-pitched ringing]"
+          },
+          {
+            "index": 26,
+            "start": 97.847,
+            "end": 100.183,
+            "text": "And so it begins."
+          }
+        ]
+      }
     }
   ]
 }
