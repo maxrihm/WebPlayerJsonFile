@@ -181244,6 +181244,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "8ca0dd2d-c582-4ab6-8014-96c300309096",
+      "createdAt": "2026-12-14T02:59:32.935625Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "It's coming back to me",
+        "startOffset": 6,
+        "endOffset": 28,
+        "cueIndex": 273,
+        "cueStart": 752.385,
+        "cueEnd": 755.388,
+        "cueText": "Okay. It's coming back to me."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 754.37,
+        "bottomCueIndex": 273,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "It's coming back to me",
+      "context": {
+        "bottom": [
+          {
+            "index": 263,
+            "start": 725.859,
+            "end": 727.093,
+            "text": "Good morning."
+          },
+          {
+            "index": 264,
+            "start": 727.761,
+            "end": 729.029,
+            "text": "(GROANS)"
+          },
+          {
+            "index": 265,
+            "start": 729.596,
+            "end": 731.732,
+            "text": "Barney?"
+          },
+          {
+            "index": 266,
+            "start": 731.765,
+            "end": 734.467,
+            "text": "Oh, my God. What happened last night?"
+          },
+          {
+            "index": 267,
+            "start": 734.5,
+            "end": 736.436,
+            "text": "You went Canadian."
+          },
+          {
+            "index": 268,
+            "start": 738.038,
+            "end": 739.272,
+            "text": "How Canadian? (SIGHS)"
+          },
+          {
+            "index": 269,
+            "start": 740.507,
+            "end": 741.875,
+            "text": "This Canadian."
+          },
+          {
+            "index": 270,
+            "start": 744.511,
+            "end": 747.781,
+            "text": "Oh, that was supposed to be a dramatic view of the Toronto..."
+          },
+          {
+            "index": 271,
+            "start": 747.814,
+            "end": 748.849,
+            "text": "You're in Toronto."
+          },
+          {
+            "index": 272,
+            "start": 750.517,
+            "end": 752.352,
+            "text": "Oh, God."
+          },
+          {
+            "index": 273,
+            "start": 752.385,
+            "end": 755.388,
+            "text": "Okay. It's coming back to me."
+          },
+          {
+            "index": 274,
+            "start": 755.421,
+            "end": 759.359,
+            "text": "I went into the Hoser Hut"
+          },
+          {
+            "index": 275,
+            "start": 759.392,
+            "end": 762.062,
+            "text": "(SIGHS) and I met this women's curling team."
+          },
+          {
+            "index": 276,
+            "start": 762.929,
+            "end": 764.531,
+            "text": "We started drinking."
+          },
+          {
+            "index": 277,
+            "start": 764.565,
+            "end": 766.232,
+            "text": "And the next thing I know, they're inviting me"
+          },
+          {
+            "index": 278,
+            "start": 766.266,
+            "end": 768.669,
+            "text": "to a Bryan Adams\/Rich Little double bill in Toronto."
+          },
+          {
+            "index": 279,
+            "start": 770.036,
+            "end": 771.872,
+            "text": "But how did you find me, anyway?"
+          },
+          {
+            "index": 280,
+            "start": 771.905,
+            "end": 774.708,
+            "text": "You called me, said you were never coming back."
+          },
+          {
+            "index": 281,
+            "start": 774.741,
+            "end": 777.243,
+            "text": "So, I jumped on a plane, flew across the Atlantic..."
+          },
+          {
+            "index": 282,
+            "start": 777.277,
+            "end": 779.012,
+            "text": "Canada isn't across the Atlantic."
+          },
+          {
+            "index": 283,
+            "start": 779.045,
+            "end": 781.147,
+            "text": "You're talking nonsense."
+          }
+        ]
+      }
     }
   ]
 }
