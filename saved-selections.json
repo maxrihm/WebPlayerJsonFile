@@ -178949,6 +178949,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "8a26da38-d5d4-47b5-8f6a-fe93469b908d",
+      "createdAt": "2026-12-14T02:52:30.556641Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "sticking to your guns",
+        "startOffset": 26,
+        "endOffset": 47,
+        "cueIndex": 211,
+        "cueStart": 564.731,
+        "cueEnd": 567.3,
+        "cueText": "but you are belligerently sticking to your guns,"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 568.262,
+        "bottomCueIndex": 211,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "sticking to your guns",
+      "context": {
+        "bottom": [
+          {
+            "index": 201,
+            "start": 531.097,
+            "end": 535.035,
+            "text": "and the childhood obesity it leads to, who is this?"
+          },
+          {
+            "index": 202,
+            "start": 536.77,
+            "end": 538.171,
+            "text": "That, Barney,"
+          },
+          {
+            "index": 203,
+            "start": 539.906,
+            "end": 543.243,
+            "text": "is the American actor, beloved by millions,"
+          },
+          {
+            "index": 204,
+            "start": 543.276,
+            "end": 547.18,
+            "text": "the \"Hey, Vern\" guy from the popular series of Ernest films."
+          },
+          {
+            "index": 205,
+            "start": 547.213,
+            "end": 552.218,
+            "text": "And his name, Jeff Foxworthy. Thank you."
+          },
+          {
+            "index": 206,
+            "start": 552.252,
+            "end": 555.556,
+            "text": "Jeff... No, it's Jim Varney."
+          },
+          {
+            "index": 207,
+            "start": 555.589,
+            "end": 557.624,
+            "text": "You're kidding me. You don't know that?"
+          },
+          {
+            "index": 208,
+            "start": 557.658,
+            "end": 559.392,
+            "text": "That's Jeff Foxworthy, dumbass."
+          },
+          {
+            "index": 209,
+            "start": 559.425,
+            "end": 561.094,
+            "text": "End of story. Now, shut your stupid face."
+          },
+          {
+            "index": 210,
+            "start": 562.195,
+            "end": 564.698,
+            "text": "Not only are you wrong,"
+          },
+          {
+            "index": 211,
+            "start": 564.731,
+            "end": 567.3,
+            "text": "but you are belligerently sticking to your guns,"
+          },
+          {
+            "index": 212,
+            "start": 567.333,
+            "end": 568.669,
+            "text": "and insulting me in the process."
+          },
+          {
+            "index": 213,
+            "start": 569.836,
+            "end": 571.204,
+            "text": "Robin Scherbatsky,"
+          },
+          {
+            "index": 214,
+            "start": 572.573,
+            "end": 574.274,
+            "text": "you are an American."
+          },
+          {
+            "index": 215,
+            "start": 577.377,
+            "end": 579.179,
+            "text": "Look who's back from the wishing well."
+          },
+          {
+            "index": 216,
+            "start": 581.081,
+            "end": 583.517,
+            "text": "It didn't work, I'm still here."
+          },
+          {
+            "index": 217,
+            "start": 583.55,
+            "end": 586.52,
+            "text": "Marshall, what are we doing? We should be on the road."
+          },
+          {
+            "index": 218,
+            "start": 586.553,
+            "end": 588.121,
+            "text": "Look, Ted, we're not in college anymore, okay?"
+          },
+          {
+            "index": 219,
+            "start": 588.154,
+            "end": 589.89,
+            "text": "We don't have to drive all night."
+          },
+          {
+            "index": 220,
+            "start": 589.923,
+            "end": 591.291,
+            "text": "Yeah, and besides, they have a spa."
+          },
+          {
+            "index": 221,
+            "start": 591.324,
+            "end": 593.66,
+            "text": "What kind of treatments do you offer?"
+          }
+        ]
+      }
     }
   ]
 }
