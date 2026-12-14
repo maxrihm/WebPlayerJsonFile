@@ -174473,6 +174473,111 @@
           }
         ]
       }
+    },
+    {
+      "id": "4ed67576-8e24-4e52-a847-df9018b30f84",
+      "createdAt": "2026-12-14T02:07:30.636756Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "confidentially",
+        "startOffset": 4,
+        "endOffset": 18,
+        "cueIndex": 212,
+        "cueStart": 660.088,
+        "cueEnd": 662.091,
+        "cueText": "Uh, confidentially, folks,"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 663.419,
+        "bottomCueIndex": 212,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "confidentially",
+      "context": {
+        "bottom": [
+          {
+            "index": 202,
+            "start": 627.122,
+            "end": 629.125,
+            "text": "I'm arm wrestling this here rabbit."
+          },
+          {
+            "index": 203,
+            "start": 629.225,
+            "end": 631.127,
+            "text": "Oh, yeah? You gonna win?"
+          },
+          {
+            "index": 204,
+            "start": 631.227,
+            "end": 632.595,
+            "text": "Of course, I'm gonna win."
+          },
+          {
+            "index": 205,
+            "start": 632.695,
+            "end": 635.498,
+            "text": "Okay, I guess I'll bet on you then, Doc."
+          },
+          {
+            "index": 206,
+            "start": 635.592,
+            "end": 636.966,
+            "text": "Yeah, bet on me."
+          },
+          {
+            "index": 207,
+            "start": 637.065,
+            "end": 639.235,
+            "text": "Always bet on arm wrestling Sam,"
+          },
+          {
+            "index": 208,
+            "start": 639.335,
+            "end": 641.604,
+            "text": "'cause I always win. [chuckling]"
+          },
+          {
+            "index": 209,
+            "start": 643.805,
+            "end": 646.876,
+            "text": "Hey, the rabbit turned into a stick of dynamite."
+          },
+          {
+            "index": 210,
+            "start": 648.811,
+            "end": 649.879,
+            "text": "Uh-oh."
+          },
+          {
+            "index": 211,
+            "start": 653.915,
+            "end": 655.718,
+            "text": "[sizzling]"
+          },
+          {
+            "index": 212,
+            "start": 660.088,
+            "end": 662.091,
+            "text": "Uh, confidentially, folks,"
+          },
+          {
+            "index": 213,
+            "start": 662.192,
+            "end": 664.121,
+            "text": "this ain't my first rodeo."
+          },
+          {
+            "index": 214,
+            "start": 666.823,
+            "end": 669.298,
+            "text": "[music playing]"
+          }
+        ]
+      }
     }
   ]
 }
