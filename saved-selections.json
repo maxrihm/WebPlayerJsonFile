@@ -181703,6 +181703,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "695851d6-647d-4572-af55-e5edf83573a8",
+      "createdAt": "2026-12-14T03:59:34.532133Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "ridiculous",
+        "startOffset": 12,
+        "endOffset": 22,
+        "cueIndex": 291,
+        "cueStart": 797.43,
+        "cueEnd": 800,
+        "cueText": "Now, that's ridiculous."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 798.776,
+        "bottomCueIndex": 291,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "ridiculous",
+      "context": {
+        "bottom": [
+          {
+            "index": 281,
+            "start": 774.741,
+            "end": 777.243,
+            "text": "So, I jumped on a plane, flew across the Atlantic..."
+          },
+          {
+            "index": 282,
+            "start": 777.277,
+            "end": 779.012,
+            "text": "Canada isn't across the Atlantic."
+          },
+          {
+            "index": 283,
+            "start": 779.045,
+            "end": 781.147,
+            "text": "You're talking nonsense."
+          },
+          {
+            "index": 284,
+            "start": 781.181,
+            "end": 784.384,
+            "text": "Now, listen. You slipped up. It's fine."
+          },
+          {
+            "index": 285,
+            "start": 784.417,
+            "end": 785.619,
+            "text": "The test is in a few hours..."
+          },
+          {
+            "index": 286,
+            "start": 785.652,
+            "end": 787.821,
+            "text": "Barney, I'm not taking the test."
+          },
+          {
+            "index": 287,
+            "start": 787.854,
+            "end": 789.455,
+            "text": "God, you're still drunk."
+          },
+          {
+            "index": 288,
+            "start": 789.489,
+            "end": 791.525,
+            "text": "(SIGHS)"
+          },
+          {
+            "index": 289,
+            "start": 791.558,
+            "end": 794.327,
+            "text": "Look, I appreciate your help, but who am I kidding?"
+          },
+          {
+            "index": 290,
+            "start": 794.36,
+            "end": 797.397,
+            "text": "I'm Canadian. I always will be."
+          },
+          {
+            "index": 291,
+            "start": 797.43,
+            "end": 800,
+            "text": "Now, that's ridiculous."
+          },
+          {
+            "index": 292,
+            "start": 800.033,
+            "end": 803.169,
+            "text": "We're gonna get some coffee in you, we'll sober you up,"
+          },
+          {
+            "index": 293,
+            "start": 803.203,
+            "end": 805.572,
+            "text": "and get you back to New York for that test."
+          },
+          {
+            "index": 294,
+            "start": 805.606,
+            "end": 809.342,
+            "text": "But, before any of that, we're gonna do it on this bed"
+          },
+          {
+            "index": 295,
+            "start": 809.375,
+            "end": 810.744,
+            "text": "'cause, hotel room."
+          },
+          {
+            "index": 296,
+            "start": 812.713,
+            "end": 814.648,
+            "text": "Okay, let's get some coffee."
+          },
+          {
+            "index": 297,
+            "start": 816.149,
+            "end": 818.719,
+            "text": "TED: A little rubbery. Room temperature."
+          },
+          {
+            "index": 298,
+            "start": 818.752,
+            "end": 820.787,
+            "text": "Kind of gross. Making me wonder if this pizza"
+          },
+          {
+            "index": 299,
+            "start": 820.821,
+            "end": 822.956,
+            "text": "is worth the 22‐hour drive."
+          },
+          {
+            "index": 300,
+            "start": 822.989,
+            "end": 824.457,
+            "text": "Just like old times!"
+          },
+          {
+            "index": 301,
+            "start": 824.49,
+            "end": 827.861,
+            "text": "I feel so young again except for the chest pains."
+          }
+        ]
+      }
     }
   ]
 }
