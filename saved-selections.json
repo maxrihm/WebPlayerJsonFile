@@ -191342,6 +191342,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "ac0177ea-00c5-4e6d-abb9-99298e54e56a",
+      "createdAt": "2026-12-14T18:37:38.617297Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "one monster of a",
+        "startOffset": 13,
+        "endOffset": 29,
+        "cueIndex": 140,
+        "cueStart": 404.362,
+        "cueEnd": 408.408,
+        "cueText": "But that was one monster of a final play!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 416.244,
+        "bottomCueIndex": 140,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "one monster of a",
+      "context": {
+        "bottom": [
+          {
+            "index": 130,
+            "start": 373.665,
+            "end": 375.834,
+            "text": "-[groans] -And there's the pitch!"
+          },
+          {
+            "index": 131,
+            "start": 375.917,
+            "end": 377.085,
+            "text": "He swings!"
+          },
+          {
+            "index": 132,
+            "start": 377.127,
+            "end": 378.503,
+            "text": "It's a fly ball!"
+          },
+          {
+            "index": 133,
+            "start": 378.586,
+            "end": 380.964,
+            "text": "Don't just stand there, Doc. Run, run!"
+          },
+          {
+            "index": 134,
+            "start": 381.047,
+            "end": 383.091,
+            "text": "He's rounding first, second..."
+          },
+          {
+            "index": 135,
+            "start": 383.133,
+            "end": 385.176,
+            "text": "Go after him, Doc! Hurry, hurry!"
+          },
+          {
+            "index": 136,
+            "start": 385.26,
+            "end": 387.137,
+            "text": "That's it! You're almost there!"
+          },
+          {
+            "index": 137,
+            "start": 387.22,
+            "end": 389.305,
+            "text": "Slide! Slide!"
+          },
+          {
+            "index": 138,
+            "start": 400.817,
+            "end": 402.193,
+            "text": "[crowd cheering on TV]"
+          },
+          {
+            "index": 139,
+            "start": 402.277,
+            "end": 404.279,
+            "text": "[snaps fingers] Well, I missed the game."
+          },
+          {
+            "index": 140,
+            "start": 404.362,
+            "end": 408.408,
+            "text": "But that was one monster of a final play!"
+          },
+          {
+            "index": 141,
+            "start": 411.036,
+            "end": 413.496,
+            "text": "[theme music playing]"
+          },
+          {
+            "index": 142,
+            "start": 435.143,
+            "end": 437.145,
+            "text": "[theme music playing]"
+          },
+          {
+            "index": 143,
+            "start": 445.528,
+            "end": 447.197,
+            "text": "[fire alarm ringing]"
+          },
+          {
+            "index": 144,
+            "start": 453.203,
+            "end": 454.871,
+            "text": "[alarm continues ringing]"
+          },
+          {
+            "index": 145,
+            "start": 458.041,
+            "end": 459.459,
+            "text": "[ringing continues]"
+          },
+          {
+            "index": 146,
+            "start": 468.76,
+            "end": 470.303,
+            "text": "[ringing continues]"
+          },
+          {
+            "index": 147,
+            "start": 470.387,
+            "end": 472.138,
+            "text": "[stuttering] Daffy!"
+          },
+          {
+            "index": 148,
+            "start": 472.222,
+            "end": 473.848,
+            "text": "Wake up! There's a f-fire!"
+          },
+          {
+            "index": 149,
+            "start": 473.932,
+            "end": 475.183,
+            "text": "You gotta get... [stuttering]"
+          },
+          {
+            "index": 150,
+            "start": 475.225,
+            "end": 476.434,
+            "text": "You gotta get... [stuttering]"
+          }
+        ]
+      }
     }
   ]
 }
