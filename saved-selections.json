@@ -183233,6 +183233,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "5a8b05f7-3713-4462-9664-fc63a964abbd",
+      "createdAt": "2026-12-14T04:08:19.522025Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "backward",
+        "startOffset": 25,
+        "endOffset": 33,
+        "cueIndex": 361,
+        "cueStart": 1001.001,
+        "cueEnd": 1003.369,
+        "cueText": "And I'm here to fix your backward‐ass country."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1002.721,
+        "bottomCueIndex": 361,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "backward",
+      "context": {
+        "bottom": [
+          {
+            "index": 351,
+            "start": 973.173,
+            "end": 974.174,
+            "text": "and they all have Elton John on the back."
+          },
+          {
+            "index": 352,
+            "start": 976.409,
+            "end": 977.978,
+            "text": "When I moved to the States,"
+          },
+          {
+            "index": 353,
+            "start": 978.011,
+            "end": 980.547,
+            "text": "I swore to myself, I wasn't going to change."
+          },
+          {
+            "index": 354,
+            "start": 980.581,
+            "end": 983.85,
+            "text": "And yet, here I am, in the most Canadian place in the universe,"
+          },
+          {
+            "index": 355,
+            "start": 983.884,
+            "end": 987.387,
+            "text": "Tim Hortons, around the corner from the Hockey Hall of Fame,"
+          },
+          {
+            "index": 356,
+            "start": 987.42,
+            "end": 989.523,
+            "text": "and I don't belong."
+          },
+          {
+            "index": 357,
+            "start": 989.556,
+            "end": 991.057,
+            "text": "It's like I don't have a country."
+          },
+          {
+            "index": 358,
+            "start": 992.559,
+            "end": 993.56,
+            "text": "Okay, that's it."
+          },
+          {
+            "index": 359,
+            "start": 995.896,
+            "end": 997.163,
+            "text": "Attention, Canada!"
+          },
+          {
+            "index": 360,
+            "start": 998.231,
+            "end": 1000.967,
+            "text": "I am Barney from America."
+          },
+          {
+            "index": 361,
+            "start": 1001.001,
+            "end": 1003.369,
+            "text": "And I'm here to fix your backward‐ass country."
+          },
+          {
+            "index": 362,
+            "start": 1003.403,
+            "end": 1006.072,
+            "text": "Number one. Get real money."
+          },
+          {
+            "index": 363,
+            "start": 1006.106,
+            "end": 1009.91,
+            "text": "Don't know what board game this came from, but it's a joke."
+          },
+          {
+            "index": 364,
+            "start": 1009.943,
+            "end": 1012.713,
+            "text": "Number two, and this is the biggie,"
+          },
+          {
+            "index": 365,
+            "start": 1012.746,
+            "end": 1016.517,
+            "text": "quit letting awesome chicks like Robin Scherbatsky get away"
+          },
+          {
+            "index": 366,
+            "start": 1016.55,
+            "end": 1018.218,
+            "text": "because, guess what? You don't want her?"
+          },
+          {
+            "index": 367,
+            "start": 1018.251,
+            "end": 1020.286,
+            "text": "I'm planting my flag in her,"
+          },
+          {
+            "index": 368,
+            "start": 1020.32,
+            "end": 1022.355,
+            "text": "if you know what I mean, which you probably don't,"
+          },
+          {
+            "index": 369,
+            "start": 1022.388,
+            "end": 1025.291,
+            "text": "and getting her the hell out of here."
+          },
+          {
+            "index": 370,
+            "start": 1025.325,
+            "end": 1027.193,
+            "text": "You may now return to being pointless."
+          },
+          {
+            "index": 371,
+            "start": 1031.031,
+            "end": 1032.032,
+            "text": "(SIGHS)"
+          }
+        ]
+      }
     }
   ]
 }
