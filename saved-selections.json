@@ -182315,6 +182315,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "41454b50-3295-4efa-a3b5-d765278abae2",
+      "createdAt": "2026-12-14T04:02:45.905455Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "seem",
+        "startOffset": 15,
+        "endOffset": 19,
+        "cueIndex": 322,
+        "cueStart": 875.408,
+        "cueEnd": 877.077,
+        "cueText": "You sure don't seem like a Canadian."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 881.017,
+        "bottomCueIndex": 322,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "seem",
+      "context": {
+        "bottom": [
+          {
+            "index": 312,
+            "start": 857.758,
+            "end": 859.693,
+            "text": "Hey, what did you think of the game last night?"
+          },
+          {
+            "index": 313,
+            "start": 859.726,
+            "end": 860.827,
+            "text": "What game?"
+          },
+          {
+            "index": 314,
+            "start": 860.861,
+            "end": 862.563,
+            "text": "The Leafs beat Edmonton."
+          },
+          {
+            "index": 315,
+            "start": 862.596,
+            "end": 865.298,
+            "text": "Beauchemin went five‐hole in OT."
+          },
+          {
+            "index": 316,
+            "start": 865.331,
+            "end": 866.7,
+            "text": "I guess I missed it."
+          },
+          {
+            "index": 317,
+            "start": 866.733,
+            "end": 868.134,
+            "text": "Oh, sorry. You're American."
+          },
+          {
+            "index": 318,
+            "start": 868.168,
+            "end": 869.202,
+            "text": "Here's your change."
+          },
+          {
+            "index": 319,
+            "start": 869.235,
+            "end": 870.904,
+            "text": "I'm not American."
+          },
+          {
+            "index": 320,
+            "start": 870.937,
+            "end": 873.239,
+            "text": "American money? Didn't watch the Leafs game?"
+          },
+          {
+            "index": 321,
+            "start": 873.273,
+            "end": 875.375,
+            "text": "No \"please\" or \"thank you\" for the coffee?"
+          },
+          {
+            "index": 322,
+            "start": 875.408,
+            "end": 877.077,
+            "text": "You sure don't seem like a Canadian."
+          },
+          {
+            "index": 323,
+            "start": 880.547,
+            "end": 882.448,
+            "text": "What's wrong?"
+          },
+          {
+            "index": 324,
+            "start": 882.482,
+            "end": 886.72,
+            "text": "Other than the fact that this five‐dollar bill they gave you is blue."
+          },
+          {
+            "index": 325,
+            "start": 886.753,
+            "end": 890.39,
+            "text": "I'm not American, and, apparently, I'm not Canadian, either."
+          },
+          {
+            "index": 326,
+            "start": 890.423,
+            "end": 893.66,
+            "text": "And there's kids playing hockey on the back."
+          },
+          {
+            "index": 327,
+            "start": 893.694,
+            "end": 896.196,
+            "text": "It's like you want us to make fun of you."
+          },
+          {
+            "index": 328,
+            "start": 900.233,
+            "end": 901.968,
+            "text": "I don't want this anymore."
+          },
+          {
+            "index": 329,
+            "start": 902.002,
+            "end": 904.07,
+            "text": "Dude, don't look at it. That's a rookie mistake."
+          },
+          {
+            "index": 330,
+            "start": 904.104,
+            "end": 905.806,
+            "text": "We shouldn't have left Lily."
+          },
+          {
+            "index": 331,
+            "start": 905.839,
+            "end": 907.641,
+            "text": "Well, if you're so worried, why don't you give her a call?"
+          },
+          {
+            "index": 332,
+            "start": 907.674,
+            "end": 909.743,
+            "text": "I have. I left her, like, 20 messages."
+          }
+        ]
+      }
     }
   ]
 }
