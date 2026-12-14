@@ -185069,6 +185069,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "154be8af-06b4-484a-886a-03518b4bb02e",
+      "createdAt": "2026-12-14T04:20:21.856425Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "mean it",
+        "startOffset": 29,
+        "endOffset": 36,
+        "cueIndex": 441,
+        "cueStart": 1231.431,
+        "cueEnd": 1232.899,
+        "cueText": "OLDER TED: And if she didn't mean it then,"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1234.501,
+        "bottomCueIndex": 441,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "mean it",
+      "context": {
+        "bottom": [
+          {
+            "index": 431,
+            "start": 1206.907,
+            "end": 1209.576,
+            "text": "into a nearly comatose state of relaxation."
+          },
+          {
+            "index": 432,
+            "start": 1209.61,
+            "end": 1211.645,
+            "text": "She didn't even notice we were gone."
+          },
+          {
+            "index": 433,
+            "start": 1211.678,
+            "end": 1213.446,
+            "text": "(CELL PHONE VIBRATING)"
+          },
+          {
+            "index": 434,
+            "start": 1213.479,
+            "end": 1215.081,
+            "text": "(MOANING)"
+          },
+          {
+            "index": 435,
+            "start": 1216.55,
+            "end": 1217.518,
+            "text": "(CELL PHONE VIBRATING)"
+          },
+          {
+            "index": 436,
+            "start": 1217.551,
+            "end": 1219.019,
+            "text": "Oh!"
+          },
+          {
+            "index": 437,
+            "start": 1221.722,
+            "end": 1223.489,
+            "text": "Oh, yeah..."
+          },
+          {
+            "index": 438,
+            "start": 1224.658,
+            "end": 1226.693,
+            "text": "So, I had a great time, too."
+          },
+          {
+            "index": 439,
+            "start": 1226.727,
+            "end": 1229.696,
+            "text": "That's good. And I'm so sorry you didn't get any pizza."
+          },
+          {
+            "index": 440,
+            "start": 1229.73,
+            "end": 1231.397,
+            "text": "That's okay."
+          },
+          {
+            "index": 441,
+            "start": 1231.431,
+            "end": 1232.899,
+            "text": "OLDER TED: And if she didn't mean it then,"
+          },
+          {
+            "index": 442,
+            "start": 1232.933,
+            "end": 1234.868,
+            "text": "she certainly meant it 19 minutes later."
+          },
+          {
+            "index": 443,
+            "start": 1234.901,
+            "end": 1236.903,
+            "text": "God, my stomach!"
+          },
+          {
+            "index": 444,
+            "start": 1236.937,
+            "end": 1239.172,
+            "text": "Damn you, Gazzola's! (GROANS)"
+          },
+          {
+            "index": 445,
+            "start": 1239.205,
+            "end": 1241.207,
+            "text": "It's like a hot ball of lead!"
+          },
+          {
+            "index": 446,
+            "start": 1242.442,
+            "end": 1243.51,
+            "text": "Baby, cut it out of me."
+          },
+          {
+            "index": 447,
+            "start": 1244.477,
+            "end": 1245.546,
+            "text": "Cut it out!"
+          },
+          {
+            "index": 448,
+            "start": 1250.817,
+            "end": 1252.452,
+            "text": "That was a wild trip, huh, Ted?"
+          },
+          {
+            "index": 449,
+            "start": 1252.485,
+            "end": 1254.02,
+            "text": "I know. It was kind of crazy."
+          },
+          {
+            "index": 450,
+            "start": 1254.054,
+            "end": 1256.222,
+            "text": "But how great is it to drink some Tantrum again?"
+          },
+          {
+            "index": 451,
+            "start": 1256.256,
+            "end": 1258.224,
+            "text": "You know who had fun, was Lily."
+          }
+        ]
+      }
     }
   ]
 }
