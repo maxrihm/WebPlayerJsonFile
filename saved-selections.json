@@ -171107,6 +171107,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "bd9698be-0881-4099-99ad-d06092c8adb8",
+      "createdAt": "2026-12-14T01:48:10.033514Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "bride",
+        "startOffset": 29,
+        "endOffset": 34,
+        "cueIndex": 106,
+        "cueStart": 320.757,
+        "cueEnd": 323.628,
+        "cueText": "Always a bridesmaid, never a bride."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 322.823,
+        "bottomCueIndex": 106,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "bride",
+      "context": {
+        "bottom": [
+          {
+            "index": 96,
+            "start": 293.826,
+            "end": 295.367,
+            "text": "[growls] Huh?"
+          },
+          {
+            "index": 97,
+            "start": 296.434,
+            "end": 298.37,
+            "text": "Aah, that beak!"
+          },
+          {
+            "index": 98,
+            "start": 298.47,
+            "end": 300.205,
+            "text": "Your plumage."
+          },
+          {
+            "index": 99,
+            "start": 300.304,
+            "end": 302.041,
+            "text": "You're beautiful."
+          },
+          {
+            "index": 100,
+            "start": 304.508,
+            "end": 307.446,
+            "text": "[laughing coyly]"
+          },
+          {
+            "index": 101,
+            "start": 307.544,
+            "end": 310.049,
+            "text": "You know, we've been going around for a while,"
+          },
+          {
+            "index": 102,
+            "start": 310.147,
+            "end": 311.45,
+            "text": "and I was wondering,"
+          },
+          {
+            "index": 103,
+            "start": 311.548,
+            "end": 313.618,
+            "text": "will you wear my letterman's jacket?"
+          },
+          {
+            "index": 104,
+            "start": 313.718,
+            "end": 314.886,
+            "text": "[Monkey Bird yells]"
+          },
+          {
+            "index": 105,
+            "start": 316.888,
+            "end": 317.99,
+            "text": "[grunting]"
+          },
+          {
+            "index": 106,
+            "start": 320.757,
+            "end": 323.628,
+            "text": "Always a bridesmaid, never a bride."
+          },
+          {
+            "index": 107,
+            "start": 323.723,
+            "end": 324.729,
+            "text": "[hissing]"
+          },
+          {
+            "index": 108,
+            "start": 325.729,
+            "end": 328,
+            "text": "-[hissing] -[wedding music playing]"
+          },
+          {
+            "index": 109,
+            "start": 328.099,
+            "end": 329.634,
+            "text": "Uh-huh."
+          },
+          {
+            "index": 110,
+            "start": 329.734,
+            "end": 331.603,
+            "text": "[crying]"
+          },
+          {
+            "index": 111,
+            "start": 332.737,
+            "end": 334.006,
+            "text": "I always cry at weddings."
+          },
+          {
+            "index": 112,
+            "start": 336.107,
+            "end": 337.676,
+            "text": "Ooh, I love it."
+          },
+          {
+            "index": 113,
+            "start": 337.775,
+            "end": 341.08,
+            "text": "But you know, I bet it looks better on you."
+          },
+          {
+            "index": 114,
+            "start": 341.178,
+            "end": 343.048,
+            "text": "With this ring, I thee wed."
+          },
+          {
+            "index": 115,
+            "start": 343.147,
+            "end": 345.617,
+            "text": "[Daffy whooping]"
+          },
+          {
+            "index": 116,
+            "start": 347.952,
+            "end": 348.988,
+            "text": "[engine revving]"
+          }
+        ]
+      }
     }
   ]
 }
