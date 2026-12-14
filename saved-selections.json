@@ -182009,6 +182009,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "1aa8fcff-d3fe-4459-a3b0-ee8b2a1e024f",
+      "createdAt": "2026-12-14T04:00:43.860083Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "Kind of gross",
+        "startOffset": 0,
+        "endOffset": 13,
+        "cueIndex": 298,
+        "cueStart": 818.752,
+        "cueEnd": 820.787,
+        "cueText": "Kind of gross. Making me wonder if this pizza"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 821.525,
+        "bottomCueIndex": 298,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "Kind of gross",
+      "context": {
+        "bottom": [
+          {
+            "index": 288,
+            "start": 789.489,
+            "end": 791.525,
+            "text": "(SIGHS)"
+          },
+          {
+            "index": 289,
+            "start": 791.558,
+            "end": 794.327,
+            "text": "Look, I appreciate your help, but who am I kidding?"
+          },
+          {
+            "index": 290,
+            "start": 794.36,
+            "end": 797.397,
+            "text": "I'm Canadian. I always will be."
+          },
+          {
+            "index": 291,
+            "start": 797.43,
+            "end": 800,
+            "text": "Now, that's ridiculous."
+          },
+          {
+            "index": 292,
+            "start": 800.033,
+            "end": 803.169,
+            "text": "We're gonna get some coffee in you, we'll sober you up,"
+          },
+          {
+            "index": 293,
+            "start": 803.203,
+            "end": 805.572,
+            "text": "and get you back to New York for that test."
+          },
+          {
+            "index": 294,
+            "start": 805.606,
+            "end": 809.342,
+            "text": "But, before any of that, we're gonna do it on this bed"
+          },
+          {
+            "index": 295,
+            "start": 809.375,
+            "end": 810.744,
+            "text": "'cause, hotel room."
+          },
+          {
+            "index": 296,
+            "start": 812.713,
+            "end": 814.648,
+            "text": "Okay, let's get some coffee."
+          },
+          {
+            "index": 297,
+            "start": 816.149,
+            "end": 818.719,
+            "text": "TED: A little rubbery. Room temperature."
+          },
+          {
+            "index": 298,
+            "start": 818.752,
+            "end": 820.787,
+            "text": "Kind of gross. Making me wonder if this pizza"
+          },
+          {
+            "index": 299,
+            "start": 820.821,
+            "end": 822.956,
+            "text": "is worth the 22‐hour drive."
+          },
+          {
+            "index": 300,
+            "start": 822.989,
+            "end": 824.457,
+            "text": "Just like old times!"
+          },
+          {
+            "index": 301,
+            "start": 824.49,
+            "end": 827.861,
+            "text": "I feel so young again except for the chest pains."
+          },
+          {
+            "index": 302,
+            "start": 827.894,
+            "end": 830.864,
+            "text": "But this crust is so good. What is the secret to this crust?"
+          },
+          {
+            "index": 303,
+            "start": 830.897,
+            "end": 833.033,
+            "text": "It's no big secret. It's made of cornmeal."
+          },
+          {
+            "index": 304,
+            "start": 834.601,
+            "end": 836.169,
+            "text": "Cornmeal."
+          },
+          {
+            "index": 305,
+            "start": 836.202,
+            "end": 839.105,
+            "text": "We'd love a cornmeal body scrub!"
+          },
+          {
+            "index": 306,
+            "start": 841.174,
+            "end": 842.976,
+            "text": "I can't believe you guys are closing."
+          },
+          {
+            "index": 307,
+            "start": 843.009,
+            "end": 845.612,
+            "text": "I can't believe we're still open. Gotcha!"
+          },
+          {
+            "index": 308,
+            "start": 847.313,
+            "end": 848.515,
+            "text": "These are getting bigger."
+          }
+        ]
+      }
     }
   ]
 }
