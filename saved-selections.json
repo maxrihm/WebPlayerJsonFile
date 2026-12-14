@@ -177725,6 +177725,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "1a5403ea-8fd2-4a14-9e0b-e7fa75d9a29b",
+      "createdAt": "2026-12-14T02:44:14.669834Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "Curling",
+        "startOffset": 4,
+        "endOffset": 11,
+        "cueIndex": 163,
+        "cueStart": 431.898,
+        "cueEnd": 433.399,
+        "cueText": "Oh, Curling. It's a sport played..."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 433.033,
+        "bottomCueIndex": 163,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "Curling",
+      "context": {
+        "bottom": [
+          {
+            "index": 153,
+            "start": 402.836,
+            "end": 404.838,
+            "text": "Fifty. One for each state."
+          },
+          {
+            "index": 154,
+            "start": 404.871,
+            "end": 406.907,
+            "text": "\"What are the first 10 amendments to the Constitution called?\""
+          },
+          {
+            "index": 155,
+            "start": 406.94,
+            "end": 410.744,
+            "text": "The Bill of Rights. Look, Barney, I know all this. I'm ready."
+          },
+          {
+            "index": 156,
+            "start": 410.777,
+            "end": 413.313,
+            "text": "Ready for the test maybe, but ready to be an American?"
+          },
+          {
+            "index": 157,
+            "start": 413.346,
+            "end": 415.616,
+            "text": "Not on your sweet life."
+          },
+          {
+            "index": 158,
+            "start": 415.649,
+            "end": 418.552,
+            "text": "For you to be an American, we got to get the Canadian out of you."
+          },
+          {
+            "index": 159,
+            "start": 418.585,
+            "end": 424.357,
+            "text": "That's why I've created these questions. Question one. Who is this?"
+          },
+          {
+            "index": 160,
+            "start": 424.39,
+            "end": 425.491,
+            "text": "Queen Elizabeth II."
+          },
+          {
+            "index": 161,
+            "start": 425.526,
+            "end": 428.795,
+            "text": "No, the answer is Elton John."
+          },
+          {
+            "index": 162,
+            "start": 428.829,
+            "end": 431.865,
+            "text": "Question two. What the hell is this?"
+          },
+          {
+            "index": 163,
+            "start": 431.898,
+            "end": 433.399,
+            "text": "Oh, Curling. It's a sport played..."
+          },
+          {
+            "index": 164,
+            "start": 433.433,
+            "end": 435.669,
+            "text": "Wrong."
+          },
+          {
+            "index": 165,
+            "start": 435.702,
+            "end": 438.371,
+            "text": "The answer we were looking for was, \"I don't care, it's dumb."
+          },
+          {
+            "index": 166,
+            "start": 438.404,
+            "end": 440.206,
+            "text": "\"Let's go buy something that's bad for us"
+          },
+          {
+            "index": 167,
+            "start": 440.24,
+            "end": 441.407,
+            "text": "\"and then sue the people who made it.\""
+          },
+          {
+            "index": 168,
+            "start": 441.441,
+            "end": 442.609,
+            "text": "That's American, Robin."
+          },
+          {
+            "index": 169,
+            "start": 444.377,
+            "end": 446.146,
+            "text": "ROGERS: ...because Sparky loved chasing a ball,"
+          },
+          {
+            "index": 170,
+            "start": 446.179,
+            "end": 448.314,
+            "text": "and it didn't much matter what kind."
+          },
+          {
+            "index": 171,
+            "start": 448.348,
+            "end": 451.351,
+            "text": "Tennis ball, baseball, wiffle ball,"
+          },
+          {
+            "index": 172,
+            "start": 451.384,
+            "end": 454.988,
+            "text": "golf ball, basketball, beach ball,"
+          },
+          {
+            "index": 173,
+            "start": 455.021,
+            "end": 458.124,
+            "text": "gum ball, a grapefruit, which isn't actually a ball,"
+          }
+        ]
+      }
     }
   ]
 }
