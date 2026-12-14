@@ -182468,6 +182468,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "743d1484-547f-4cb8-a6a3-57f72c0ae067",
+      "createdAt": "2026-12-14T04:05:22.244450Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "underwear",
+        "startOffset": 24,
+        "endOffset": 33,
+        "cueIndex": 337,
+        "cueStart": 920.687,
+        "cueEnd": 922.355,
+        "cueText": "We never used to put on underwear!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 928.806,
+        "bottomCueIndex": 337,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "underwear",
+      "context": {
+        "bottom": [
+          {
+            "index": 327,
+            "start": 893.694,
+            "end": 896.196,
+            "text": "It's like you want us to make fun of you."
+          },
+          {
+            "index": 328,
+            "start": 900.233,
+            "end": 901.968,
+            "text": "I don't want this anymore."
+          },
+          {
+            "index": 329,
+            "start": 902.002,
+            "end": 904.07,
+            "text": "Dude, don't look at it. That's a rookie mistake."
+          },
+          {
+            "index": 330,
+            "start": 904.104,
+            "end": 905.806,
+            "text": "We shouldn't have left Lily."
+          },
+          {
+            "index": 331,
+            "start": 905.839,
+            "end": 907.641,
+            "text": "Well, if you're so worried, why don't you give her a call?"
+          },
+          {
+            "index": 332,
+            "start": 907.674,
+            "end": 909.743,
+            "text": "I have. I left her, like, 20 messages."
+          },
+          {
+            "index": 333,
+            "start": 909.776,
+            "end": 914.014,
+            "text": "I said, \"I'm sorry. Please forgive me. It's all Ted's fault!\""
+          },
+          {
+            "index": 334,
+            "start": 914.047,
+            "end": 915.782,
+            "text": "What exactly is \"Ted's fault\"?"
+          },
+          {
+            "index": 335,
+            "start": 915.816,
+            "end": 917.984,
+            "text": "This! This whole thing! We were having a perfectly nice trip,"
+          },
+          {
+            "index": 336,
+            "start": 918.018,
+            "end": 920.654,
+            "text": "and then you kidnapped me. You didn't even let me put on underwear!"
+          },
+          {
+            "index": 337,
+            "start": 920.687,
+            "end": 922.355,
+            "text": "We never used to put on underwear!"
+          },
+          {
+            "index": 338,
+            "start": 925.926,
+            "end": 928.028,
+            "text": "That was the fun of a bros' trip to Gazzola's!"
+          },
+          {
+            "index": 339,
+            "start": 928.061,
+            "end": 932.365,
+            "text": "We left everything and everyone behind. It was just you and me!"
+          },
+          {
+            "index": 340,
+            "start": 932.398,
+            "end": 934.801,
+            "text": "But now it's like you've disappeared into Lily."
+          },
+          {
+            "index": 341,
+            "start": 934.835,
+            "end": 936.67,
+            "text": "That is not true. It is true."
+          },
+          {
+            "index": 342,
+            "start": 936.703,
+            "end": 938.905,
+            "text": "You're not upset because you're worried she's mad."
+          },
+          {
+            "index": 343,
+            "start": 938.939,
+            "end": 940.574,
+            "text": "You're upset because you'd rather be with her, eating muffins"
+          },
+          {
+            "index": 344,
+            "start": 940.607,
+            "end": 943.409,
+            "text": "than here with me, eating this delicious..."
+          },
+          {
+            "index": 345,
+            "start": 943.443,
+            "end": 944.545,
+            "text": "I think one of my mushrooms just crawled away."
+          },
+          {
+            "index": 346,
+            "start": 946.813,
+            "end": 949.883,
+            "text": "You know what? That mushroom's not the only thing that's leaving."
+          },
+          {
+            "index": 347,
+            "start": 952.886,
+            "end": 953.854,
+            "text": "Car keys, please."
+          }
+        ]
+      }
     }
   ]
 }
