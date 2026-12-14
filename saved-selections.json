@@ -177266,6 +177266,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "af7fd95c-4e92-4341-a23b-5f48938a8743",
+      "createdAt": "2026-12-14T02:42:00.952381Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "fit to be tied",
+        "startOffset": 11,
+        "endOffset": 25,
+        "cueIndex": 148,
+        "cueStart": 391.091,
+        "cueEnd": 392.859,
+        "cueText": "Mother was fit to be tied"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 394.144,
+        "bottomCueIndex": 148,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "fit to be tied",
+      "context": {
+        "bottom": [
+          {
+            "index": 138,
+            "start": 366.867,
+            "end": 369.102,
+            "text": "That's a great idea. I think I have some Jerky Boys."
+          },
+          {
+            "index": 139,
+            "start": 369.67,
+            "end": 371.137,
+            "text": "Goodbye, Sparky."
+          },
+          {
+            "index": 140,
+            "start": 371.171,
+            "end": 373.807,
+            "text": "It's an audio book about a boy and his dog."
+          },
+          {
+            "index": 141,
+            "start": 373.84,
+            "end": 375.542,
+            "text": "It made Elisabeth Hasselbeck cry."
+          },
+          {
+            "index": 142,
+            "start": 377.11,
+            "end": 379.546,
+            "text": "WOMAN ON STEREO: Goodbye Sparky, by Nick Leotti."
+          },
+          {
+            "index": 143,
+            "start": 379.58,
+            "end": 381.281,
+            "text": "Read to you by Kenny Rogers."
+          },
+          {
+            "index": 144,
+            "start": 381.314,
+            "end": 382.516,
+            "text": "Oh."
+          },
+          {
+            "index": 145,
+            "start": 382.549,
+            "end": 385.151,
+            "text": "ROGERS: Chapter One. When I first saw Sparky,"
+          },
+          {
+            "index": 146,
+            "start": 385.185,
+            "end": 387.688,
+            "text": "he reminded me of my favorite comb."
+          },
+          {
+            "index": 147,
+            "start": 387.721,
+            "end": 391.057,
+            "text": "He was missing a lot of teeth, but I loved him anyway."
+          },
+          {
+            "index": 148,
+            "start": 391.091,
+            "end": 392.859,
+            "text": "Mother was fit to be tied"
+          },
+          {
+            "index": 149,
+            "start": 392.893,
+            "end": 395.829,
+            "text": "every time he used her prized rhododendron to do his business."
+          },
+          {
+            "index": 150,
+            "start": 395.862,
+            "end": 397.23,
+            "text": "(LAUGHS)"
+          },
+          {
+            "index": 151,
+            "start": 397.263,
+            "end": 399.399,
+            "text": "That reminds me, I have to pee."
+          },
+          {
+            "index": 152,
+            "start": 401.034,
+            "end": 402.803,
+            "text": "\"How many stars are on the flag?\""
+          },
+          {
+            "index": 153,
+            "start": 402.836,
+            "end": 404.838,
+            "text": "Fifty. One for each state."
+          },
+          {
+            "index": 154,
+            "start": 404.871,
+            "end": 406.907,
+            "text": "\"What are the first 10 amendments to the Constitution called?\""
+          },
+          {
+            "index": 155,
+            "start": 406.94,
+            "end": 410.744,
+            "text": "The Bill of Rights. Look, Barney, I know all this. I'm ready."
+          },
+          {
+            "index": 156,
+            "start": 410.777,
+            "end": 413.313,
+            "text": "Ready for the test maybe, but ready to be an American?"
+          },
+          {
+            "index": 157,
+            "start": 413.346,
+            "end": 415.616,
+            "text": "Not on your sweet life."
+          },
+          {
+            "index": 158,
+            "start": 415.649,
+            "end": 418.552,
+            "text": "For you to be an American, we got to get the Canadian out of you."
+          }
+        ]
+      }
     }
   ]
 }
