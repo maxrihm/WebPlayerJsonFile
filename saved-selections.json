@@ -190883,6 +190883,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "17b4d6ec-cfe7-4ed6-9b25-5cb611a54bed",
+      "createdAt": "2026-12-14T18:35:46.524777Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "pull off",
+        "startOffset": 7,
+        "endOffset": 15,
+        "cueIndex": 127,
+        "cueStart": 367.617,
+        "cueEnd": 370.453,
+        "cueText": "Can he pull off the swing of the century?"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 372.953,
+        "bottomCueIndex": 127,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "pull off",
+      "context": {
+        "bottom": [
+          {
+            "index": 117,
+            "start": 350.892,
+            "end": 351.976,
+            "text": "There you are, Doc!"
+          },
+          {
+            "index": 118,
+            "start": 352.06,
+            "end": 353.436,
+            "text": "We need you in the game!"
+          },
+          {
+            "index": 119,
+            "start": 353.478,
+            "end": 354.813,
+            "text": "Quick, quick! Take the ball, take the ball!"
+          },
+          {
+            "index": 120,
+            "start": 354.896,
+            "end": 356.439,
+            "text": "All eyes are on the pitcher,"
+          },
+          {
+            "index": 121,
+            "start": 356.523,
+            "end": 358.149,
+            "text": "two outs with bases loaded,"
+          },
+          {
+            "index": 122,
+            "start": 358.233,
+            "end": 359.484,
+            "text": "Gossamer seems tense."
+          },
+          {
+            "index": 123,
+            "start": 359.567,
+            "end": 361.778,
+            "text": "His sweaty palms are tight on the bat!"
+          },
+          {
+            "index": 124,
+            "start": 361.861,
+            "end": 364.072,
+            "text": "This one last pitch will determine the winners"
+          },
+          {
+            "index": 125,
+            "start": 364.114,
+            "end": 365.323,
+            "text": "from the losers!"
+          },
+          {
+            "index": 126,
+            "start": 365.407,
+            "end": 367.575,
+            "text": "It's all down to this one moment!"
+          },
+          {
+            "index": 127,
+            "start": 367.617,
+            "end": 370.453,
+            "text": "Can he pull off the swing of the century?"
+          },
+          {
+            "index": 128,
+            "start": 370.495,
+            "end": 372.122,
+            "text": "The crowd is hushed."
+          },
+          {
+            "index": 129,
+            "start": 372.163,
+            "end": 373.623,
+            "text": "The pitcher winds up..."
+          },
+          {
+            "index": 130,
+            "start": 373.665,
+            "end": 375.834,
+            "text": "-[groans] -And there's the pitch!"
+          },
+          {
+            "index": 131,
+            "start": 375.917,
+            "end": 377.085,
+            "text": "He swings!"
+          },
+          {
+            "index": 132,
+            "start": 377.127,
+            "end": 378.503,
+            "text": "It's a fly ball!"
+          },
+          {
+            "index": 133,
+            "start": 378.586,
+            "end": 380.964,
+            "text": "Don't just stand there, Doc. Run, run!"
+          },
+          {
+            "index": 134,
+            "start": 381.047,
+            "end": 383.091,
+            "text": "He's rounding first, second..."
+          },
+          {
+            "index": 135,
+            "start": 383.133,
+            "end": 385.176,
+            "text": "Go after him, Doc! Hurry, hurry!"
+          },
+          {
+            "index": 136,
+            "start": 385.26,
+            "end": 387.137,
+            "text": "That's it! You're almost there!"
+          },
+          {
+            "index": 137,
+            "start": 387.22,
+            "end": 389.305,
+            "text": "Slide! Slide!"
+          }
+        ]
+      }
     }
   ]
 }
