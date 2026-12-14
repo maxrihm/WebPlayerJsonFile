@@ -182774,6 +182774,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "8d4281dc-8948-4bd8-8739-e165d30deef1",
+      "createdAt": "2026-12-14T04:06:52.051733Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "moose",
+        "startOffset": 15,
+        "endOffset": 20,
+        "cueIndex": 350,
+        "cueStart": 970.436,
+        "cueEnd": 973.139,
+        "cueText": "This one has a moose, this one has a beaver,"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 971.155,
+        "bottomCueIndex": 350,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "moose",
+      "context": {
+        "bottom": [
+          {
+            "index": 340,
+            "start": 932.398,
+            "end": 934.801,
+            "text": "But now it's like you've disappeared into Lily."
+          },
+          {
+            "index": 341,
+            "start": 934.835,
+            "end": 936.67,
+            "text": "That is not true. It is true."
+          },
+          {
+            "index": 342,
+            "start": 936.703,
+            "end": 938.905,
+            "text": "You're not upset because you're worried she's mad."
+          },
+          {
+            "index": 343,
+            "start": 938.939,
+            "end": 940.574,
+            "text": "You're upset because you'd rather be with her, eating muffins"
+          },
+          {
+            "index": 344,
+            "start": 940.607,
+            "end": 943.409,
+            "text": "than here with me, eating this delicious..."
+          },
+          {
+            "index": 345,
+            "start": 943.443,
+            "end": 944.545,
+            "text": "I think one of my mushrooms just crawled away."
+          },
+          {
+            "index": 346,
+            "start": 946.813,
+            "end": 949.883,
+            "text": "You know what? That mushroom's not the only thing that's leaving."
+          },
+          {
+            "index": 347,
+            "start": 952.886,
+            "end": 953.854,
+            "text": "Car keys, please."
+          },
+          {
+            "index": 348,
+            "start": 961.995,
+            "end": 962.996,
+            "text": "(GRUNTS)"
+          },
+          {
+            "index": 349,
+            "start": 968.669,
+            "end": 970.403,
+            "text": "Look at this money!"
+          },
+          {
+            "index": 350,
+            "start": 970.436,
+            "end": 973.139,
+            "text": "This one has a moose, this one has a beaver,"
+          },
+          {
+            "index": 351,
+            "start": 973.173,
+            "end": 974.174,
+            "text": "and they all have Elton John on the back."
+          },
+          {
+            "index": 352,
+            "start": 976.409,
+            "end": 977.978,
+            "text": "When I moved to the States,"
+          },
+          {
+            "index": 353,
+            "start": 978.011,
+            "end": 980.547,
+            "text": "I swore to myself, I wasn't going to change."
+          },
+          {
+            "index": 354,
+            "start": 980.581,
+            "end": 983.85,
+            "text": "And yet, here I am, in the most Canadian place in the universe,"
+          },
+          {
+            "index": 355,
+            "start": 983.884,
+            "end": 987.387,
+            "text": "Tim Hortons, around the corner from the Hockey Hall of Fame,"
+          },
+          {
+            "index": 356,
+            "start": 987.42,
+            "end": 989.523,
+            "text": "and I don't belong."
+          },
+          {
+            "index": 357,
+            "start": 989.556,
+            "end": 991.057,
+            "text": "It's like I don't have a country."
+          },
+          {
+            "index": 358,
+            "start": 992.559,
+            "end": 993.56,
+            "text": "Okay, that's it."
+          },
+          {
+            "index": 359,
+            "start": 995.896,
+            "end": 997.163,
+            "text": "Attention, Canada!"
+          },
+          {
+            "index": 360,
+            "start": 998.231,
+            "end": 1000.967,
+            "text": "I am Barney from America."
+          }
+        ]
+      }
     }
   ]
 }
