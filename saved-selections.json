@@ -185528,6 +185528,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "8c3b4d1d-117f-42f8-91ec-78bf5213c9af",
+      "createdAt": "2026-12-14T04:34:03.330200Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "clatter",
+        "startOffset": 9,
+        "endOffset": 16,
+        "cueIndex": 24,
+        "cueStart": 93.927,
+        "cueEnd": 95.22,
+        "cueText": "[objects clatter]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 96.565,
+        "bottomCueIndex": 24,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "clatter",
+      "context": {
+        "bottom": [
+          {
+            "index": 14,
+            "start": 71.738,
+            "end": 73.323,
+            "text": "[crackling]"
+          },
+          {
+            "index": 15,
+            "start": 76.534,
+            "end": 78.37,
+            "text": "-[banging on door] -[chemicals searing]"
+          },
+          {
+            "index": 16,
+            "start": 79.662,
+            "end": 81.289,
+            "text": "Oh, fiddlesticks!"
+          },
+          {
+            "index": 17,
+            "start": 81.331,
+            "end": 83.166,
+            "text": "Who could that be at this hour?"
+          },
+          {
+            "index": 18,
+            "start": 83.208,
+            "end": 84.376,
+            "text": "-[door creaks open] -Hiya, neighbor!"
+          },
+          {
+            "index": 19,
+            "start": 84.459,
+            "end": 85.835,
+            "text": "The electricity went out in my place."
+          },
+          {
+            "index": 20,
+            "start": 85.877,
+            "end": 87.379,
+            "text": "You watching the big game? So am I!"
+          },
+          {
+            "index": 21,
+            "start": 87.462,
+            "end": 89.005,
+            "text": "Mind if I watch it here with you? Thanks, pal!"
+          },
+          {
+            "index": 22,
+            "start": 89.047,
+            "end": 90.757,
+            "text": "Mind if I grab a cold one, Doc?"
+          },
+          {
+            "index": 23,
+            "start": 90.84,
+            "end": 92.008,
+            "text": "Thanks!"
+          },
+          {
+            "index": 24,
+            "start": 93.927,
+            "end": 95.22,
+            "text": "[objects clatter]"
+          },
+          {
+            "index": 25,
+            "start": 95.303,
+            "end": 96.971,
+            "text": "[high-pitched ringing]"
+          },
+          {
+            "index": 26,
+            "start": 97.847,
+            "end": 100.183,
+            "text": "And so it begins."
+          },
+          {
+            "index": 27,
+            "start": 106.022,
+            "end": 107.273,
+            "text": "Oh, Gossamer,"
+          },
+          {
+            "index": 28,
+            "start": 107.315,
+            "end": 109.943,
+            "text": "a stranger is in the house."
+          },
+          {
+            "index": 29,
+            "start": 110.026,
+            "end": 112.153,
+            "text": "[electricity crackles]"
+          },
+          {
+            "index": 30,
+            "start": 113.279,
+            "end": 114.864,
+            "text": "You know what to do."
+          },
+          {
+            "index": 31,
+            "start": 114.906,
+            "end": 116.116,
+            "text": "[laughs menacingly]"
+          },
+          {
+            "index": 32,
+            "start": 116.157,
+            "end": 118.451,
+            "text": "You know what to do."
+          },
+          {
+            "index": 33,
+            "start": 118.868,
+            "end": 120.537,
+            "text": "[growls]"
+          },
+          {
+            "index": 34,
+            "start": 122.247,
+            "end": 124.666,
+            "text": "-[baseball music playing on TV] -There we go."
+          }
+        ]
+      }
     }
   ]
 }
