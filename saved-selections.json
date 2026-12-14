@@ -174014,6 +174014,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "d4c200f1-b387-45d5-aa6d-92443b9ee2d0",
+      "createdAt": "2026-12-14T02:02:36.479047Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "get set",
+        "startOffset": 14,
+        "endOffset": 21,
+        "cueIndex": 170,
+        "cueStart": 545.441,
+        "cueEnd": 548.11,
+        "cueText": "-On yer mark, get set-- -[thud]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 547.209,
+        "bottomCueIndex": 170,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "get set",
+      "context": {
+        "bottom": [
+          {
+            "index": 160,
+            "start": 518.147,
+            "end": 519.782,
+            "text": "[Bugs] Coochie- coochie-coo!"
+          },
+          {
+            "index": 161,
+            "start": 519.883,
+            "end": 522.251,
+            "text": "[laughing]"
+          },
+          {
+            "index": 162,
+            "start": 522.35,
+            "end": 524.654,
+            "text": "-Stop that! -Uh, no problem, Doc."
+          },
+          {
+            "index": 163,
+            "start": 527.723,
+            "end": 529.191,
+            "text": "[chuckling]"
+          },
+          {
+            "index": 164,
+            "start": 529.291,
+            "end": 531.293,
+            "text": "Quit yer fooling, yer crazy rabbit!"
+          },
+          {
+            "index": 165,
+            "start": 531.394,
+            "end": 533.363,
+            "text": "You got it, bub. Scout's honor."
+          },
+          {
+            "index": 166,
+            "start": 535.664,
+            "end": 536.566,
+            "text": "[cracks]"
+          },
+          {
+            "index": 167,
+            "start": 538.9,
+            "end": 540.336,
+            "text": "[sizzling]"
+          },
+          {
+            "index": 168,
+            "start": 540.436,
+            "end": 543.139,
+            "text": "All right, no more funny business."
+          },
+          {
+            "index": 169,
+            "start": 543.239,
+            "end": 545.341,
+            "text": "Okay, Mac, if you insist."
+          },
+          {
+            "index": 170,
+            "start": 545.441,
+            "end": 548.11,
+            "text": "-On yer mark, get set-- -[thud]"
+          },
+          {
+            "index": 171,
+            "start": 548.21,
+            "end": 550.146,
+            "text": "Oh, ya dang critter. I wasn't ready!"
+          },
+          {
+            "index": 172,
+            "start": 550.245,
+            "end": 551.514,
+            "text": "-Wait until I say-- -[thud]"
+          },
+          {
+            "index": 173,
+            "start": 552.114,
+            "end": 553.583,
+            "text": "Ooh!"
+          },
+          {
+            "index": 174,
+            "start": 553.682,
+            "end": 555.051,
+            "text": "-Yer supposed to wait until I say-- -[thud]"
+          },
+          {
+            "index": 175,
+            "start": 555.15,
+            "end": 556.285,
+            "text": "-Until I say-- -[thud]"
+          },
+          {
+            "index": 176,
+            "start": 556.385,
+            "end": 559.856,
+            "text": "Dagnabbit! Wait until I say \"go\"!"
+          },
+          {
+            "index": 177,
+            "start": 559.955,
+            "end": 561.323,
+            "text": "[horse neighing in background]"
+          },
+          {
+            "index": 178,
+            "start": 562.124,
+            "end": 563.092,
+            "text": "Go!"
+          },
+          {
+            "index": 179,
+            "start": 563.193,
+            "end": 564.927,
+            "text": "Now, hold on there, Doc."
+          },
+          {
+            "index": 180,
+            "start": 565.027,
+            "end": 566.863,
+            "text": "You've got an unfair advantage."
+          }
+        ]
+      }
     }
   ]
 }
