@@ -171260,6 +171260,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "3c174c33-367a-4737-9953-572ffa07ee90",
+      "createdAt": "2026-12-14T01:49:45.420425Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "whooping",
+        "startOffset": 7,
+        "endOffset": 15,
+        "cueIndex": 115,
+        "cueStart": 343.147,
+        "cueEnd": 345.617,
+        "cueText": "[Daffy whooping]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 345.42,
+        "bottomCueIndex": 115,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "whooping",
+      "context": {
+        "bottom": [
+          {
+            "index": 105,
+            "start": 316.888,
+            "end": 317.99,
+            "text": "[grunting]"
+          },
+          {
+            "index": 106,
+            "start": 320.757,
+            "end": 323.628,
+            "text": "Always a bridesmaid, never a bride."
+          },
+          {
+            "index": 107,
+            "start": 323.723,
+            "end": 324.729,
+            "text": "[hissing]"
+          },
+          {
+            "index": 108,
+            "start": 325.729,
+            "end": 328,
+            "text": "-[hissing] -[wedding music playing]"
+          },
+          {
+            "index": 109,
+            "start": 328.099,
+            "end": 329.634,
+            "text": "Uh-huh."
+          },
+          {
+            "index": 110,
+            "start": 329.734,
+            "end": 331.603,
+            "text": "[crying]"
+          },
+          {
+            "index": 111,
+            "start": 332.737,
+            "end": 334.006,
+            "text": "I always cry at weddings."
+          },
+          {
+            "index": 112,
+            "start": 336.107,
+            "end": 337.676,
+            "text": "Ooh, I love it."
+          },
+          {
+            "index": 113,
+            "start": 337.775,
+            "end": 341.08,
+            "text": "But you know, I bet it looks better on you."
+          },
+          {
+            "index": 114,
+            "start": 341.178,
+            "end": 343.048,
+            "text": "With this ring, I thee wed."
+          },
+          {
+            "index": 115,
+            "start": 343.147,
+            "end": 345.617,
+            "text": "[Daffy whooping]"
+          },
+          {
+            "index": 116,
+            "start": 347.952,
+            "end": 348.988,
+            "text": "[engine revving]"
+          },
+          {
+            "index": 117,
+            "start": 353.291,
+            "end": 354.626,
+            "text": "[crashing]"
+          },
+          {
+            "index": 118,
+            "start": 355.526,
+            "end": 357.396,
+            "text": "We made it!"
+          },
+          {
+            "index": 119,
+            "start": 357.495,
+            "end": 358.763,
+            "text": "Let's see our treasure."
+          },
+          {
+            "index": 120,
+            "start": 359.463,
+            "end": 360.9,
+            "text": "A golden egg!"
+          },
+          {
+            "index": 121,
+            "start": 360.999,
+            "end": 362.567,
+            "text": "[both] We're rich!"
+          },
+          {
+            "index": 122,
+            "start": 367.572,
+            "end": 369.241,
+            "text": "[all] Daddy!"
+          },
+          {
+            "index": 123,
+            "start": 369.34,
+            "end": 370.943,
+            "text": "[both] Oh, no!"
+          },
+          {
+            "index": 124,
+            "start": 371.042,
+            "end": 373.645,
+            "text": "[babies clamoring]"
+          },
+          {
+            "index": 125,
+            "start": 373.745,
+            "end": 375.247,
+            "text": "I guess this is the curse"
+          }
+        ]
+      }
     }
   ]
 }
