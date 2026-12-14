@@ -174971,6 +174971,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "55cee2b5-26b0-4bba-a69f-a1f202cd06d0",
+      "createdAt": "2026-12-14T02:21:08.530540Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "mecca",
+        "startOffset": 9,
+        "endOffset": 14,
+        "cueIndex": 26,
+        "cueStart": 72.839,
+        "cueEnd": 75.842,
+        "cueText": "A filthy mecca of spectacular if undercooked pizza"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 75.379,
+        "bottomCueIndex": 26,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "mecca",
+      "context": {
+        "bottom": [
+          {
+            "index": 16,
+            "start": 44.578,
+            "end": 46.079,
+            "text": "You chant anything, people will join in."
+          },
+          {
+            "index": 17,
+            "start": 47.247,
+            "end": 51.484,
+            "text": "(CHANTING) Canada, Canada..."
+          },
+          {
+            "index": 18,
+            "start": 51.518,
+            "end": 54.02,
+            "text": "Okay, they won't chant anything."
+          },
+          {
+            "index": 19,
+            "start": 54.054,
+            "end": 59.56,
+            "text": "Shrimp fried rice, shrimp fried rice, shrimp fried rice."
+          },
+          {
+            "index": 20,
+            "start": 59.593,
+            "end": 62.495,
+            "text": "(CROWD CHANTING) Shrimp fried rice, shrimp fried rice..."
+          },
+          {
+            "index": 21,
+            "start": 62.529,
+            "end": 63.63,
+            "text": "Shrimp fried rice, totally."
+          },
+          {
+            "index": 22,
+            "start": 63.664,
+            "end": 65.832,
+            "text": "(LAUGHS)"
+          },
+          {
+            "index": 23,
+            "start": 65.866,
+            "end": 68.201,
+            "text": "Anyway, speaking of food, Marshall, I've got some bad news."
+          },
+          {
+            "index": 24,
+            "start": 68.234,
+            "end": 70.637,
+            "text": "Just read online, Gazzola's is closing."
+          },
+          {
+            "index": 25,
+            "start": 70.671,
+            "end": 72.806,
+            "text": "No! What's Gazzola's?"
+          },
+          {
+            "index": 26,
+            "start": 72.839,
+            "end": 75.842,
+            "text": "A filthy mecca of spectacular if undercooked pizza"
+          },
+          {
+            "index": 27,
+            "start": 75.876,
+            "end": 78.912,
+            "text": "located at 316 Kinzie Street, Chicago, Illinois."
+          },
+          {
+            "index": 28,
+            "start": 78.945,
+            "end": 81.548,
+            "text": "Back in college, Ted and I used to take these crazy road trips"
+          },
+          {
+            "index": 29,
+            "start": 81.582,
+            "end": 84.384,
+            "text": "from Connecticut all the way to Chicago just for a Gazzola's pizza."
+          },
+          {
+            "index": 30,
+            "start": 84.417,
+            "end": 88.288,
+            "text": "Twenty‐two hours. No map. We'd just jump in the Fiero and drive."
+          },
+          {
+            "index": 31,
+            "start": 88.321,
+            "end": 90.19,
+            "text": "We were like Lewis and Clark,"
+          },
+          {
+            "index": 32,
+            "start": 90.223,
+            "end": 92.225,
+            "text": "if Lewis and Clark peed in empty soda bottles"
+          },
+          {
+            "index": 33,
+            "start": 92.258,
+            "end": 94.728,
+            "text": "and had a bong made out of a cantaloupe."
+          },
+          {
+            "index": 34,
+            "start": 94.761,
+            "end": 99.232,
+            "text": "Man, those Gazzola's trips, that's when we really became bros."
+          },
+          {
+            "index": 35,
+            "start": 99.265,
+            "end": 101.067,
+            "text": "We ate nothing but jerky."
+          },
+          {
+            "index": 36,
+            "start": 101.101,
+            "end": 102.836,
+            "text": "Drank nothing but Tantrum."
+          }
+        ]
+      }
     }
   ]
 }
