@@ -188129,6 +188129,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "ed303341-751e-455b-9c04-6fc7267f8978",
+      "createdAt": "2026-12-14T18:22:42.544514Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "Marvelous",
+        "startOffset": 0,
+        "endOffset": 9,
+        "cueIndex": 85,
+        "cueStart": 268.184,
+        "cueEnd": 270.478,
+        "cueText": "Marvelous! Stupendous!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 268.836,
+        "bottomCueIndex": 85,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "Marvelous",
+      "context": {
+        "bottom": [
+          {
+            "index": 75,
+            "start": 239.989,
+            "end": 240.865,
+            "text": "[bones crack]"
+          },
+          {
+            "index": 76,
+            "start": 240.949,
+            "end": 242.575,
+            "text": "[yells] Yow!"
+          },
+          {
+            "index": 77,
+            "start": 243.827,
+            "end": 244.786,
+            "text": "[growls menacingly]"
+          },
+          {
+            "index": 78,
+            "start": 244.828,
+            "end": 246.162,
+            "text": "Not to worry, Doc!"
+          },
+          {
+            "index": 79,
+            "start": 246.246,
+            "end": 248.623,
+            "text": "Now I can fit you into something real classy!"
+          },
+          {
+            "index": 80,
+            "start": 249.958,
+            "end": 252.377,
+            "text": "-Wow! You look great! -[camera shutters clicking]"
+          },
+          {
+            "index": 81,
+            "start": 252.46,
+            "end": 255.672,
+            "text": "Show off, gruesome! Strut your stuff!"
+          },
+          {
+            "index": 82,
+            "start": 255.755,
+            "end": 258.174,
+            "text": "-[disco music playing] -[camera shutter clicking]"
+          },
+          {
+            "index": 83,
+            "start": 260.969,
+            "end": 262.512,
+            "text": "[camera shutter clicking]"
+          },
+          {
+            "index": 84,
+            "start": 266.933,
+            "end": 268.143,
+            "text": "[people cheering]"
+          },
+          {
+            "index": 85,
+            "start": 268.184,
+            "end": 270.478,
+            "text": "Marvelous! Stupendous!"
+          },
+          {
+            "index": 86,
+            "start": 274.107,
+            "end": 275.734,
+            "text": "[fuse crackling]"
+          },
+          {
+            "index": 87,
+            "start": 282.866,
+            "end": 284.284,
+            "text": "[baseball game playing on TV]"
+          },
+          {
+            "index": 88,
+            "start": 285.535,
+            "end": 286.536,
+            "text": "Uh-oh."
+          },
+          {
+            "index": 89,
+            "start": 287.829,
+            "end": 288.872,
+            "text": "Whoop!"
+          },
+          {
+            "index": 90,
+            "start": 292.834,
+            "end": 294.502,
+            "text": "Whoa! Whoa!"
+          },
+          {
+            "index": 91,
+            "start": 295.462,
+            "end": 296.88,
+            "text": "Phew!"
+          },
+          {
+            "index": 92,
+            "start": 296.921,
+            "end": 298.131,
+            "text": "Huh?"
+          },
+          {
+            "index": 93,
+            "start": 298.214,
+            "end": 299.758,
+            "text": "Uh-uh-uh!"
+          },
+          {
+            "index": 94,
+            "start": 299.841,
+            "end": 301.426,
+            "text": "[grunts, exclaims]"
+          },
+          {
+            "index": 95,
+            "start": 302.135,
+            "end": 303.803,
+            "text": "[blows landing]"
+          }
+        ]
+      }
     }
   ]
 }
