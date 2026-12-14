@@ -174167,6 +174167,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "81442d66-690a-4e83-840b-6ad952b46fb9",
+      "createdAt": "2026-12-14T02:05:28.113928Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "Oh, that does it",
+        "startOffset": 0,
+        "endOffset": 16,
+        "cueIndex": 186,
+        "cueStart": 580.442,
+        "cueEnd": 582.039,
+        "cueText": "Oh, that does it, rabbit!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 582.067,
+        "bottomCueIndex": 186,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "Oh, that does it",
+      "context": {
+        "bottom": [
+          {
+            "index": 176,
+            "start": 556.385,
+            "end": 559.856,
+            "text": "Dagnabbit! Wait until I say \"go\"!"
+          },
+          {
+            "index": 177,
+            "start": 559.955,
+            "end": 561.323,
+            "text": "[horse neighing in background]"
+          },
+          {
+            "index": 178,
+            "start": 562.124,
+            "end": 563.092,
+            "text": "Go!"
+          },
+          {
+            "index": 179,
+            "start": 563.193,
+            "end": 564.927,
+            "text": "Now, hold on there, Doc."
+          },
+          {
+            "index": 180,
+            "start": 565.027,
+            "end": 566.863,
+            "text": "You've got an unfair advantage."
+          },
+          {
+            "index": 181,
+            "start": 566.962,
+            "end": 569.098,
+            "text": "[inhales and blows]"
+          },
+          {
+            "index": 182,
+            "start": 569.199,
+            "end": 570.199,
+            "text": "That's better."
+          },
+          {
+            "index": 183,
+            "start": 570.299,
+            "end": 572.301,
+            "text": "Oh, hey, that's cheating."
+          },
+          {
+            "index": 184,
+            "start": 572.401,
+            "end": 574.737,
+            "text": "You're right, Doc. Here, you take 'em."
+          },
+          {
+            "index": 185,
+            "start": 575.632,
+            "end": 576.539,
+            "text": "What the--"
+          },
+          {
+            "index": 186,
+            "start": 580.442,
+            "end": 582.039,
+            "text": "Oh, that does it, rabbit!"
+          },
+          {
+            "index": 187,
+            "start": 582.145,
+            "end": 583.446,
+            "text": "-I'm gonna-- -Ahem."
+          },
+          {
+            "index": 188,
+            "start": 583.913,
+            "end": 585.482,
+            "text": "Uh, Doc."
+          },
+          {
+            "index": 189,
+            "start": 587.25,
+            "end": 588.818,
+            "text": "[wolf-whistling]"
+          },
+          {
+            "index": 190,
+            "start": 591.152,
+            "end": 593.556,
+            "text": "Oh, uh, pardon me, folks."
+          },
+          {
+            "index": 191,
+            "start": 593.65,
+            "end": 594.824,
+            "text": "[laughs nervously]"
+          },
+          {
+            "index": 192,
+            "start": 594.924,
+            "end": 596.759,
+            "text": "[breaking wind]"
+          },
+          {
+            "index": 193,
+            "start": 598.127,
+            "end": 599.962,
+            "text": "Sorry, shorty, I was just playing."
+          },
+          {
+            "index": 194,
+            "start": 600.063,
+            "end": 601.431,
+            "text": "Play time's over."
+          },
+          {
+            "index": 195,
+            "start": 603.132,
+            "end": 605.602,
+            "text": "Gee, Doc, don't you think that's, uh, going a little overboard?"
+          },
+          {
+            "index": 196,
+            "start": 605.7,
+            "end": 610.172,
+            "text": "We're arm wrestling for reals this time. Now, let's get to it."
+          }
+        ]
+      }
     }
   ]
 }
