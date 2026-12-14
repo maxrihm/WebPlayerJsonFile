@@ -180938,6 +180938,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "46b8a2fc-f339-462c-885b-6f6c51d78ab3",
+      "createdAt": "2026-12-14T02:58:39.546335Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "pissed",
+        "startOffset": 23,
+        "endOffset": 29,
+        "cueIndex": 260,
+        "cueStart": 717.483,
+        "cueEnd": 719.185,
+        "cueText": "If she's pissed, she's pissed."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 721.216,
+        "bottomCueIndex": 260,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "pissed",
+      "context": {
+        "bottom": [
+          {
+            "index": 250,
+            "start": 686.052,
+            "end": 688.354,
+            "text": "Ted, where exactly are we going to get this beer?"
+          },
+          {
+            "index": 251,
+            "start": 689.389,
+            "end": 690.857,
+            "text": "Chicago."
+          },
+          {
+            "index": 252,
+            "start": 696.73,
+            "end": 698.732,
+            "text": "What are you doing? We can't just leave Lily."
+          },
+          {
+            "index": 253,
+            "start": 698.765,
+            "end": 700.466,
+            "text": "When she wakes up, she's going to freak!"
+          },
+          {
+            "index": 254,
+            "start": 700.5,
+            "end": 702.302,
+            "text": "She'll have a back rub and a crumpet."
+          },
+          {
+            "index": 255,
+            "start": 702.335,
+            "end": 705.639,
+            "text": "She'll be fine. Relax. Have some fun."
+          },
+          {
+            "index": 256,
+            "start": 705.672,
+            "end": 709.543,
+            "text": "I just abandoned my wife. How am I supposed to have fun?"
+          },
+          {
+            "index": 257,
+            "start": 709.576,
+            "end": 712.713,
+            "text": "(BOTH SINGING ALONG) ♪ And I would walk 500 miles"
+          },
+          {
+            "index": 258,
+            "start": 712.746,
+            "end": 716.216,
+            "text": "♪ And I would walk 500 more... ♪"
+          },
+          {
+            "index": 259,
+            "start": 716.249,
+            "end": 717.45,
+            "text": "Hey, you really think Lily's pissed?"
+          },
+          {
+            "index": 260,
+            "start": 717.483,
+            "end": 719.185,
+            "text": "If she's pissed, she's pissed."
+          },
+          {
+            "index": 261,
+            "start": 722.022,
+            "end": 724.124,
+            "text": "OLDER TED: When Barney finally tracked down your Aunt Robin,"
+          },
+          {
+            "index": 262,
+            "start": 724.157,
+            "end": 725.826,
+            "text": "it wasn't a pretty sight."
+          },
+          {
+            "index": 263,
+            "start": 725.859,
+            "end": 727.093,
+            "text": "Good morning."
+          },
+          {
+            "index": 264,
+            "start": 727.761,
+            "end": 729.029,
+            "text": "(GROANS)"
+          },
+          {
+            "index": 265,
+            "start": 729.596,
+            "end": 731.732,
+            "text": "Barney?"
+          },
+          {
+            "index": 266,
+            "start": 731.765,
+            "end": 734.467,
+            "text": "Oh, my God. What happened last night?"
+          },
+          {
+            "index": 267,
+            "start": 734.5,
+            "end": 736.436,
+            "text": "You went Canadian."
+          },
+          {
+            "index": 268,
+            "start": 738.038,
+            "end": 739.272,
+            "text": "How Canadian? (SIGHS)"
+          },
+          {
+            "index": 269,
+            "start": 740.507,
+            "end": 741.875,
+            "text": "This Canadian."
+          },
+          {
+            "index": 270,
+            "start": 744.511,
+            "end": 747.781,
+            "text": "Oh, that was supposed to be a dramatic view of the Toronto..."
+          }
+        ]
+      }
     }
   ]
 }
