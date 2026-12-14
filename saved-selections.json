@@ -176807,6 +176807,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "99c14d5c-caac-425b-ae59-fc0cf035e656",
+      "createdAt": "2026-12-14T02:34:04.947369Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "It's a rich area",
+        "startOffset": 0,
+        "endOffset": 16,
+        "cueIndex": 91,
+        "cueStart": 250.25,
+        "cueEnd": 251.885,
+        "cueText": "It's a rich area. It is."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 251.742,
+        "bottomCueIndex": 91,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "It's a rich area",
+      "context": {
+        "bottom": [
+          {
+            "index": 81,
+            "start": 228.562,
+            "end": 231.832,
+            "text": "and throw chairs at people here, you have to do this."
+          },
+          {
+            "index": 82,
+            "start": 231.865,
+            "end": 234.3,
+            "text": "Well, there's a citizenship test tomorrow."
+          },
+          {
+            "index": 83,
+            "start": 234.334,
+            "end": 236.236,
+            "text": "(MUTTERING) I'll think about it."
+          },
+          {
+            "index": 84,
+            "start": 236.269,
+            "end": 238.639,
+            "text": "No, no, you have to do it. I'll help you study."
+          },
+          {
+            "index": 85,
+            "start": 238.672,
+            "end": 240.373,
+            "text": "We're gonna stay up all night long."
+          },
+          {
+            "index": 86,
+            "start": 240.406,
+            "end": 243.343,
+            "text": "I'm gonna drill you, and then we're gonna study."
+          },
+          {
+            "index": 87,
+            "start": 243.376,
+            "end": 245.311,
+            "text": "No, seriously. We're gonna do some cramming"
+          },
+          {
+            "index": 88,
+            "start": 245.345,
+            "end": 246.647,
+            "text": "and then we're gonna study."
+          },
+          {
+            "index": 89,
+            "start": 246.68,
+            "end": 248.782,
+            "text": "No, seriously. We're gonna bone up on..."
+          },
+          {
+            "index": 90,
+            "start": 248.815,
+            "end": 250.216,
+            "text": "Okay, Barney. Sorry."
+          },
+          {
+            "index": 91,
+            "start": 250.25,
+            "end": 251.885,
+            "text": "It's a rich area. It is."
+          },
+          {
+            "index": 92,
+            "start": 251.918,
+            "end": 254.287,
+            "text": "But, you know, it's not going to be easy, this test."
+          },
+          {
+            "index": 93,
+            "start": 254.32,
+            "end": 256.322,
+            "text": "It's not like the Canadian citizenship test."
+          },
+          {
+            "index": 94,
+            "start": 256.356,
+            "end": 258.825,
+            "text": "How do you know the Canadian test is easy?"
+          },
+          {
+            "index": 95,
+            "start": 258.859,
+            "end": 260.661,
+            "text": "It's Canada."
+          },
+          {
+            "index": 96,
+            "start": 260.694,
+            "end": 262.563,
+            "text": "Question one. Do you want to be Canadian?"
+          },
+          {
+            "index": 97,
+            "start": 262.596,
+            "end": 264.497,
+            "text": "Question two. Really?"
+          },
+          {
+            "index": 98,
+            "start": 265.766,
+            "end": 268.368,
+            "text": "(YELLING) Ted! Ted! Check it out!"
+          },
+          {
+            "index": 99,
+            "start": 268.401,
+            "end": 271.004,
+            "text": "I got black coffee on the left, I got Tantrum on the right!"
+          },
+          {
+            "index": 100,
+            "start": 271.037,
+            "end": 271.905,
+            "text": "Do you have a phone book?"
+          },
+          {
+            "index": 101,
+            "start": 271.938,
+            "end": 273.473,
+            "text": "Yes, I do!"
+          }
+        ]
+      }
     }
   ]
 }
