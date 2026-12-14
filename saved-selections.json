@@ -179714,6 +179714,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "7388927b-fc7a-4645-988c-3eee2bb22225",
+      "createdAt": "2026-12-14T02:54:59.526423Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "behind me",
+        "startOffset": 20,
+        "endOffset": 29,
+        "cueIndex": 234,
+        "cueStart": 634.601,
+        "cueEnd": 638.071,
+        "cueText": "No, no, that life's behind me. Forget it."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 637.028,
+        "bottomCueIndex": 234,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "behind me",
+      "context": {
+        "bottom": [
+          {
+            "index": 224,
+            "start": 602.102,
+            "end": 604.17,
+            "text": "OLDER TED: And then finally it happened."
+          },
+          {
+            "index": 225,
+            "start": 604.204,
+            "end": 607.207,
+            "text": "Marshall and Lily globbed into one big married glob."
+          },
+          {
+            "index": 226,
+            "start": 607.24,
+            "end": 610.176,
+            "text": "We'd love a cornmeal body scrub!"
+          },
+          {
+            "index": 227,
+            "start": 611.444,
+            "end": 613.614,
+            "text": "Whoa!"
+          },
+          {
+            "index": 228,
+            "start": 613.647,
+            "end": 617.383,
+            "text": "I got to dial back on the Tantrum."
+          },
+          {
+            "index": 229,
+            "start": 617.417,
+            "end": 620.086,
+            "text": "ROBIN: Oh, yeah, I'm gonna be an American, y'all."
+          },
+          {
+            "index": 230,
+            "start": 622.155,
+            "end": 625.191,
+            "text": "Maybe I'll rob a liquor store. Maybe I won't. My choice."
+          },
+          {
+            "index": 231,
+            "start": 625.659,
+            "end": 627.093,
+            "text": "Learn English!"
+          },
+          {
+            "index": 232,
+            "start": 630.363,
+            "end": 631.231,
+            "text": "The Hoser Hut."
+          },
+          {
+            "index": 233,
+            "start": 633.033,
+            "end": 634.568,
+            "text": "I can duck in for a drink."
+          },
+          {
+            "index": 234,
+            "start": 634.601,
+            "end": 638.071,
+            "text": "No, no, that life's behind me. Forget it."
+          },
+          {
+            "index": 235,
+            "start": 638.104,
+            "end": 641.842,
+            "text": "Well, I could go in for just one beer. What's the harm in that?"
+          },
+          {
+            "index": 236,
+            "start": 641.875,
+            "end": 643.043,
+            "text": "It's a free country."
+          },
+          {
+            "index": 237,
+            "start": 643.076,
+            "end": 646.78,
+            "text": "(ALL SINGING) ♪ O Canada"
+          },
+          {
+            "index": 238,
+            "start": 646.813,
+            "end": 650.517,
+            "text": "♪ Our home and native land"
+          },
+          {
+            "index": 239,
+            "start": 650.551,
+            "end": 651.785,
+            "text": "(CRYING) Oh, God, I miss it."
+          },
+          {
+            "index": 240,
+            "start": 651.818,
+            "end": 654.988,
+            "text": "♪ True patriot love... ♪"
+          },
+          {
+            "index": 241,
+            "start": 655.021,
+            "end": 655.756,
+            "text": "(KNOCKING ON DOOR)"
+          },
+          {
+            "index": 242,
+            "start": 661.494,
+            "end": 664.898,
+            "text": "Hey, man. Sorry about what I said before. (SHUSHING)"
+          },
+          {
+            "index": 243,
+            "start": 664.931,
+            "end": 667.033,
+            "text": "You want to go to the store and get some beer?"
+          },
+          {
+            "index": 244,
+            "start": 667.067,
+            "end": 668.869,
+            "text": "(SOFT CLASSICAL MUSIC PLAYING)"
+          }
+        ]
+      }
     }
   ]
 }
