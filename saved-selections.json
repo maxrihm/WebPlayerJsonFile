@@ -184763,6 +184763,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "c19cbc2a-de59-49b1-92e0-7f6d2eedad53",
+      "createdAt": "2026-12-14T04:16:00.840960Z",
+      "videoName": "How I Met Your Mother",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "pokes",
+        "startOffset": 23,
+        "endOffset": 28,
+        "cueIndex": 415,
+        "cueStart": 1159.76,
+        "cueEnd": 1161.528,
+        "cueText": "I may have taken a few pokes myself."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1160.415,
+        "bottomCueIndex": 415,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/51c5a2d6-0050-49bc-9971-336a9753109d",
+      "selectedText": "pokes",
+      "context": {
+        "bottom": [
+          {
+            "index": 405,
+            "start": 1132.533,
+            "end": 1133.534,
+            "text": "The coffee was extraordinary."
+          },
+          {
+            "index": 406,
+            "start": 1136.202,
+            "end": 1139.372,
+            "text": "I guess Canada's not so bad."
+          },
+          {
+            "index": 407,
+            "start": 1139.405,
+            "end": 1142.976,
+            "text": "They play their cards right, maybe they can even become a state someday."
+          },
+          {
+            "index": 408,
+            "start": 1143.009,
+            "end": 1145.946,
+            "text": "Barney, I've thought about this."
+          },
+          {
+            "index": 409,
+            "start": 1145.979,
+            "end": 1148.815,
+            "text": "When you stood up and told off those people, I thought,"
+          },
+          {
+            "index": 410,
+            "start": 1148.849,
+            "end": 1150.35,
+            "text": "\"Yeah, America's cool.\""
+          },
+          {
+            "index": 411,
+            "start": 1150.383,
+            "end": 1152.786,
+            "text": "Hmm."
+          },
+          {
+            "index": 412,
+            "start": 1152.819,
+            "end": 1154.32,
+            "text": "And then when those guys pounded the stuffing out of you,"
+          },
+          {
+            "index": 413,
+            "start": 1154.354,
+            "end": 1158.024,
+            "text": "I thought, \"Yeah, Canada's pretty cool, too.\""
+          },
+          {
+            "index": 414,
+            "start": 1158.058,
+            "end": 1159.726,
+            "text": "In fact, after you passed out,"
+          },
+          {
+            "index": 415,
+            "start": 1159.76,
+            "end": 1161.528,
+            "text": "I may have taken a few pokes myself."
+          },
+          {
+            "index": 416,
+            "start": 1163.096,
+            "end": 1165.732,
+            "text": "So, I've decided, dual citizenship."
+          },
+          {
+            "index": 417,
+            "start": 1165.766,
+            "end": 1168.001,
+            "text": "I'm going to be American and Canadian."
+          },
+          {
+            "index": 418,
+            "start": 1168.034,
+            "end": 1169.503,
+            "text": "Wait, you can do that?"
+          },
+          {
+            "index": 419,
+            "start": 1169.536,
+            "end": 1171.071,
+            "text": "Yeah, dummy."
+          },
+          {
+            "index": 420,
+            "start": 1171.104,
+            "end": 1173.306,
+            "text": "Instead of being a woman with no country,"
+          },
+          {
+            "index": 421,
+            "start": 1173.339,
+            "end": 1175.241,
+            "text": "I'm going to be a woman with two."
+          },
+          {
+            "index": 422,
+            "start": 1175.275,
+            "end": 1176.743,
+            "text": "I see."
+          },
+          {
+            "index": 423,
+            "start": 1176.777,
+            "end": 1178.545,
+            "text": "You understand?"
+          },
+          {
+            "index": 424,
+            "start": 1178.579,
+            "end": 1181.081,
+            "text": "No, I can see out of my left eye again."
+          },
+          {
+            "index": 425,
+            "start": 1189.756,
+            "end": 1192.292,
+            "text": "Hey, baby? Baby?"
+          }
+        ]
+      }
     }
   ]
 }
