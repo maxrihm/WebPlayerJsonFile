@@ -171872,6 +171872,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "e77a3b85-1ef7-477f-9df7-6873ba638a88",
+      "createdAt": "2026-12-14T01:51:58.790438Z",
+      "videoName": "Curse of the Monkeybird\/Marvin Flag Gag: Deflating Planet\/Harm Wrestling",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "deflating",
+        "startOffset": 13,
+        "endOffset": 22,
+        "cueIndex": 131,
+        "cueStart": 407.545,
+        "cueEnd": 409.148,
+        "cueText": "Well, that's deflating."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 409.519,
+        "bottomCueIndex": 131,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/31ed7e52-b90e-47d9-9b14-5d6eac77e2e5",
+      "selectedText": "deflating",
+      "context": {
+        "bottom": [
+          {
+            "index": 121,
+            "start": 360.999,
+            "end": 362.567,
+            "text": "[both] We're rich!"
+          },
+          {
+            "index": 122,
+            "start": 367.572,
+            "end": 369.241,
+            "text": "[all] Daddy!"
+          },
+          {
+            "index": 123,
+            "start": 369.34,
+            "end": 370.943,
+            "text": "[both] Oh, no!"
+          },
+          {
+            "index": 124,
+            "start": 371.042,
+            "end": 373.645,
+            "text": "[babies clamoring]"
+          },
+          {
+            "index": 125,
+            "start": 373.745,
+            "end": 375.247,
+            "text": "I guess this is the curse"
+          },
+          {
+            "index": 126,
+            "start": 375.346,
+            "end": 377.782,
+            "text": "they were talking about-- [stammering] mentioned earlier."
+          },
+          {
+            "index": 127,
+            "start": 379.951,
+            "end": 381.987,
+            "text": "[music playing]"
+          },
+          {
+            "index": 128,
+            "start": 391.862,
+            "end": 394.934,
+            "text": "I claim this planet in the name of Mars."
+          },
+          {
+            "index": 129,
+            "start": 402.573,
+            "end": 405.177,
+            "text": "Aah, there we--"
+          },
+          {
+            "index": 130,
+            "start": 405.275,
+            "end": 407.446,
+            "text": "-Oh. -[blowing]"
+          },
+          {
+            "index": 131,
+            "start": 407.545,
+            "end": 409.148,
+            "text": "Well, that's deflating."
+          },
+          {
+            "index": 132,
+            "start": 415.844,
+            "end": 417.414,
+            "text": "[theme music playing]"
+          },
+          {
+            "index": 133,
+            "start": 423.419,
+            "end": 425.355,
+            "text": "[guns firing]"
+          },
+          {
+            "index": 134,
+            "start": 427.856,
+            "end": 429.392,
+            "text": "[alarm buzzes]"
+          },
+          {
+            "index": 135,
+            "start": 429.492,
+            "end": 430.527,
+            "text": "[baby crying]"
+          },
+          {
+            "index": 136,
+            "start": 436.031,
+            "end": 438.134,
+            "text": "[heart beating]"
+          },
+          {
+            "index": 137,
+            "start": 440.769,
+            "end": 445.375,
+            "text": "Nobody can beat Yosemite Sam, the Arm Wrestling Champeen."
+          },
+          {
+            "index": 138,
+            "start": 446.542,
+            "end": 447.41,
+            "text": "[gulps]"
+          },
+          {
+            "index": 139,
+            "start": 449.612,
+            "end": 450.58,
+            "text": "[Sam] Next!"
+          },
+          {
+            "index": 140,
+            "start": 454.782,
+            "end": 459.556,
+            "text": "All right, which one of you stick-armed saddle suckers is next?"
+          },
+          {
+            "index": 141,
+            "start": 463.192,
+            "end": 465.962,
+            "text": "[panting] Phew!"
+          }
+        ]
+      }
     }
   ]
 }
