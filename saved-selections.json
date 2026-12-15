@@ -192719,6 +192719,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "34d3bcf6-c14b-4852-9311-fc051c1f9460",
+      "createdAt": "2026-12-15T05:37:03.822655Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "blubbering",
+        "startOffset": 1,
+        "endOffset": 11,
+        "cueIndex": 179,
+        "cueStart": 590.382,
+        "cueEnd": 592.217,
+        "cueText": "[blubbering]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 591.856,
+        "bottomCueIndex": 179,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "blubbering",
+      "context": {
+        "bottom": [
+          {
+            "index": 169,
+            "start": 554.596,
+            "end": 556.056,
+            "text": "[Daffy] Ah! Here's the problem."
+          },
+          {
+            "index": 170,
+            "start": 556.139,
+            "end": 558.391,
+            "text": "We should've hung a Louie at \"Pole-Land.\""
+          },
+          {
+            "index": 171,
+            "start": 558.475,
+            "end": 559.684,
+            "text": "[man clears throat]"
+          },
+          {
+            "index": 172,
+            "start": 560.477,
+            "end": 563.355,
+            "text": "Fire's down there, boys."
+          },
+          {
+            "index": 173,
+            "start": 565.648,
+            "end": 567.192,
+            "text": "[groaning]"
+          },
+          {
+            "index": 174,
+            "start": 567.275,
+            "end": 568.526,
+            "text": "[Porky grunts]"
+          },
+          {
+            "index": 175,
+            "start": 568.61,
+            "end": 570.57,
+            "text": "Come on, Porky! Quit lounging around!"
+          },
+          {
+            "index": 176,
+            "start": 570.653,
+            "end": 572.113,
+            "text": "There's fires to be fighting!"
+          },
+          {
+            "index": 177,
+            "start": 580.163,
+            "end": 581.289,
+            "text": "[blows landing]"
+          },
+          {
+            "index": 178,
+            "start": 584.334,
+            "end": 585.335,
+            "text": "[blows landing]"
+          },
+          {
+            "index": 179,
+            "start": 590.382,
+            "end": 592.217,
+            "text": "[blubbering]"
+          },
+          {
+            "index": 180,
+            "start": 592.3,
+            "end": 594.052,
+            "text": "I'm not a fireman,"
+          },
+          {
+            "index": 181,
+            "start": 594.094,
+            "end": 595.595,
+            "text": "I'm a monster!"
+          },
+          {
+            "index": 182,
+            "start": 595.679,
+            "end": 597.305,
+            "text": "[wailing]"
+          },
+          {
+            "index": 183,
+            "start": 603.144,
+            "end": 604.312,
+            "text": "[blows landing]"
+          },
+          {
+            "index": 184,
+            "start": 605.48,
+            "end": 606.69,
+            "text": "[fabric tearing]"
+          },
+          {
+            "index": 185,
+            "start": 609.192,
+            "end": 609.901,
+            "text": "[metal clanging]"
+          },
+          {
+            "index": 186,
+            "start": 609.943,
+            "end": 612.07,
+            "text": "All right! Axes... check."
+          },
+          {
+            "index": 187,
+            "start": 612.112,
+            "end": 613.071,
+            "text": "Ladder... check."
+          },
+          {
+            "index": 188,
+            "start": 613.154,
+            "end": 613.947,
+            "text": "Hose... check."
+          },
+          {
+            "index": 189,
+            "start": 614.03,
+            "end": 615.907,
+            "text": "Dalmatian... Dalmatian?"
+          }
+        ]
+      }
     }
   ]
 }
