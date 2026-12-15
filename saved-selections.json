@@ -192413,6 +192413,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "82c00921-ffbd-48d5-b197-901ed49c855e",
+      "createdAt": "2026-12-15T05:35:34.878585Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "hung",
+        "startOffset": 13,
+        "endOffset": 17,
+        "cueIndex": 170,
+        "cueStart": 556.139,
+        "cueEnd": 558.391,
+        "cueText": "We should've hung a Louie at \"Pole-Land.\""
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 558.053,
+        "bottomCueIndex": 170,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "hung",
+      "context": {
+        "bottom": [
+          {
+            "index": 160,
+            "start": 530.697,
+            "end": 532.157,
+            "text": "[screeching]"
+          },
+          {
+            "index": 161,
+            "start": 533.491,
+            "end": 535.076,
+            "text": "[quacking]"
+          },
+          {
+            "index": 162,
+            "start": 535.493,
+            "end": 537.287,
+            "text": "[crying]"
+          },
+          {
+            "index": 163,
+            "start": 537.328,
+            "end": 538.58,
+            "text": "[dings]"
+          },
+          {
+            "index": 164,
+            "start": 542.333,
+            "end": 544.586,
+            "text": "Whoops! Too far."
+          },
+          {
+            "index": 165,
+            "start": 544.669,
+            "end": 547.672,
+            "text": "Fire's upstairs, boys!"
+          },
+          {
+            "index": 166,
+            "start": 547.756,
+            "end": 549.799,
+            "text": "[laughs maniacally]"
+          },
+          {
+            "index": 167,
+            "start": 551.134,
+            "end": 552.469,
+            "text": "[wind gusting]"
+          },
+          {
+            "index": 168,
+            "start": 552.51,
+            "end": 554.512,
+            "text": "[teeth chattering]"
+          },
+          {
+            "index": 169,
+            "start": 554.596,
+            "end": 556.056,
+            "text": "[Daffy] Ah! Here's the problem."
+          },
+          {
+            "index": 170,
+            "start": 556.139,
+            "end": 558.391,
+            "text": "We should've hung a Louie at \"Pole-Land.\""
+          },
+          {
+            "index": 171,
+            "start": 558.475,
+            "end": 559.684,
+            "text": "[man clears throat]"
+          },
+          {
+            "index": 172,
+            "start": 560.477,
+            "end": 563.355,
+            "text": "Fire's down there, boys."
+          },
+          {
+            "index": 173,
+            "start": 565.648,
+            "end": 567.192,
+            "text": "[groaning]"
+          },
+          {
+            "index": 174,
+            "start": 567.275,
+            "end": 568.526,
+            "text": "[Porky grunts]"
+          },
+          {
+            "index": 175,
+            "start": 568.61,
+            "end": 570.57,
+            "text": "Come on, Porky! Quit lounging around!"
+          },
+          {
+            "index": 176,
+            "start": 570.653,
+            "end": 572.113,
+            "text": "There's fires to be fighting!"
+          },
+          {
+            "index": 177,
+            "start": 580.163,
+            "end": 581.289,
+            "text": "[blows landing]"
+          },
+          {
+            "index": 178,
+            "start": 584.334,
+            "end": 585.335,
+            "text": "[blows landing]"
+          },
+          {
+            "index": 179,
+            "start": 590.382,
+            "end": 592.217,
+            "text": "[blubbering]"
+          },
+          {
+            "index": 180,
+            "start": 592.3,
+            "end": 594.052,
+            "text": "I'm not a fireman,"
+          }
+        ]
+      }
     }
   ]
 }
