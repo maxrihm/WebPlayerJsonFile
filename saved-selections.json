@@ -191801,6 +191801,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "642858ed-6b51-4fe5-9374-d7cf877c426a",
+      "createdAt": "2026-12-15T05:33:40.641770Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "cranks",
+        "startOffset": 7,
+        "endOffset": 13,
+        "cueIndex": 154,
+        "cueStart": 489.03,
+        "cueEnd": 489.948,
+        "cueText": "[lever cranks]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 492.446,
+        "bottomCueIndex": 154,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "cranks",
+      "context": {
+        "bottom": [
+          {
+            "index": 144,
+            "start": 453.203,
+            "end": 454.871,
+            "text": "[alarm continues ringing]"
+          },
+          {
+            "index": 145,
+            "start": 458.041,
+            "end": 459.459,
+            "text": "[ringing continues]"
+          },
+          {
+            "index": 146,
+            "start": 468.76,
+            "end": 470.303,
+            "text": "[ringing continues]"
+          },
+          {
+            "index": 147,
+            "start": 470.387,
+            "end": 472.138,
+            "text": "[stuttering] Daffy!"
+          },
+          {
+            "index": 148,
+            "start": 472.222,
+            "end": 473.848,
+            "text": "Wake up! There's a f-fire!"
+          },
+          {
+            "index": 149,
+            "start": 473.932,
+            "end": 475.183,
+            "text": "You gotta get... [stuttering]"
+          },
+          {
+            "index": 150,
+            "start": 475.225,
+            "end": 476.434,
+            "text": "You gotta get... [stuttering]"
+          },
+          {
+            "index": 151,
+            "start": 476.518,
+            "end": 478.269,
+            "text": "Uh... Get dressed!"
+          },
+          {
+            "index": 152,
+            "start": 478.311,
+            "end": 479.771,
+            "text": "[crashes]"
+          },
+          {
+            "index": 153,
+            "start": 480.647,
+            "end": 482.649,
+            "text": "[strains and crashes]"
+          },
+          {
+            "index": 154,
+            "start": 489.03,
+            "end": 489.948,
+            "text": "[lever cranks]"
+          },
+          {
+            "index": 155,
+            "start": 495.87,
+            "end": 497.789,
+            "text": "All right, all right! I'm up! I'm up!"
+          },
+          {
+            "index": 156,
+            "start": 504.504,
+            "end": 506.131,
+            "text": "[neighs]"
+          },
+          {
+            "index": 157,
+            "start": 506.214,
+            "end": 509.801,
+            "text": "[carnival music plays]"
+          },
+          {
+            "index": 158,
+            "start": 513.638,
+            "end": 514.681,
+            "text": "Woo-hoo!"
+          },
+          {
+            "index": 159,
+            "start": 529.946,
+            "end": 530.655,
+            "text": "[honking]"
+          },
+          {
+            "index": 160,
+            "start": 530.697,
+            "end": 532.157,
+            "text": "[screeching]"
+          },
+          {
+            "index": 161,
+            "start": 533.491,
+            "end": 535.076,
+            "text": "[quacking]"
+          },
+          {
+            "index": 162,
+            "start": 535.493,
+            "end": 537.287,
+            "text": "[crying]"
+          },
+          {
+            "index": 163,
+            "start": 537.328,
+            "end": 538.58,
+            "text": "[dings]"
+          },
+          {
+            "index": 164,
+            "start": 542.333,
+            "end": 544.586,
+            "text": "Whoops! Too far."
+          }
+        ]
+      }
     }
   ]
 }
