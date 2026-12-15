@@ -193460,6 +193460,117 @@
           }
         ]
       }
+    },
+    {
+      "id": "861a77b5-b938-439d-98cf-b8a1d6a50df6",
+      "createdAt": "2026-12-15T05:39:04.357092Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "roars",
+        "startOffset": 6,
+        "endOffset": 11,
+        "cueIndex": 206,
+        "cueStart": 657.824,
+        "cueEnd": 658.992,
+        "cueText": "[fire roars]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 663.168,
+        "bottomCueIndex": 206,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "roars",
+      "context": {
+        "bottom": [
+          {
+            "index": 196,
+            "start": 636.302,
+            "end": 638.388,
+            "text": "[smashing]"
+          },
+          {
+            "index": 197,
+            "start": 638.43,
+            "end": 639.806,
+            "text": "[tires screeching]"
+          },
+          {
+            "index": 198,
+            "start": 639.889,
+            "end": 641.85,
+            "text": "[chuckles nervously] Can't forget my coffee."
+          },
+          {
+            "index": 199,
+            "start": 643.893,
+            "end": 644.853,
+            "text": "-[siren blaring] -All right,"
+          },
+          {
+            "index": 200,
+            "start": 644.936,
+            "end": 646.855,
+            "text": "which way is the fire?"
+          },
+          {
+            "index": 201,
+            "start": 646.938,
+            "end": 648.273,
+            "text": "[stuttering] Take a right."
+          },
+          {
+            "index": 202,
+            "start": 648.314,
+            "end": 649.774,
+            "text": "[tires screech]"
+          },
+          {
+            "index": 203,
+            "start": 649.816,
+            "end": 651.568,
+            "text": "-[Porky stuttering] Another right... -[tires screech]"
+          },
+          {
+            "index": 204,
+            "start": 651.609,
+            "end": 653.445,
+            "text": "-Take another right... -[tires screech]"
+          },
+          {
+            "index": 205,
+            "start": 653.486,
+            "end": 655.071,
+            "text": "And brake here."
+          },
+          {
+            "index": 206,
+            "start": 657.824,
+            "end": 658.992,
+            "text": "[fire roars]"
+          },
+          {
+            "index": 207,
+            "start": 665.707,
+            "end": 667.333,
+            "text": "[alarm ringing]"
+          },
+          {
+            "index": 208,
+            "start": 667.417,
+            "end": 668.293,
+            "text": "[ringing stops]"
+          },
+          {
+            "index": 209,
+            "start": 670.462,
+            "end": 672.672,
+            "text": "[theme music playing]"
+          }
+        ]
+      }
     }
   ]
 }
