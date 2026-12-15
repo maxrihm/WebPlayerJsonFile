@@ -193178,6 +193178,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "4977a86e-8c58-42f7-84ab-94b606c5fc0e",
+      "createdAt": "2026-12-15T05:38:17.968797Z",
+      "videoName": "Big League Beast\/Hole Gag: Mini Elmer\/Firehouse Frenzy",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "blaring",
+        "startOffset": 7,
+        "endOffset": 14,
+        "cueIndex": 195,
+        "cueStart": 634.175,
+        "cueEnd": 635.135,
+        "cueText": "[siren blaring]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 636.768,
+        "bottomCueIndex": 195,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/play.hbomax.com\/video\/watch\/87528ad7-83cd-4e7f-bb54-14af0f7ee009",
+      "selectedText": "blaring",
+      "context": {
+        "bottom": [
+          {
+            "index": 185,
+            "start": 609.192,
+            "end": 609.901,
+            "text": "[metal clanging]"
+          },
+          {
+            "index": 186,
+            "start": 609.943,
+            "end": 612.07,
+            "text": "All right! Axes... check."
+          },
+          {
+            "index": 187,
+            "start": 612.112,
+            "end": 613.071,
+            "text": "Ladder... check."
+          },
+          {
+            "index": 188,
+            "start": 613.154,
+            "end": 613.947,
+            "text": "Hose... check."
+          },
+          {
+            "index": 189,
+            "start": 614.03,
+            "end": 615.907,
+            "text": "Dalmatian... Dalmatian?"
+          },
+          {
+            "index": 190,
+            "start": 617.2,
+            "end": 618.368,
+            "text": "Ah! There's one."
+          },
+          {
+            "index": 191,
+            "start": 618.41,
+            "end": 619.661,
+            "text": "[sniffing]"
+          },
+          {
+            "index": 192,
+            "start": 621.371,
+            "end": 622.997,
+            "text": "[blows landing]"
+          },
+          {
+            "index": 193,
+            "start": 627.419,
+            "end": 629.379,
+            "text": "Good boy!"
+          },
+          {
+            "index": 194,
+            "start": 632.757,
+            "end": 634.092,
+            "text": "[engine starting]"
+          },
+          {
+            "index": 195,
+            "start": 634.175,
+            "end": 635.135,
+            "text": "[siren blaring]"
+          },
+          {
+            "index": 196,
+            "start": 636.302,
+            "end": 638.388,
+            "text": "[smashing]"
+          },
+          {
+            "index": 197,
+            "start": 638.43,
+            "end": 639.806,
+            "text": "[tires screeching]"
+          },
+          {
+            "index": 198,
+            "start": 639.889,
+            "end": 641.85,
+            "text": "[chuckles nervously] Can't forget my coffee."
+          },
+          {
+            "index": 199,
+            "start": 643.893,
+            "end": 644.853,
+            "text": "-[siren blaring] -All right,"
+          },
+          {
+            "index": 200,
+            "start": 644.936,
+            "end": 646.855,
+            "text": "which way is the fire?"
+          },
+          {
+            "index": 201,
+            "start": 646.938,
+            "end": 648.273,
+            "text": "[stuttering] Take a right."
+          },
+          {
+            "index": 202,
+            "start": 648.314,
+            "end": 649.774,
+            "text": "[tires screech]"
+          },
+          {
+            "index": 203,
+            "start": 649.816,
+            "end": 651.568,
+            "text": "-[Porky stuttering] Another right... -[tires screech]"
+          },
+          {
+            "index": 204,
+            "start": 651.609,
+            "end": 653.445,
+            "text": "-Take another right... -[tires screech]"
+          },
+          {
+            "index": 205,
+            "start": 653.486,
+            "end": 655.071,
+            "text": "And brake here."
+          }
+        ]
+      }
     }
   ]
 }
