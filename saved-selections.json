@@ -194489,6 +194489,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "fcc28347-5843-419c-a5b3-0203e09b34a6",
+      "createdAt": "2026-12-18T21:08:57.748880Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "SLUMBER",
+        "startOffset": 9,
+        "endOffset": 16,
+        "cueIndex": 111,
+        "cueStart": 164.796,
+        "cueEnd": 166.432,
+        "cueText": "HAVE...A SLUMBER PARTY!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 167.291,
+        "bottomCueIndex": 111,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "SLUMBER",
+      "context": {
+        "bottom": [
+          {
+            "index": 101,
+            "start": 149.899,
+            "end": 151.302,
+            "text": ">> Finn: DID WE GET EVERYONE?"
+          },
+          {
+            "index": 102,
+            "start": 151.302,
+            "end": 153.272,
+            "text": ">> ALL PRESENT AND ACCOUNTED"
+          },
+          {
+            "index": 103,
+            "start": 153.272,
+            "end": 153.774,
+            "text": "FOR."
+          },
+          {
+            "index": 104,
+            "start": 153.774,
+            "end": 155.243,
+            "text": ">> Finn: THANKS, MANFRIED."
+          },
+          {
+            "index": 105,
+            "start": 155.243,
+            "end": 156.445,
+            "text": ">> YOU'RE WELCOME."
+          },
+          {
+            "index": 106,
+            "start": 156.445,
+            "end": 158.349,
+            "text": ">> Bubblegum: CITIZENS, WE ARE"
+          },
+          {
+            "index": 107,
+            "start": 158.349,
+            "end": 160.286,
+            "text": "ASSEMBLED HERE IN THE CANDY"
+          },
+          {
+            "index": 108,
+            "start": 160.286,
+            "end": 161.455,
+            "text": "FOYER FOR A MOMENTOUS"
+          },
+          {
+            "index": 109,
+            "start": 161.455,
+            "end": 162.424,
+            "text": "ANNOUNCEMENT."
+          },
+          {
+            "index": 110,
+            "start": 162.424,
+            "end": 164.796,
+            "text": "TONIGHT, WE ARE ALL GOING TO"
+          },
+          {
+            "index": 111,
+            "start": 164.796,
+            "end": 166.432,
+            "text": "HAVE...A SLUMBER PARTY!"
+          },
+          {
+            "index": 112,
+            "start": 166.432,
+            "end": 167.234,
+            "text": ">> Finn: WHAT?!"
+          },
+          {
+            "index": 113,
+            "start": 167.234,
+            "end": 169.304,
+            "text": "[ ALL CHEERING ]"
+          },
+          {
+            "index": 114,
+            "start": 169.304,
+            "end": 170.373,
+            "text": "WAIT, WHAT ABOUT THE ZOM--"
+          },
+          {
+            "index": 115,
+            "start": 170.373,
+            "end": 171.409,
+            "text": ">> Bubblegum: GO AHEAD AND START"
+          },
+          {
+            "index": 116,
+            "start": 171.409,
+            "end": 171.943,
+            "text": "PARTYING!"
+          },
+          {
+            "index": 117,
+            "start": 171.943,
+            "end": 173.179,
+            "text": ">> Finn: [ Muffled ] BUT,"
+          },
+          {
+            "index": 118,
+            "start": 173.179,
+            "end": 173.914,
+            "text": "PRINCESS, THE UNDEAD!"
+          },
+          {
+            "index": 119,
+            "start": 173.914,
+            "end": 175.216,
+            "text": ">> Bubblegum: WE'LL BE RIGHT"
+          },
+          {
+            "index": 120,
+            "start": 175.216,
+            "end": 175.918,
+            "text": "BACK, EVERYONE."
+          },
+          {
+            "index": 121,
+            "start": 175.918,
+            "end": 176.787,
+            "text": ">> Jake: WHOO!"
+          }
+        ]
+      }
     }
   ]
 }
