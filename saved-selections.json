@@ -197702,6 +197702,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "b5d710ca-f664-4452-8106-7225e61af1b8",
+      "createdAt": "2026-12-18T21:22:43.408366Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "IMPROBABLE",
+        "startOffset": 3,
+        "endOffset": 13,
+        "cueIndex": 366,
+        "cueStart": 493.653,
+        "cueEnd": 495.089,
+        "cueText": "MY IMPROBABLE PLAN WORKED."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 494.689,
+        "bottomCueIndex": 366,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "IMPROBABLE",
+      "context": {
+        "bottom": [
+          {
+            "index": 356,
+            "start": 479.091,
+            "end": 480.594,
+            "text": "[ ALL CHEERING ]"
+          },
+          {
+            "index": 357,
+            "start": 480.594,
+            "end": 482.263,
+            "text": ">> Finn: YEAH! HWAH! HWAH! HYAH!"
+          },
+          {
+            "index": 358,
+            "start": 482.263,
+            "end": 483.099,
+            "text": ">> WAH!"
+          },
+          {
+            "index": 359,
+            "start": 483.099,
+            "end": 484.101,
+            "text": "[ THWACK! THWACK! ]"
+          },
+          {
+            "index": 360,
+            "start": 484.101,
+            "end": 485.069,
+            "text": ">> Finn: YEAH!"
+          },
+          {
+            "index": 361,
+            "start": 485.069,
+            "end": 486.606,
+            "text": "YOU GUYS ARE ON FIRE!"
+          },
+          {
+            "index": 362,
+            "start": 486.606,
+            "end": 487.641,
+            "text": ">> EHH!"
+          },
+          {
+            "index": 363,
+            "start": 487.641,
+            "end": 489.746,
+            "text": "MMM! MMM!"
+          },
+          {
+            "index": 364,
+            "start": 489.746,
+            "end": 491.716,
+            "text": "OH, IT IS SO TASTY."
+          },
+          {
+            "index": 365,
+            "start": 491.716,
+            "end": 493.653,
+            "text": ">> Finn: WE DID IT!"
+          },
+          {
+            "index": 366,
+            "start": 493.653,
+            "end": 495.089,
+            "text": "MY IMPROBABLE PLAN WORKED."
+          },
+          {
+            "index": 367,
+            "start": 495.089,
+            "end": 496.091,
+            "text": ">> Jake: WHEW!"
+          },
+          {
+            "index": 368,
+            "start": 496.091,
+            "end": 496.693,
+            "text": ">> ANNYONG!"
+          },
+          {
+            "index": 369,
+            "start": 496.693,
+            "end": 497.795,
+            "text": ">> Jake: SEVEN MINUTES UP YET?"
+          },
+          {
+            "index": 370,
+            "start": 497.795,
+            "end": 499.097,
+            "text": "[ CHOMP! MUNCH! MUNCH! ]"
+          },
+          {
+            "index": 371,
+            "start": 499.097,
+            "end": 499.799,
+            "text": "WHOA!"
+          },
+          {
+            "index": 372,
+            "start": 499.799,
+            "end": 501.201,
+            "text": "[ PANTING ]"
+          },
+          {
+            "index": 373,
+            "start": 501.201,
+            "end": 502.705,
+            "text": "WHAT THE NUTS HAPPENED HERE?!"
+          },
+          {
+            "index": 374,
+            "start": 502.705,
+            "end": 505.21,
+            "text": ">> Finn: OH, WE KILLED ALL THE"
+          },
+          {
+            "index": 375,
+            "start": 505.21,
+            "end": 506.679,
+            "text": "ZOMBIES THAT PRINCESS BUBBLEGUM AND I RAISED FROM THE DEAD. >> Jake: REALLY?!"
+          },
+          {
+            "index": 376,
+            "start": 506.679,
+            "end": 507.147,
+            "text": ">> Finn: HUH?"
+          }
+        ]
+      }
     }
   ]
 }
