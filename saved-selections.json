@@ -193724,6 +193724,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "6392aa64-05e5-4d8c-bb7b-8383577ffc6e",
+      "createdAt": "2026-12-18T21:03:02.748004Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "PLATTER",
+        "startOffset": 0,
+        "endOffset": 7,
+        "cueIndex": 31,
+        "cueStart": 59.586,
+        "cueEnd": 60.821,
+        "cueText": "PLATTER, TOUGH GUY."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 59.846,
+        "bottomCueIndex": 31,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "PLATTER",
+      "context": {
+        "bottom": [
+          {
+            "index": 21,
+            "start": 46.158,
+            "end": 47.227,
+            "text": "PRINCESS BUBBLEGUM, WHEN WE"
+          },
+          {
+            "index": 22,
+            "start": 47.227,
+            "end": 48.564,
+            "text": "BRING THE DEAD BACK TO LIFE,"
+          },
+          {
+            "index": 23,
+            "start": 48.564,
+            "end": 50.233,
+            "text": "WILL THEY BE FILLED WITH WORMS?"
+          },
+          {
+            "index": 24,
+            "start": 50.233,
+            "end": 51.102,
+            "text": ">> Bubblegum: NO."
+          },
+          {
+            "index": 25,
+            "start": 51.102,
+            "end": 52.639,
+            "text": "IF MY DECORPSINATOR SERUM WORKS,"
+          },
+          {
+            "index": 26,
+            "start": 52.639,
+            "end": 53.841,
+            "text": "THEN ALL THE DEAD CANDY PEOPLE"
+          },
+          {
+            "index": 27,
+            "start": 53.841,
+            "end": 55.143,
+            "text": "WILL LOOK AS YOUNG AND HEALTHY"
+          },
+          {
+            "index": 28,
+            "start": 55.143,
+            "end": 55.845,
+            "text": "AS YOUDO."
+          },
+          {
+            "index": 29,
+            "start": 55.845,
+            "end": 58.182,
+            "text": ">> Finn: AHHHH-AHHHH-AHHHH!"
+          },
+          {
+            "index": 30,
+            "start": 58.182,
+            "end": 59.586,
+            "text": ">> Bubblegum: PICK UP THAT"
+          },
+          {
+            "index": 31,
+            "start": 59.586,
+            "end": 60.821,
+            "text": "PLATTER, TOUGH GUY."
+          },
+          {
+            "index": 32,
+            "start": 60.821,
+            "end": 62.659,
+            "text": ">> Finn: OLD MR. CREAMPUFF?"
+          },
+          {
+            "index": 33,
+            "start": 62.659,
+            "end": 64.128,
+            "text": ">> Bubblegum: [ GIGGLES ]"
+          },
+          {
+            "index": 34,
+            "start": 64.128,
+            "end": 65.598,
+            "text": "WE USED TO DATE."
+          },
+          {
+            "index": 35,
+            "start": 65.598,
+            "end": 67.568,
+            "text": "[ SQUISH! ]"
+          },
+          {
+            "index": 36,
+            "start": 67.568,
+            "end": 69.138,
+            "text": ">> Finn: SOMETHING'S HAPPENING!"
+          },
+          {
+            "index": 37,
+            "start": 69.138,
+            "end": 70.24,
+            "text": "COME ON! COME ON!"
+          },
+          {
+            "index": 38,
+            "start": 70.24,
+            "end": 71.643,
+            "text": ">> Bubblegum: WORK!"
+          },
+          {
+            "index": 39,
+            "start": 71.643,
+            "end": 75.183,
+            "text": ">> SU...G-G-GAR!"
+          },
+          {
+            "index": 40,
+            "start": 75.183,
+            "end": 75.818,
+            "text": ">> Finn: ALGEBRAIC!"
+          },
+          {
+            "index": 41,
+            "start": 75.818,
+            "end": 76.653,
+            "text": ">> Bubblegum: WAIT."
+          }
+        ]
+      }
     }
   ]
 }
