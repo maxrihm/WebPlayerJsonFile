@@ -196325,6 +196325,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "160e03fc-81e6-44cf-8ba0-3aac038a8d27",
+      "createdAt": "2026-12-18T21:17:59.256083Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "YOU LOST ME",
+        "startOffset": 15,
+        "endOffset": 26,
+        "cueIndex": 272,
+        "cueStart": 374.549,
+        "cueEnd": 376.418,
+        "cueText": ">> Jake: WHAT? YOU LOST ME."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 376.917,
+        "bottomCueIndex": 272,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "YOU LOST ME",
+      "context": {
+        "bottom": [
+          {
+            "index": 262,
+            "start": 361.356,
+            "end": 363.66,
+            "text": "HERE! I, UH...JUST WANT THIS SLUMBER"
+          },
+          {
+            "index": 263,
+            "start": 363.66,
+            "end": 365.496,
+            "text": "PARTY TO BE SUPER-FUN!"
+          },
+          {
+            "index": 264,
+            "start": 365.496,
+            "end": 366.498,
+            "text": "AND IF I DID HAVE SOMETHING TO"
+          },
+          {
+            "index": 265,
+            "start": 366.498,
+            "end": 367.635,
+            "text": "TELL YOU, THEN I WOULD,IN A"
+          },
+          {
+            "index": 266,
+            "start": 367.635,
+            "end": 368.637,
+            "text": "SECOND, AND IT WOULD MAKE MY"
+          },
+          {
+            "index": 267,
+            "start": 368.637,
+            "end": 370.039,
+            "text": "LIFE EASIER, UNLESS THERE WAS"
+          },
+          {
+            "index": 268,
+            "start": 370.039,
+            "end": 371.475,
+            "text": "SOMETHING STOPPING ME, LIKE A"
+          },
+          {
+            "index": 269,
+            "start": 371.475,
+            "end": 372.444,
+            "text": "PROMISE, BUT THERE ISN'T, SO I"
+          },
+          {
+            "index": 270,
+            "start": 372.444,
+            "end": 373.547,
+            "text": "WON'T, SO IT'S COOL."
+          },
+          {
+            "index": 271,
+            "start": 373.547,
+            "end": 374.549,
+            "text": ">> SUGAR!"
+          },
+          {
+            "index": 272,
+            "start": 374.549,
+            "end": 376.418,
+            "text": ">> Jake: WHAT? YOU LOST ME."
+          },
+          {
+            "index": 273,
+            "start": 376.418,
+            "end": 377.521,
+            "text": ">> Finn: UH...HEY..."
+          },
+          {
+            "index": 274,
+            "start": 377.521,
+            "end": 378.957,
+            "text": "YOU KNOW WHAT TIME IT IS?"
+          },
+          {
+            "index": 275,
+            "start": 378.957,
+            "end": 379.959,
+            "text": ">> Jake: ADVENTURE TIME?"
+          },
+          {
+            "index": 276,
+            "start": 379.959,
+            "end": 380.628,
+            "text": ">> Finn: NO!"
+          },
+          {
+            "index": 277,
+            "start": 380.628,
+            "end": 381.963,
+            "text": "TIME FOR \"SEVEN MINUTES IN"
+          },
+          {
+            "index": 278,
+            "start": 381.963,
+            "end": 382.464,
+            "text": "HEAVEN.\""
+          },
+          {
+            "index": 279,
+            "start": 382.464,
+            "end": 383.399,
+            "text": "YOU'RE FIRST!"
+          },
+          {
+            "index": 280,
+            "start": 383.399,
+            "end": 384.134,
+            "text": ">> Jake: REALLY?!"
+          },
+          {
+            "index": 281,
+            "start": 384.134,
+            "end": 385.571,
+            "text": ">> Finn: LADY RAINICORN, IN THE"
+          },
+          {
+            "index": 282,
+            "start": 385.571,
+            "end": 386.472,
+            "text": "CLOSET WITH JAKE!"
+          }
+        ]
+      }
     }
   ]
 }
