@@ -196172,6 +196172,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "f8681c6c-ca1c-4ae2-996d-ce9e1dc959e6",
+      "createdAt": "2026-12-18T21:15:09.132206Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "NEITHER",
+        "startOffset": 0,
+        "endOffset": 7,
+        "cueIndex": 226,
+        "cueStart": 311.322,
+        "cueEnd": 312.09,
+        "cueText": "NEITHER!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 312.74,
+        "bottomCueIndex": 226,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "NEITHER",
+      "context": {
+        "bottom": [
+          {
+            "index": 216,
+            "start": 295.958,
+            "end": 297.494,
+            "text": ">> I DIDN'T KNOW HE WAS"
+          },
+          {
+            "index": 217,
+            "start": 297.494,
+            "end": 298.496,
+            "text": "CHOCOLATE."
+          },
+          {
+            "index": 218,
+            "start": 298.496,
+            "end": 300.433,
+            "text": ">> JAKE, TR-R-R-R-UTH OR DARE?"
+          },
+          {
+            "index": 219,
+            "start": 300.433,
+            "end": 301.503,
+            "text": ">> Jake: TRUTH."
+          },
+          {
+            "index": 220,
+            "start": 301.503,
+            "end": 302.872,
+            "text": ">> DO YOU PREFER CHOCOLATE OR"
+          },
+          {
+            "index": 221,
+            "start": 302.872,
+            "end": 303.372,
+            "text": "FUDGE?"
+          },
+          {
+            "index": 222,
+            "start": 303.372,
+            "end": 304.943,
+            "text": ">> Jake: I CAN'T EAT CHOCOLATE"
+          },
+          {
+            "index": 223,
+            "start": 304.943,
+            "end": 306.546,
+            "text": "OR FUDGE 'CAUSE I'M A DOG AND"
+          },
+          {
+            "index": 224,
+            "start": 306.546,
+            "end": 308.049,
+            "text": "THEY WOULD PROBABLY KILL ME,"
+          },
+          {
+            "index": 225,
+            "start": 308.049,
+            "end": 311.322,
+            "text": "BUT...HMM...PROBABLY..."
+          },
+          {
+            "index": 226,
+            "start": 311.322,
+            "end": 312.09,
+            "text": "NEITHER!"
+          },
+          {
+            "index": 227,
+            "start": 312.09,
+            "end": 313.527,
+            "text": "FINN, TRUTH OR DARE?"
+          },
+          {
+            "index": 228,
+            "start": 313.527,
+            "end": 314.596,
+            "text": ">> Finn: DARE! HA HA!"
+          },
+          {
+            "index": 229,
+            "start": 314.596,
+            "end": 317.4,
+            "text": ">> Jake: I DARE YOU..."
+          },
+          {
+            "index": 230,
+            "start": 317.4,
+            "end": 318.837,
+            "text": "TO TELL ME THE TRUTH ABOUT"
+          },
+          {
+            "index": 231,
+            "start": 318.837,
+            "end": 320.073,
+            "text": "WHAT'S GOING ON IN YOUR MIND."
+          },
+          {
+            "index": 232,
+            "start": 320.073,
+            "end": 321.408,
+            "text": "WHAT WERE YOU AND BUBBLEGUM"
+          },
+          {
+            "index": 233,
+            "start": 321.408,
+            "end": 322.912,
+            "text": "TALKING ABOUT WHEN YOU WERE"
+          },
+          {
+            "index": 234,
+            "start": 322.912,
+            "end": 323.58,
+            "text": "ALONE TOGETHER?"
+          },
+          {
+            "index": 235,
+            "start": 323.58,
+            "end": 326.085,
+            "text": ">> All: OOOOOOOH!"
+          },
+          {
+            "index": 236,
+            "start": 326.085,
+            "end": 327.955,
+            "text": ">> Finn: UMM...UH..."
+          }
+        ]
+      }
     }
   ]
 }
