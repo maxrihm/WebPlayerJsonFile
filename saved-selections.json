@@ -197549,6 +197549,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "35be2269-95d8-40f2-b715-d2bd850d9275",
+      "createdAt": "2026-12-18T21:22:16.129630Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "HANGING",
+        "startOffset": 4,
+        "endOffset": 11,
+        "cueIndex": 353,
+        "cueStart": 473.98,
+        "cueEnd": 475.584,
+        "cueText": "I'M HANGING THE PIÑATAS."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 475.703,
+        "bottomCueIndex": 353,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "HANGING",
+      "context": {
+        "bottom": [
+          {
+            "index": 343,
+            "start": 462.658,
+            "end": 463.259,
+            "text": ">> WHAT?!"
+          },
+          {
+            "index": 344,
+            "start": 463.259,
+            "end": 464.562,
+            "text": ">> Finn: EXCEPT FOR YOU,"
+          },
+          {
+            "index": 345,
+            "start": 464.562,
+            "end": 465.229,
+            "text": "MANFRIED."
+          },
+          {
+            "index": 346,
+            "start": 465.229,
+            "end": 466.599,
+            "text": ">> OH, THANK GOODNESS."
+          },
+          {
+            "index": 347,
+            "start": 466.599,
+            "end": 467.968,
+            "text": ">> Finn: NOW, EVERYBODY DON"
+          },
+          {
+            "index": 348,
+            "start": 467.968,
+            "end": 468.97,
+            "text": "THESE BLINDFOLDS."
+          },
+          {
+            "index": 349,
+            "start": 468.97,
+            "end": 470.473,
+            "text": "THANKS, TAFFY GIRL."
+          },
+          {
+            "index": 350,
+            "start": 470.473,
+            "end": 471.609,
+            "text": "[ ALL CHEERING ]"
+          },
+          {
+            "index": 351,
+            "start": 471.609,
+            "end": 473.045,
+            "text": "ALL RIGHT, EVERYBODY, GET"
+          },
+          {
+            "index": 352,
+            "start": 473.045,
+            "end": 473.98,
+            "text": "TOGETHER."
+          },
+          {
+            "index": 353,
+            "start": 473.98,
+            "end": 475.584,
+            "text": "I'M HANGING THE PIÑATAS."
+          },
+          {
+            "index": 354,
+            "start": 475.584,
+            "end": 477.487,
+            "text": "THEY'RE ALL AROUND YOU."
+          },
+          {
+            "index": 355,
+            "start": 477.487,
+            "end": 479.091,
+            "text": "SMASH THE PIÑATAS!"
+          },
+          {
+            "index": 356,
+            "start": 479.091,
+            "end": 480.594,
+            "text": "[ ALL CHEERING ]"
+          },
+          {
+            "index": 357,
+            "start": 480.594,
+            "end": 482.263,
+            "text": ">> Finn: YEAH! HWAH! HWAH! HYAH!"
+          },
+          {
+            "index": 358,
+            "start": 482.263,
+            "end": 483.099,
+            "text": ">> WAH!"
+          },
+          {
+            "index": 359,
+            "start": 483.099,
+            "end": 484.101,
+            "text": "[ THWACK! THWACK! ]"
+          },
+          {
+            "index": 360,
+            "start": 484.101,
+            "end": 485.069,
+            "text": ">> Finn: YEAH!"
+          },
+          {
+            "index": 361,
+            "start": 485.069,
+            "end": 486.606,
+            "text": "YOU GUYS ARE ON FIRE!"
+          },
+          {
+            "index": 362,
+            "start": 486.606,
+            "end": 487.641,
+            "text": ">> EHH!"
+          },
+          {
+            "index": 363,
+            "start": 487.641,
+            "end": 489.746,
+            "text": "MMM! MMM!"
+          }
+        ]
+      }
     }
   ]
 }
