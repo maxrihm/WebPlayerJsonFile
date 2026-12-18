@@ -193571,6 +193571,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "622facd2-657e-4ae5-b00a-e30f67956762",
+      "createdAt": "2026-12-18T21:02:01.095534Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "SERUM",
+        "startOffset": 20,
+        "endOffset": 25,
+        "cueIndex": 25,
+        "cueStart": 51.102,
+        "cueEnd": 52.639,
+        "cueText": "IF MY DECORPSINATOR SERUM WORKS,"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 52.625,
+        "bottomCueIndex": 25,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "SERUM",
+      "context": {
+        "bottom": [
+          {
+            "index": 15,
+            "start": 37.609,
+            "end": 39.111,
+            "text": ">> Bubblegum: ALL RIGHT."
+          },
+          {
+            "index": 16,
+            "start": 39.111,
+            "end": 41.182,
+            "text": "LET ME JUST ADD THREE MORE DROPS"
+          },
+          {
+            "index": 17,
+            "start": 41.182,
+            "end": 42.652,
+            "text": "OF EXPLOSIVE DIARRHEA..."
+          },
+          {
+            "index": 18,
+            "start": 42.652,
+            "end": 44.288,
+            "text": "[ POOF! ]"
+          },
+          {
+            "index": 19,
+            "start": 44.288,
+            "end": 45.223,
+            "text": ">> Both: OOH!"
+          },
+          {
+            "index": 20,
+            "start": 45.223,
+            "end": 46.158,
+            "text": ">> Finn: HEY,"
+          },
+          {
+            "index": 21,
+            "start": 46.158,
+            "end": 47.227,
+            "text": "PRINCESS BUBBLEGUM, WHEN WE"
+          },
+          {
+            "index": 22,
+            "start": 47.227,
+            "end": 48.564,
+            "text": "BRING THE DEAD BACK TO LIFE,"
+          },
+          {
+            "index": 23,
+            "start": 48.564,
+            "end": 50.233,
+            "text": "WILL THEY BE FILLED WITH WORMS?"
+          },
+          {
+            "index": 24,
+            "start": 50.233,
+            "end": 51.102,
+            "text": ">> Bubblegum: NO."
+          },
+          {
+            "index": 25,
+            "start": 51.102,
+            "end": 52.639,
+            "text": "IF MY DECORPSINATOR SERUM WORKS,"
+          },
+          {
+            "index": 26,
+            "start": 52.639,
+            "end": 53.841,
+            "text": "THEN ALL THE DEAD CANDY PEOPLE"
+          },
+          {
+            "index": 27,
+            "start": 53.841,
+            "end": 55.143,
+            "text": "WILL LOOK AS YOUNG AND HEALTHY"
+          },
+          {
+            "index": 28,
+            "start": 55.143,
+            "end": 55.845,
+            "text": "AS YOUDO."
+          },
+          {
+            "index": 29,
+            "start": 55.845,
+            "end": 58.182,
+            "text": ">> Finn: AHHHH-AHHHH-AHHHH!"
+          },
+          {
+            "index": 30,
+            "start": 58.182,
+            "end": 59.586,
+            "text": ">> Bubblegum: PICK UP THAT"
+          },
+          {
+            "index": 31,
+            "start": 59.586,
+            "end": 60.821,
+            "text": "PLATTER, TOUGH GUY."
+          },
+          {
+            "index": 32,
+            "start": 60.821,
+            "end": 62.659,
+            "text": ">> Finn: OLD MR. CREAMPUFF?"
+          },
+          {
+            "index": 33,
+            "start": 62.659,
+            "end": 64.128,
+            "text": ">> Bubblegum: [ GIGGLES ]"
+          },
+          {
+            "index": 34,
+            "start": 64.128,
+            "end": 65.598,
+            "text": "WE USED TO DATE."
+          },
+          {
+            "index": 35,
+            "start": 65.598,
+            "end": 67.568,
+            "text": "[ SQUISH! ]"
+          }
+        ]
+      }
     }
   ]
 }
