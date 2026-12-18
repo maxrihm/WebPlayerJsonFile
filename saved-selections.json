@@ -194183,6 +194183,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "98df8eaa-9001-4859-9191-44cd67ea55c0",
+      "createdAt": "2026-12-18T21:08:31.177962Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "PRESENT",
+        "startOffset": 7,
+        "endOffset": 14,
+        "cueIndex": 102,
+        "cueStart": 151.302,
+        "cueEnd": 153.272,
+        "cueText": ">> ALL PRESENT AND ACCOUNTED"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 153.898,
+        "bottomCueIndex": 102,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "PRESENT",
+      "context": {
+        "bottom": [
+          {
+            "index": 92,
+            "start": 137.374,
+            "end": 138.276,
+            "text": "EVERYONE IN!"
+          },
+          {
+            "index": 93,
+            "start": 138.276,
+            "end": 139.378,
+            "text": "ALL RIGHT. NO PUSHING. COME ON."
+          },
+          {
+            "index": 94,
+            "start": 139.378,
+            "end": 140.881,
+            "text": ">> Jake: DUDE, WHAT'S UP?"
+          },
+          {
+            "index": 95,
+            "start": 140.881,
+            "end": 142.217,
+            "text": ">> Finn: THE PRINCESS WILL"
+          },
+          {
+            "index": 96,
+            "start": 142.217,
+            "end": 143.219,
+            "text": "EXPLAIN EVERYTHING."
+          },
+          {
+            "index": 97,
+            "start": 143.219,
+            "end": 145.256,
+            "text": "TREE TRUNKS, GET THOSE HOT BUNS"
+          },
+          {
+            "index": 98,
+            "start": 145.256,
+            "end": 146.192,
+            "text": "IN HERE, GIRL."
+          },
+          {
+            "index": 99,
+            "start": 146.192,
+            "end": 148.897,
+            "text": ">> OH, I HOPE IT'S NOT BAD NEWS."
+          },
+          {
+            "index": 100,
+            "start": 148.897,
+            "end": 149.899,
+            "text": "[ CLUNK! ]"
+          },
+          {
+            "index": 101,
+            "start": 149.899,
+            "end": 151.302,
+            "text": ">> Finn: DID WE GET EVERYONE?"
+          },
+          {
+            "index": 102,
+            "start": 151.302,
+            "end": 153.272,
+            "text": ">> ALL PRESENT AND ACCOUNTED"
+          },
+          {
+            "index": 103,
+            "start": 153.272,
+            "end": 153.774,
+            "text": "FOR."
+          },
+          {
+            "index": 104,
+            "start": 153.774,
+            "end": 155.243,
+            "text": ">> Finn: THANKS, MANFRIED."
+          },
+          {
+            "index": 105,
+            "start": 155.243,
+            "end": 156.445,
+            "text": ">> YOU'RE WELCOME."
+          },
+          {
+            "index": 106,
+            "start": 156.445,
+            "end": 158.349,
+            "text": ">> Bubblegum: CITIZENS, WE ARE"
+          },
+          {
+            "index": 107,
+            "start": 158.349,
+            "end": 160.286,
+            "text": "ASSEMBLED HERE IN THE CANDY"
+          },
+          {
+            "index": 108,
+            "start": 160.286,
+            "end": 161.455,
+            "text": "FOYER FOR A MOMENTOUS"
+          },
+          {
+            "index": 109,
+            "start": 161.455,
+            "end": 162.424,
+            "text": "ANNOUNCEMENT."
+          },
+          {
+            "index": 110,
+            "start": 162.424,
+            "end": 164.796,
+            "text": "TONIGHT, WE ARE ALL GOING TO"
+          },
+          {
+            "index": 111,
+            "start": 164.796,
+            "end": 166.432,
+            "text": "HAVE...A SLUMBER PARTY!"
+          },
+          {
+            "index": 112,
+            "start": 166.432,
+            "end": 167.234,
+            "text": ">> Finn: WHAT?!"
+          }
+        ]
+      }
     }
   ]
 }
