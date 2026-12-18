@@ -197855,6 +197855,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "f168ad46-b4f3-4ddd-a524-1280fe10c1d3",
+      "createdAt": "2026-12-18T21:22:54.879560Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "UP",
+        "startOffset": 23,
+        "endOffset": 25,
+        "cueIndex": 369,
+        "cueStart": 496.693,
+        "cueEnd": 497.795,
+        "cueText": ">> Jake: SEVEN MINUTES UP YET?"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 497.743,
+        "bottomCueIndex": 369,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "UP",
+      "context": {
+        "bottom": [
+          {
+            "index": 359,
+            "start": 483.099,
+            "end": 484.101,
+            "text": "[ THWACK! THWACK! ]"
+          },
+          {
+            "index": 360,
+            "start": 484.101,
+            "end": 485.069,
+            "text": ">> Finn: YEAH!"
+          },
+          {
+            "index": 361,
+            "start": 485.069,
+            "end": 486.606,
+            "text": "YOU GUYS ARE ON FIRE!"
+          },
+          {
+            "index": 362,
+            "start": 486.606,
+            "end": 487.641,
+            "text": ">> EHH!"
+          },
+          {
+            "index": 363,
+            "start": 487.641,
+            "end": 489.746,
+            "text": "MMM! MMM!"
+          },
+          {
+            "index": 364,
+            "start": 489.746,
+            "end": 491.716,
+            "text": "OH, IT IS SO TASTY."
+          },
+          {
+            "index": 365,
+            "start": 491.716,
+            "end": 493.653,
+            "text": ">> Finn: WE DID IT!"
+          },
+          {
+            "index": 366,
+            "start": 493.653,
+            "end": 495.089,
+            "text": "MY IMPROBABLE PLAN WORKED."
+          },
+          {
+            "index": 367,
+            "start": 495.089,
+            "end": 496.091,
+            "text": ">> Jake: WHEW!"
+          },
+          {
+            "index": 368,
+            "start": 496.091,
+            "end": 496.693,
+            "text": ">> ANNYONG!"
+          },
+          {
+            "index": 369,
+            "start": 496.693,
+            "end": 497.795,
+            "text": ">> Jake: SEVEN MINUTES UP YET?"
+          },
+          {
+            "index": 370,
+            "start": 497.795,
+            "end": 499.097,
+            "text": "[ CHOMP! MUNCH! MUNCH! ]"
+          },
+          {
+            "index": 371,
+            "start": 499.097,
+            "end": 499.799,
+            "text": "WHOA!"
+          },
+          {
+            "index": 372,
+            "start": 499.799,
+            "end": 501.201,
+            "text": "[ PANTING ]"
+          },
+          {
+            "index": 373,
+            "start": 501.201,
+            "end": 502.705,
+            "text": "WHAT THE NUTS HAPPENED HERE?!"
+          },
+          {
+            "index": 374,
+            "start": 502.705,
+            "end": 505.21,
+            "text": ">> Finn: OH, WE KILLED ALL THE"
+          },
+          {
+            "index": 375,
+            "start": 505.21,
+            "end": 506.679,
+            "text": "ZOMBIES THAT PRINCESS BUBBLEGUM AND I RAISED FROM THE DEAD. >> Jake: REALLY?!"
+          },
+          {
+            "index": 376,
+            "start": 506.679,
+            "end": 507.147,
+            "text": ">> Finn: HUH?"
+          },
+          {
+            "index": 377,
+            "start": 507.147,
+            "end": 509.117,
+            "text": "J-JAKE? WHAT'S GOING ON?"
+          },
+          {
+            "index": 378,
+            "start": 509.117,
+            "end": 510.521,
+            "text": ">> Bubblegum: WHA?"
+          },
+          {
+            "index": 379,
+            "start": 510.521,
+            "end": 511.556,
+            "text": "[ GASPS ] FINN!"
+          }
+        ]
+      }
     }
   ]
 }
