@@ -195713,6 +195713,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "46e8c7dc-d513-4c24-bfad-1e467cadf430",
+      "createdAt": "2026-12-18T21:13:58.427827Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "DARE",
+        "startOffset": 6,
+        "endOffset": 10,
+        "cueIndex": 197,
+        "cueStart": 272.845,
+        "cueEnd": 273.547,
+        "cueText": "SAUCY DARE."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 273.749,
+        "bottomCueIndex": 197,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "DARE",
+      "context": {
+        "bottom": [
+          {
+            "index": 187,
+            "start": 261.021,
+            "end": 261.79,
+            "text": ">> Jake: WHOA!"
+          },
+          {
+            "index": 188,
+            "start": 261.79,
+            "end": 263.426,
+            "text": "YOU GUYS AREUP TO SOMETHING!"
+          },
+          {
+            "index": 189,
+            "start": 263.426,
+            "end": 264.529,
+            "text": "Is it some sort of prank?"
+          },
+          {
+            "index": 190,
+            "start": 264.529,
+            "end": 265.531,
+            "text": "CAN I GET IN ON IT?"
+          },
+          {
+            "index": 191,
+            "start": 265.531,
+            "end": 266.8,
+            "text": ">> Finn: WHO WANTS TO PLAY"
+          },
+          {
+            "index": 192,
+            "start": 266.8,
+            "end": 267.835,
+            "text": "\"TRUTH OR DARE\"?"
+          },
+          {
+            "index": 193,
+            "start": 267.835,
+            "end": 268.402,
+            "text": ">> Jake: HMM."
+          },
+          {
+            "index": 194,
+            "start": 268.402,
+            "end": 269.371,
+            "text": ">> Finn: OKAY."
+          },
+          {
+            "index": 195,
+            "start": 269.371,
+            "end": 270.541,
+            "text": "CHOCOBERRY, YOU MAY CHOOSE"
+          },
+          {
+            "index": 196,
+            "start": 270.541,
+            "end": 272.845,
+            "text": "SOMEONE TO ASK A DEEP TRUTH OR A"
+          },
+          {
+            "index": 197,
+            "start": 272.845,
+            "end": 273.547,
+            "text": "SAUCY DARE."
+          },
+          {
+            "index": 198,
+            "start": 273.547,
+            "end": 275.283,
+            "text": ">> [ French accent ]"
+          },
+          {
+            "index": 199,
+            "start": 275.283,
+            "end": 276.853,
+            "text": "MR. CUPCAKE, TRUTH OR DARE?"
+          },
+          {
+            "index": 200,
+            "start": 276.853,
+            "end": 277.522,
+            "text": ">> DARE."
+          },
+          {
+            "index": 201,
+            "start": 277.522,
+            "end": 279.391,
+            "text": ">> I DARE YOU TO TAKE OFF YOUR"
+          },
+          {
+            "index": 202,
+            "start": 279.391,
+            "end": 280.059,
+            "text": "WRAPPER."
+          },
+          {
+            "index": 203,
+            "start": 280.059,
+            "end": 281.395,
+            "text": ">> All: OOOOOOH!"
+          },
+          {
+            "index": 204,
+            "start": 281.395,
+            "end": 282.33,
+            "text": "[ LAUGHTER ]"
+          },
+          {
+            "index": 205,
+            "start": 282.33,
+            "end": 283.934,
+            "text": ">> Jake: HEY, SERIOUSLY, MAN,"
+          },
+          {
+            "index": 206,
+            "start": 283.934,
+            "end": 284.903,
+            "text": "I'M YOUR BRO."
+          },
+          {
+            "index": 207,
+            "start": 284.903,
+            "end": 286.372,
+            "text": "BROS ARE SUPPOSED TO TELL BROS"
+          }
+        ]
+      }
     }
   ]
 }
