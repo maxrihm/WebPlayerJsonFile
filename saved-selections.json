@@ -194948,6 +194948,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "fe7baca6-fb26-4f0b-9b43-1552b47b9920",
+      "createdAt": "2026-12-18T21:12:15.042425Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "EQUATION",
+        "startOffset": 11,
+        "endOffset": 19,
+        "cueIndex": 163,
+        "cueStart": 234.334,
+        "cueEnd": 235.37,
+        "cueText": "FINISH THE EQUATION TO MY"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 236.485,
+        "bottomCueIndex": 163,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "EQUATION",
+      "context": {
+        "bottom": [
+          {
+            "index": 153,
+            "start": 218.971,
+            "end": 220.373,
+            "text": "IS SO IMPORTANT THAT YOU NEED TO"
+          },
+          {
+            "index": 154,
+            "start": 220.373,
+            "end": 223.312,
+            "text": "PROMISE -- ROYALPROMISE --"
+          },
+          {
+            "index": 155,
+            "start": 223.312,
+            "end": 225.416,
+            "text": "NOT TO LET ANYONE FIND OUT ABOUT"
+          },
+          {
+            "index": 156,
+            "start": 225.416,
+            "end": 226.753,
+            "text": "THE ZOMBIES -- EVER."
+          },
+          {
+            "index": 157,
+            "start": 226.753,
+            "end": 227.42,
+            "text": ">> Finn: OKAY. SURE."
+          },
+          {
+            "index": 158,
+            "start": 227.42,
+            "end": 228.524,
+            "text": ">> Bubblegum: NO, FINN."
+          },
+          {
+            "index": 159,
+            "start": 228.524,
+            "end": 230.026,
+            "text": "YOU HAVE TO ROYALPROMISE."
+          },
+          {
+            "index": 160,
+            "start": 230.026,
+            "end": 231.495,
+            "text": ">> Finn: YES, I ROYAL PROMISE."
+          },
+          {
+            "index": 161,
+            "start": 231.495,
+            "end": 232.497,
+            "text": ">> Bubblegum: NOW, I MUST"
+          },
+          {
+            "index": 162,
+            "start": 232.497,
+            "end": 234.334,
+            "text": "CLOISTER MYSELF IN THE LAB AND"
+          },
+          {
+            "index": 163,
+            "start": 234.334,
+            "end": 235.37,
+            "text": "FINISH THE EQUATION TO MY"
+          },
+          {
+            "index": 164,
+            "start": 235.37,
+            "end": 236.405,
+            "text": "DECORPSINATOR SERUM."
+          },
+          {
+            "index": 165,
+            "start": 236.405,
+            "end": 237.742,
+            "text": "YOU KEEP THE CANDYFOLK"
+          },
+          {
+            "index": 166,
+            "start": 237.742,
+            "end": 238.744,
+            "text": "DISTRACTED AND IGNORANT."
+          },
+          {
+            "index": 167,
+            "start": 238.744,
+            "end": 239.512,
+            "text": "CAN YOU DO THAT?"
+          },
+          {
+            "index": 168,
+            "start": 239.512,
+            "end": 240.748,
+            "text": ">> Finn: YES, YOUR HIGHNESS."
+          },
+          {
+            "index": 169,
+            "start": 240.748,
+            "end": 241.817,
+            "text": ">> Bubblegum: GOOD."
+          },
+          {
+            "index": 170,
+            "start": 241.817,
+            "end": 242.752,
+            "text": "DON'T TELL ANYONE ABOUT THE"
+          },
+          {
+            "index": 171,
+            "start": 242.752,
+            "end": 243.754,
+            "text": "ZOMBIES -- NEVER, EVER."
+          },
+          {
+            "index": 172,
+            "start": 243.754,
+            "end": 244.823,
+            "text": ">> Finn: OH, WAIT."
+          },
+          {
+            "index": 173,
+            "start": 244.823,
+            "end": 245.858,
+            "text": "CAN I AT LEAST TELL JAKE?"
+          }
+        ]
+      }
     }
   ]
 }
