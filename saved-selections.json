@@ -196631,6 +196631,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "59f5d5bb-22ce-41be-94cc-77147378158c",
+      "createdAt": "2026-12-18T21:18:54.540866Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "SPILL YOUR BEANS",
+        "startOffset": 0,
+        "endOffset": 16,
+        "cueIndex": 289,
+        "cueStart": 394.922,
+        "cueEnd": 396.025,
+        "cueText": "SPILL YOUR BEANS, FINN."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 395.445,
+        "bottomCueIndex": 289,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "SPILL YOUR BEANS",
+      "context": {
+        "bottom": [
+          {
+            "index": 279,
+            "start": 382.464,
+            "end": 383.399,
+            "text": "YOU'RE FIRST!"
+          },
+          {
+            "index": 280,
+            "start": 383.399,
+            "end": 384.134,
+            "text": ">> Jake: REALLY?!"
+          },
+          {
+            "index": 281,
+            "start": 384.134,
+            "end": 385.571,
+            "text": ">> Finn: LADY RAINICORN, IN THE"
+          },
+          {
+            "index": 282,
+            "start": 385.571,
+            "end": 386.472,
+            "text": "CLOSET WITH JAKE!"
+          },
+          {
+            "index": 283,
+            "start": 386.472,
+            "end": 387.474,
+            "text": ">> [ SPEAKING KOREAN ]"
+          },
+          {
+            "index": 284,
+            "start": 387.474,
+            "end": 388.91,
+            "text": "[ LAUGHS ]"
+          },
+          {
+            "index": 285,
+            "start": 388.91,
+            "end": 390.514,
+            "text": ">> Jake: [ LAUGHS NERVOUSLY ]"
+          },
+          {
+            "index": 286,
+            "start": 390.514,
+            "end": 391.549,
+            "text": "OKAY, OKAY, ALL RIGHT."
+          },
+          {
+            "index": 287,
+            "start": 391.549,
+            "end": 393.419,
+            "text": "BUT IN SEVEN MINUTES, I'M GONNA"
+          },
+          {
+            "index": 288,
+            "start": 393.419,
+            "end": 394.922,
+            "text": "COME OUT THERE AND MAKE YOU"
+          },
+          {
+            "index": 289,
+            "start": 394.922,
+            "end": 396.025,
+            "text": "SPILL YOUR BEANS, FINN."
+          },
+          {
+            "index": 290,
+            "start": 396.025,
+            "end": 397.695,
+            "text": ">> Finn: I CAN'T HEAR YOU ALL"
+          },
+          {
+            "index": 291,
+            "start": 397.695,
+            "end": 399.164,
+            "text": "THE WAY IN HEAVEN!"
+          },
+          {
+            "index": 292,
+            "start": 399.164,
+            "end": 400.066,
+            "text": ">> SUGAR!"
+          },
+          {
+            "index": 293,
+            "start": 400.066,
+            "end": 401.503,
+            "text": ">> MUST EAT SUGAR!"
+          },
+          {
+            "index": 294,
+            "start": 401.503,
+            "end": 402.605,
+            "text": ">> SUGAR!"
+          },
+          {
+            "index": 295,
+            "start": 402.605,
+            "end": 404.441,
+            "text": "[ THUMPING ]"
+          },
+          {
+            "index": 296,
+            "start": 404.441,
+            "end": 405.076,
+            "text": ">> UM..."
+          },
+          {
+            "index": 297,
+            "start": 405.076,
+            "end": 406.513,
+            "text": "DOES ANYONE ELSE HEAR THAT?"
+          },
+          {
+            "index": 298,
+            "start": 406.513,
+            "end": 407.047,
+            "text": ">> Finn: WHAT?"
+          },
+          {
+            "index": 299,
+            "start": 407.047,
+            "end": 408.149,
+            "text": "[ CHUCKLES NERVOUSLY ]"
+          }
+        ]
+      }
     }
   ]
 }
