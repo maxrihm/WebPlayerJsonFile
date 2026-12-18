@@ -196019,6 +196019,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "d2ca97f1-f292-4264-b3b5-7317895e36c4",
+      "createdAt": "2026-12-18T21:14:40.532872Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "CRINKLE",
+        "startOffset": 2,
+        "endOffset": 9,
+        "cueIndex": 214,
+        "cueStart": 293.486,
+        "cueEnd": 294.354,
+        "cueText": "[ CRINKLE! CRINKLE! ]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 294.691,
+        "bottomCueIndex": 214,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "CRINKLE",
+      "context": {
+        "bottom": [
+          {
+            "index": 204,
+            "start": 281.395,
+            "end": 282.33,
+            "text": "[ LAUGHTER ]"
+          },
+          {
+            "index": 205,
+            "start": 282.33,
+            "end": 283.934,
+            "text": ">> Jake: HEY, SERIOUSLY, MAN,"
+          },
+          {
+            "index": 206,
+            "start": 283.934,
+            "end": 284.903,
+            "text": "I'M YOUR BRO."
+          },
+          {
+            "index": 207,
+            "start": 284.903,
+            "end": 286.372,
+            "text": "BROS ARE SUPPOSED TO TELL BROS"
+          },
+          {
+            "index": 208,
+            "start": 286.372,
+            "end": 287.575,
+            "text": "EVERYTHING ALL THE TIME."
+          },
+          {
+            "index": 209,
+            "start": 287.575,
+            "end": 288.977,
+            "text": "WHAT ARE YOU AND BUBBLEGUM UP"
+          },
+          {
+            "index": 210,
+            "start": 288.977,
+            "end": 289.512,
+            "text": "TO?"
+          },
+          {
+            "index": 211,
+            "start": 289.512,
+            "end": 290.548,
+            "text": "IS EVERYTHING ALL RIGHT?"
+          },
+          {
+            "index": 212,
+            "start": 290.548,
+            "end": 292.25,
+            "text": ">> Finn: YEP -- FINE."
+          },
+          {
+            "index": 213,
+            "start": 292.25,
+            "end": 293.486,
+            "text": "EVERYTHING IS GREAT. [ LAUGHS NERVOUSLY ]"
+          },
+          {
+            "index": 214,
+            "start": 293.486,
+            "end": 294.354,
+            "text": "[ CRINKLE! CRINKLE! ]"
+          },
+          {
+            "index": 215,
+            "start": 294.354,
+            "end": 295.958,
+            "text": "EXCEPT FOR THAT.WHOA!"
+          },
+          {
+            "index": 216,
+            "start": 295.958,
+            "end": 297.494,
+            "text": ">> I DIDN'T KNOW HE WAS"
+          },
+          {
+            "index": 217,
+            "start": 297.494,
+            "end": 298.496,
+            "text": "CHOCOLATE."
+          },
+          {
+            "index": 218,
+            "start": 298.496,
+            "end": 300.433,
+            "text": ">> JAKE, TR-R-R-R-UTH OR DARE?"
+          },
+          {
+            "index": 219,
+            "start": 300.433,
+            "end": 301.503,
+            "text": ">> Jake: TRUTH."
+          },
+          {
+            "index": 220,
+            "start": 301.503,
+            "end": 302.872,
+            "text": ">> DO YOU PREFER CHOCOLATE OR"
+          },
+          {
+            "index": 221,
+            "start": 302.872,
+            "end": 303.372,
+            "text": "FUDGE?"
+          },
+          {
+            "index": 222,
+            "start": 303.372,
+            "end": 304.943,
+            "text": ">> Jake: I CAN'T EAT CHOCOLATE"
+          },
+          {
+            "index": 223,
+            "start": 304.943,
+            "end": 306.546,
+            "text": "OR FUDGE 'CAUSE I'M A DOG AND"
+          },
+          {
+            "index": 224,
+            "start": 306.546,
+            "end": 308.049,
+            "text": "THEY WOULD PROBABLY KILL ME,"
+          }
+        ]
+      }
     }
   ]
 }
