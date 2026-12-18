@@ -194336,6 +194336,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "1bb6de23-c44b-4df9-8f43-c3f488387a2d",
+      "createdAt": "2026-12-18T21:08:48.990162Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "MOMENTOUS",
+        "startOffset": 12,
+        "endOffset": 21,
+        "cueIndex": 108,
+        "cueStart": 160.286,
+        "cueEnd": 161.455,
+        "cueText": "FOYER FOR A MOMENTOUS"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 162.983,
+        "bottomCueIndex": 108,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "MOMENTOUS",
+      "context": {
+        "bottom": [
+          {
+            "index": 98,
+            "start": 145.256,
+            "end": 146.192,
+            "text": "IN HERE, GIRL."
+          },
+          {
+            "index": 99,
+            "start": 146.192,
+            "end": 148.897,
+            "text": ">> OH, I HOPE IT'S NOT BAD NEWS."
+          },
+          {
+            "index": 100,
+            "start": 148.897,
+            "end": 149.899,
+            "text": "[ CLUNK! ]"
+          },
+          {
+            "index": 101,
+            "start": 149.899,
+            "end": 151.302,
+            "text": ">> Finn: DID WE GET EVERYONE?"
+          },
+          {
+            "index": 102,
+            "start": 151.302,
+            "end": 153.272,
+            "text": ">> ALL PRESENT AND ACCOUNTED"
+          },
+          {
+            "index": 103,
+            "start": 153.272,
+            "end": 153.774,
+            "text": "FOR."
+          },
+          {
+            "index": 104,
+            "start": 153.774,
+            "end": 155.243,
+            "text": ">> Finn: THANKS, MANFRIED."
+          },
+          {
+            "index": 105,
+            "start": 155.243,
+            "end": 156.445,
+            "text": ">> YOU'RE WELCOME."
+          },
+          {
+            "index": 106,
+            "start": 156.445,
+            "end": 158.349,
+            "text": ">> Bubblegum: CITIZENS, WE ARE"
+          },
+          {
+            "index": 107,
+            "start": 158.349,
+            "end": 160.286,
+            "text": "ASSEMBLED HERE IN THE CANDY"
+          },
+          {
+            "index": 108,
+            "start": 160.286,
+            "end": 161.455,
+            "text": "FOYER FOR A MOMENTOUS"
+          },
+          {
+            "index": 109,
+            "start": 161.455,
+            "end": 162.424,
+            "text": "ANNOUNCEMENT."
+          },
+          {
+            "index": 110,
+            "start": 162.424,
+            "end": 164.796,
+            "text": "TONIGHT, WE ARE ALL GOING TO"
+          },
+          {
+            "index": 111,
+            "start": 164.796,
+            "end": 166.432,
+            "text": "HAVE...A SLUMBER PARTY!"
+          },
+          {
+            "index": 112,
+            "start": 166.432,
+            "end": 167.234,
+            "text": ">> Finn: WHAT?!"
+          },
+          {
+            "index": 113,
+            "start": 167.234,
+            "end": 169.304,
+            "text": "[ ALL CHEERING ]"
+          },
+          {
+            "index": 114,
+            "start": 169.304,
+            "end": 170.373,
+            "text": "WAIT, WHAT ABOUT THE ZOM--"
+          },
+          {
+            "index": 115,
+            "start": 170.373,
+            "end": 171.409,
+            "text": ">> Bubblegum: GO AHEAD AND START"
+          },
+          {
+            "index": 116,
+            "start": 171.409,
+            "end": 171.943,
+            "text": "PARTYING!"
+          },
+          {
+            "index": 117,
+            "start": 171.943,
+            "end": 173.179,
+            "text": ">> Finn: [ Muffled ] BUT,"
+          },
+          {
+            "index": 118,
+            "start": 173.179,
+            "end": 173.914,
+            "text": "PRINCESS, THE UNDEAD!"
+          }
+        ]
+      }
     }
   ]
 }
