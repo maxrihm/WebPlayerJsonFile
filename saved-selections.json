@@ -196478,6 +196478,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "cb687753-4fe6-41d9-a85e-3d75eb36f31c",
+      "createdAt": "2026-12-18T21:18:18.224844Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "CLOSET",
+        "startOffset": 0,
+        "endOffset": 6,
+        "cueIndex": 282,
+        "cueStart": 385.571,
+        "cueEnd": 386.472,
+        "cueText": "CLOSET WITH JAKE!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 386.135,
+        "bottomCueIndex": 282,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "CLOSET",
+      "context": {
+        "bottom": [
+          {
+            "index": 272,
+            "start": 374.549,
+            "end": 376.418,
+            "text": ">> Jake: WHAT? YOU LOST ME."
+          },
+          {
+            "index": 273,
+            "start": 376.418,
+            "end": 377.521,
+            "text": ">> Finn: UH...HEY..."
+          },
+          {
+            "index": 274,
+            "start": 377.521,
+            "end": 378.957,
+            "text": "YOU KNOW WHAT TIME IT IS?"
+          },
+          {
+            "index": 275,
+            "start": 378.957,
+            "end": 379.959,
+            "text": ">> Jake: ADVENTURE TIME?"
+          },
+          {
+            "index": 276,
+            "start": 379.959,
+            "end": 380.628,
+            "text": ">> Finn: NO!"
+          },
+          {
+            "index": 277,
+            "start": 380.628,
+            "end": 381.963,
+            "text": "TIME FOR \"SEVEN MINUTES IN"
+          },
+          {
+            "index": 278,
+            "start": 381.963,
+            "end": 382.464,
+            "text": "HEAVEN.\""
+          },
+          {
+            "index": 279,
+            "start": 382.464,
+            "end": 383.399,
+            "text": "YOU'RE FIRST!"
+          },
+          {
+            "index": 280,
+            "start": 383.399,
+            "end": 384.134,
+            "text": ">> Jake: REALLY?!"
+          },
+          {
+            "index": 281,
+            "start": 384.134,
+            "end": 385.571,
+            "text": ">> Finn: LADY RAINICORN, IN THE"
+          },
+          {
+            "index": 282,
+            "start": 385.571,
+            "end": 386.472,
+            "text": "CLOSET WITH JAKE!"
+          },
+          {
+            "index": 283,
+            "start": 386.472,
+            "end": 387.474,
+            "text": ">> [ SPEAKING KOREAN ]"
+          },
+          {
+            "index": 284,
+            "start": 387.474,
+            "end": 388.91,
+            "text": "[ LAUGHS ]"
+          },
+          {
+            "index": 285,
+            "start": 388.91,
+            "end": 390.514,
+            "text": ">> Jake: [ LAUGHS NERVOUSLY ]"
+          },
+          {
+            "index": 286,
+            "start": 390.514,
+            "end": 391.549,
+            "text": "OKAY, OKAY, ALL RIGHT."
+          },
+          {
+            "index": 287,
+            "start": 391.549,
+            "end": 393.419,
+            "text": "BUT IN SEVEN MINUTES, I'M GONNA"
+          },
+          {
+            "index": 288,
+            "start": 393.419,
+            "end": 394.922,
+            "text": "COME OUT THERE AND MAKE YOU"
+          },
+          {
+            "index": 289,
+            "start": 394.922,
+            "end": 396.025,
+            "text": "SPILL YOUR BEANS, FINN."
+          },
+          {
+            "index": 290,
+            "start": 396.025,
+            "end": 397.695,
+            "text": ">> Finn: I CAN'T HEAR YOU ALL"
+          },
+          {
+            "index": 291,
+            "start": 397.695,
+            "end": 399.164,
+            "text": "THE WAY IN HEAVEN!"
+          },
+          {
+            "index": 292,
+            "start": 399.164,
+            "end": 400.066,
+            "text": ">> SUGAR!"
+          }
+        ]
+      }
     }
   ]
 }
