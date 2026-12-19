@@ -201221,6 +201221,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "3daa1c83-81b8-4114-a3a3-228d17f51ecb",
+      "createdAt": "2026-12-19T21:09:19.214809Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "MAKE OUT",
+        "startOffset": 3,
+        "endOffset": 11,
+        "cueIndex": 691,
+        "cueStart": 945.356,
+        "cueEnd": 948.028,
+        "cueText": "TO MAKE OUT WITH HOT BOYS."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 950.516,
+        "bottomCueIndex": 691,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "MAKE OUT",
+      "context": {
+        "bottom": [
+          {
+            "index": 681,
+            "start": 932.43,
+            "end": 933.065,
+            "text": "AWESOME!"
+          },
+          {
+            "index": 682,
+            "start": 933.065,
+            "end": 934.602,
+            "text": ">> Finn: LSP, WE DON'T HAVE TIME"
+          },
+          {
+            "index": 683,
+            "start": 934.602,
+            "end": 935.436,
+            "text": "FOR THIS."
+          },
+          {
+            "index": 684,
+            "start": 935.436,
+            "end": 937.44,
+            "text": "ASK FOR THE RIDE, LSP."
+          },
+          {
+            "index": 685,
+            "start": 937.44,
+            "end": 940.045,
+            "text": ">> OH, OH, OH, OH, OH, OH, OH,"
+          },
+          {
+            "index": 686,
+            "start": 940.045,
+            "end": 941.047,
+            "text": "OH, OH, OH."
+          },
+          {
+            "index": 687,
+            "start": 941.047,
+            "end": 941.414,
+            "text": "WHA?!"
+          },
+          {
+            "index": 688,
+            "start": 941.414,
+            "end": 942.951,
+            "text": ">> Finn: [ As LSP ] MELISSA, YOU"
+          },
+          {
+            "index": 689,
+            "start": 942.951,
+            "end": 944.02,
+            "text": "SHOULD TOTALLY DRIVE US TO"
+          },
+          {
+            "index": 690,
+            "start": 944.02,
+            "end": 945.356,
+            "text": "MAKE-OUT POINT..."
+          },
+          {
+            "index": 691,
+            "start": 945.356,
+            "end": 948.028,
+            "text": "TO MAKE OUT WITH HOT BOYS."
+          },
+          {
+            "index": 692,
+            "start": 948.028,
+            "end": 952.136,
+            "text": ">> LSP, YOU'RE SO BA-A-A-A-A-D!"
+          },
+          {
+            "index": 693,
+            "start": 952.136,
+            "end": 952.738,
+            "text": "BE THERE IN A SEC!"
+          },
+          {
+            "index": 694,
+            "start": 952.738,
+            "end": 953.305,
+            "text": ">> BYE-AH!"
+          },
+          {
+            "index": 695,
+            "start": 953.305,
+            "end": 954.073,
+            "text": "[ CELLPHONE BEEPS ]"
+          },
+          {
+            "index": 696,
+            "start": 954.073,
+            "end": 954.608,
+            "text": ">> HMPH."
+          },
+          {
+            "index": 697,
+            "start": 954.608,
+            "end": 956.144,
+            "text": ">> Finn: [ Normal voice ] SORRY,"
+          },
+          {
+            "index": 698,
+            "start": 956.144,
+            "end": 957.113,
+            "text": "BUT JAKE'S LUMPINESS IS"
+          },
+          {
+            "index": 699,
+            "start": 957.113,
+            "end": 957.48,
+            "text": "WORSENING."
+          },
+          {
+            "index": 700,
+            "start": 957.48,
+            "end": 959.117,
+            "text": ">> Jake: ACTUALLY, I THINK I'M"
+          },
+          {
+            "index": 701,
+            "start": 959.117,
+            "end": 960.319,
+            "text": "BEATING IT BACK WITH SHEER"
+          }
+        ]
+      }
     }
   ]
 }
