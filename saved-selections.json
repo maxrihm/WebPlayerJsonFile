@@ -198773,6 +198773,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "2295d2e1-d113-4e1f-b96a-b0b3af6cc93d",
+      "createdAt": "2026-12-19T20:46:50.828513Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "TOPS",
+        "startOffset": 9,
+        "endOffset": 13,
+        "cueIndex": 440,
+        "cueStart": 604.341,
+        "cueEnd": 605.343,
+        "cueText": "THAT WAS TOPS!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 606.606,
+        "bottomCueIndex": 440,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "TOPS",
+      "context": {
+        "bottom": [
+          {
+            "index": 430,
+            "start": 591.649,
+            "end": 593.185,
+            "text": "[ SHATTER! SHATTER! ]"
+          },
+          {
+            "index": 431,
+            "start": 593.185,
+            "end": 594.387,
+            "text": ">> Finn: WHAT'S HAPPENING,"
+          },
+          {
+            "index": 432,
+            "start": 594.387,
+            "end": 595.122,
+            "text": "PRINCESS?"
+          },
+          {
+            "index": 433,
+            "start": 595.122,
+            "end": 596.291,
+            "text": ">> Bubblegum: YOU DEFEATED THE"
+          },
+          {
+            "index": 434,
+            "start": 596.291,
+            "end": 597.293,
+            "text": "BROKEN ROYAL PROMISE!"
+          },
+          {
+            "index": 435,
+            "start": 597.293,
+            "end": 598.663,
+            "text": "THE GUMBALL GUARDIANS ARE"
+          },
+          {
+            "index": 436,
+            "start": 598.663,
+            "end": 600.734,
+            "text": "RESETTING!"
+          },
+          {
+            "index": 437,
+            "start": 600.734,
+            "end": 602.705,
+            "text": ">> Both: WHOA!"
+          },
+          {
+            "index": 438,
+            "start": 602.705,
+            "end": 603.205,
+            "text": "OOF!"
+          },
+          {
+            "index": 439,
+            "start": 603.205,
+            "end": 604.341,
+            "text": ">> Finn: SLAM-A-COW!"
+          },
+          {
+            "index": 440,
+            "start": 604.341,
+            "end": 605.343,
+            "text": "THAT WAS TOPS!"
+          },
+          {
+            "index": 441,
+            "start": 605.343,
+            "end": 607.18,
+            "text": "WHO'SNOT GOOD AT MATH?"
+          },
+          {
+            "index": 442,
+            "start": 607.18,
+            "end": 608.717,
+            "text": "I WAS ALL, \"4!\""
+          },
+          {
+            "index": 443,
+            "start": 608.717,
+            "end": 610.286,
+            "text": ">> Bubblegum: 4...4, 4, 4..."
+          },
+          {
+            "index": 444,
+            "start": 610.286,
+            "end": 611.188,
+            "text": "[ GASPS ]"
+          },
+          {
+            "index": 445,
+            "start": 611.188,
+            "end": 611.689,
+            "text": "THAT'S IT!"
+          },
+          {
+            "index": 446,
+            "start": 611.689,
+            "end": 613.66,
+            "text": "THE ANSWER WAS SO SIMPLE, I WAS"
+          },
+          {
+            "index": 447,
+            "start": 613.66,
+            "end": 614.695,
+            "text": "TOO SMART TO SEE IT!"
+          },
+          {
+            "index": 448,
+            "start": 614.695,
+            "end": 616.298,
+            "text": ">> Finn: YOU'RE WELCOME."
+          },
+          {
+            "index": 449,
+            "start": 616.298,
+            "end": 617.768,
+            "text": ">> Bubblegum: \"4\" IS THE LAST"
+          },
+          {
+            "index": 450,
+            "start": 617.768,
+            "end": 619.371,
+            "text": "FIGURE I NEED TO PERFECT MY"
+          }
+        ]
+      }
     }
   ]
 }
