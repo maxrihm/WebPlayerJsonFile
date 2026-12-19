@@ -198008,6 +198008,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "b45252a6-7b82-4003-90e6-ed6f4f53296d",
+      "createdAt": "2026-12-19T20:43:43.729422Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "NO MATTER WHAT",
+        "startOffset": 0,
+        "endOffset": 14,
+        "cueIndex": 391,
+        "cueStart": 525.149,
+        "cueEnd": 526.285,
+        "cueText": "NO MATTER WHAT, FOREVER!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 527.666,
+        "bottomCueIndex": 391,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "NO MATTER WHAT",
+      "context": {
+        "bottom": [
+          {
+            "index": 381,
+            "start": 513.092,
+            "end": 513.593,
+            "text": "PROMISE?!"
+          },
+          {
+            "index": 382,
+            "start": 513.593,
+            "end": 515.196,
+            "text": ">> Finn: YEAH, BUT...I MEAN, ALL"
+          },
+          {
+            "index": 383,
+            "start": 515.196,
+            "end": 516.298,
+            "text": "THE ZOMBIES ARE DEAD."
+          },
+          {
+            "index": 384,
+            "start": 516.298,
+            "end": 517.635,
+            "text": "THE CANDY PEOPLE WON'T FREAK"
+          },
+          {
+            "index": 385,
+            "start": 517.635,
+            "end": 518.102,
+            "text": "OUT."
+          },
+          {
+            "index": 386,
+            "start": 518.102,
+            "end": 519.171,
+            "text": "WHAT'S THE BIG DEAL?"
+          },
+          {
+            "index": 387,
+            "start": 519.171,
+            "end": 520.641,
+            "text": ">> Bubblegum: THIS IS REALLY,"
+          },
+          {
+            "index": 388,
+            "start": 520.641,
+            "end": 521.609,
+            "text": "REALLY BAD, FINN!"
+          },
+          {
+            "index": 389,
+            "start": 521.609,
+            "end": 523.179,
+            "text": "YOU CAN'T BREAK ROYAL"
+          },
+          {
+            "index": 390,
+            "start": 523.179,
+            "end": 525.149,
+            "text": "PROMISES -- NEVER, EVER, NEVER,"
+          },
+          {
+            "index": 391,
+            "start": 525.149,
+            "end": 526.285,
+            "text": "NO MATTER WHAT, FOREVER!"
+          },
+          {
+            "index": 392,
+            "start": 526.285,
+            "end": 527.688,
+            "text": "[ RUMBLE! ]"
+          },
+          {
+            "index": 393,
+            "start": 527.688,
+            "end": 529.224,
+            "text": "THE GUARDIANS OF THE ROYAL"
+          },
+          {
+            "index": 394,
+            "start": 529.224,
+            "end": 530.594,
+            "text": "PROMISE ARE COMING FOR US."
+          },
+          {
+            "index": 395,
+            "start": 530.594,
+            "end": 531.663,
+            "text": "[ RUMBLE! RUMBLE! ]"
+          },
+          {
+            "index": 396,
+            "start": 531.663,
+            "end": 532.698,
+            "text": "[ CRASH! ]"
+          },
+          {
+            "index": 397,
+            "start": 532.698,
+            "end": 533.8,
+            "text": "[ BOTH SCREAMING ]"
+          },
+          {
+            "index": 398,
+            "start": 533.8,
+            "end": 535.637,
+            "text": ">> [ Robotic voice ] FINN THE"
+          },
+          {
+            "index": 399,
+            "start": 535.637,
+            "end": 537.608,
+            "text": "HUMAN, YOU HAVE BROKEN A ROYAL"
+          },
+          {
+            "index": 400,
+            "start": 537.608,
+            "end": 540.213,
+            "text": "PROMISE, FOR WHICH THE PENALTY"
+          },
+          {
+            "index": 401,
+            "start": 540.213,
+            "end": 542.183,
+            "text": "IS TRIAL BY FIRE."
+          }
+        ]
+      }
     }
   ]
 }
