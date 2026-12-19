@@ -199385,6 +199385,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "c77149ec-a4e3-4c35-9ae1-c5849faaaaa0",
+      "createdAt": "2026-12-19T20:54:31.845449Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "LUMPY",
+        "startOffset": 0,
+        "endOffset": 5,
+        "cueIndex": 501,
+        "cueStart": 692.483,
+        "cueEnd": 693.92,
+        "cueText": "LUMPY SPACE PRINCESS."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 692.812,
+        "bottomCueIndex": 501,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "LUMPY",
+      "context": {
+        "bottom": [
+          {
+            "index": 491,
+            "start": 673.914,
+            "end": 674.782,
+            "text": ">> OH! [ LAUGHS ]"
+          },
+          {
+            "index": 492,
+            "start": 674.782,
+            "end": 676.351,
+            "text": "DON'T SQUEEZE ME. I'LL FART."
+          },
+          {
+            "index": 493,
+            "start": 676.351,
+            "end": 678.757,
+            "text": "[ FARTS ]"
+          },
+          {
+            "index": 494,
+            "start": 687.741,
+            "end": 688.108,
+            "text": "[ SWISH! ]"
+          },
+          {
+            "index": 495,
+            "start": 688.108,
+            "end": 688.777,
+            "text": ">> Finn: WHOOP!"
+          },
+          {
+            "index": 496,
+            "start": 688.777,
+            "end": 689.311,
+            "text": "[ SWISH! ]"
+          },
+          {
+            "index": 497,
+            "start": 689.311,
+            "end": 689.812,
+            "text": "HUH?"
+          },
+          {
+            "index": 498,
+            "start": 689.812,
+            "end": 690.479,
+            "text": ">> Jake: OOP!"
+          },
+          {
+            "index": 499,
+            "start": 690.479,
+            "end": 691.281,
+            "text": ">> WHOOPEE."
+          },
+          {
+            "index": 500,
+            "start": 691.281,
+            "end": 692.483,
+            "text": ">> Bubblegum: CHEERS,"
+          },
+          {
+            "index": 501,
+            "start": 692.483,
+            "end": 693.92,
+            "text": "LUMPY SPACE PRINCESS."
+          },
+          {
+            "index": 502,
+            "start": 693.92,
+            "end": 695.122,
+            "text": "[ ALL CHEERING, LAUGHING ]"
+          },
+          {
+            "index": 503,
+            "start": 695.122,
+            "end": 697.828,
+            "text": ">> Jake: YEAH!"
+          },
+          {
+            "index": 504,
+            "start": 697.828,
+            "end": 698.362,
+            "text": "BOUNCING!"
+          },
+          {
+            "index": 505,
+            "start": 698.362,
+            "end": 699.832,
+            "text": ">> Finn: PRINCESS, THIS TEA"
+          },
+          {
+            "index": 506,
+            "start": 699.832,
+            "end": 701.134,
+            "text": "PARTY SUCKS IN A BIG WAY, BUT"
+          },
+          {
+            "index": 507,
+            "start": 701.134,
+            "end": 702.17,
+            "text": "THANKS FOR THE INVITE."
+          },
+          {
+            "index": 508,
+            "start": 702.17,
+            "end": 703.339,
+            "text": ">> Bubblegum: OH, DON'T WORRY,"
+          },
+          {
+            "index": 509,
+            "start": 703.339,
+            "end": 703.773,
+            "text": "FINN."
+          },
+          {
+            "index": 510,
+            "start": 703.773,
+            "end": 705.711,
+            "text": "THE MALLOW TEA CEREMONY TAKES"
+          },
+          {
+            "index": 511,
+            "start": 705.711,
+            "end": 706.846,
+            "text": "YEARSTO MASTER."
+          }
+        ]
+      }
     }
   ]
 }
