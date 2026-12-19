@@ -198161,6 +198161,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "094cdd21-9594-47e7-a191-65fceb5ff847",
+      "createdAt": "2026-12-19T20:44:10.186344Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "TRIAL",
+        "startOffset": 3,
+        "endOffset": 8,
+        "cueIndex": 401,
+        "cueStart": 540.213,
+        "cueEnd": 542.183,
+        "cueText": "IS TRIAL BY FIRE."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 542.494,
+        "bottomCueIndex": 401,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "TRIAL",
+      "context": {
+        "bottom": [
+          {
+            "index": 391,
+            "start": 525.149,
+            "end": 526.285,
+            "text": "NO MATTER WHAT, FOREVER!"
+          },
+          {
+            "index": 392,
+            "start": 526.285,
+            "end": 527.688,
+            "text": "[ RUMBLE! ]"
+          },
+          {
+            "index": 393,
+            "start": 527.688,
+            "end": 529.224,
+            "text": "THE GUARDIANS OF THE ROYAL"
+          },
+          {
+            "index": 394,
+            "start": 529.224,
+            "end": 530.594,
+            "text": "PROMISE ARE COMING FOR US."
+          },
+          {
+            "index": 395,
+            "start": 530.594,
+            "end": 531.663,
+            "text": "[ RUMBLE! RUMBLE! ]"
+          },
+          {
+            "index": 396,
+            "start": 531.663,
+            "end": 532.698,
+            "text": "[ CRASH! ]"
+          },
+          {
+            "index": 397,
+            "start": 532.698,
+            "end": 533.8,
+            "text": "[ BOTH SCREAMING ]"
+          },
+          {
+            "index": 398,
+            "start": 533.8,
+            "end": 535.637,
+            "text": ">> [ Robotic voice ] FINN THE"
+          },
+          {
+            "index": 399,
+            "start": 535.637,
+            "end": 537.608,
+            "text": "HUMAN, YOU HAVE BROKEN A ROYAL"
+          },
+          {
+            "index": 400,
+            "start": 537.608,
+            "end": 540.213,
+            "text": "PROMISE, FOR WHICH THE PENALTY"
+          },
+          {
+            "index": 401,
+            "start": 540.213,
+            "end": 542.183,
+            "text": "IS TRIAL BY FIRE."
+          },
+          {
+            "index": 402,
+            "start": 542.183,
+            "end": 543.285,
+            "text": "[ FOOSH! ]"
+          },
+          {
+            "index": 403,
+            "start": 543.285,
+            "end": 544.756,
+            "text": ">> Finn: THAT'S STUPID."
+          },
+          {
+            "index": 404,
+            "start": 544.756,
+            "end": 545.624,
+            "text": ">> Bubblegum: WAIT!"
+          },
+          {
+            "index": 405,
+            "start": 545.624,
+            "end": 546.726,
+            "text": "HE'S MY FRIEND!"
+          },
+          {
+            "index": 406,
+            "start": 546.726,
+            "end": 548.697,
+            "text": "ISN'T THERE ANOTHER OPTION?!"
+          },
+          {
+            "index": 407,
+            "start": 548.697,
+            "end": 549.665,
+            "text": ">> YES."
+          },
+          {
+            "index": 408,
+            "start": 549.665,
+            "end": 551.301,
+            "text": "BECAUSE YOU CARE FOR THE"
+          },
+          {
+            "index": 409,
+            "start": 551.301,
+            "end": 553.673,
+            "text": "PROMISE-BREAKER, WE WILL GIVE"
+          },
+          {
+            "index": 410,
+            "start": 553.673,
+            "end": 555.143,
+            "text": "HIM A LESS-HOT TRIAL."
+          },
+          {
+            "index": 411,
+            "start": 555.143,
+            "end": 557.648,
+            "text": "YOU MUST NOW ANSWER..."
+          }
+        ]
+      }
     }
   ]
 }
