@@ -200915,6 +200915,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "603cf295-f6aa-4152-8ac6-30535dd347f1",
+      "createdAt": "2026-12-19T21:02:37.628386Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "HEREBY",
+        "startOffset": 8,
+        "endOffset": 14,
+        "cueIndex": 649,
+        "cueStart": 887.473,
+        "cueEnd": 889.477,
+        "cueText": "YOU ARE HEREBY BANNED FROM USING"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 889.034,
+        "bottomCueIndex": 649,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "HEREBY",
+      "context": {
+        "bottom": [
+          {
+            "index": 639,
+            "start": 873.212,
+            "end": 875.216,
+            "text": ">> I SAID, \"LUMP OFF, MOM!\""
+          },
+          {
+            "index": 640,
+            "start": 875.216,
+            "end": 877.453,
+            "text": "[ SHOUTING INDISTINCTLY ]"
+          },
+          {
+            "index": 641,
+            "start": 877.453,
+            "end": 879.457,
+            "text": "[ HUFFING ]"
+          },
+          {
+            "index": 642,
+            "start": 879.457,
+            "end": 880.226,
+            "text": ">> Finn: UHH..."
+          },
+          {
+            "index": 643,
+            "start": 880.226,
+            "end": 880.994,
+            "text": ">> WHAT?!"
+          },
+          {
+            "index": 644,
+            "start": 880.994,
+            "end": 882.096,
+            "text": ">> Finn: VROOM...VROOM?"
+          },
+          {
+            "index": 645,
+            "start": 882.096,
+            "end": 882.564,
+            "text": ">> OH, YEAH."
+          },
+          {
+            "index": 646,
+            "start": 882.564,
+            "end": 884,
+            "text": "I NEED TO BORROW THE CAR."
+          },
+          {
+            "index": 647,
+            "start": 884,
+            "end": 885.937,
+            "text": ">> YOU HAVE MADE YOUR MOTHER CRY"
+          },
+          {
+            "index": 648,
+            "start": 885.937,
+            "end": 887.473,
+            "text": "FOR THE LAST TIME, DAUGHTER!"
+          },
+          {
+            "index": 649,
+            "start": 887.473,
+            "end": 889.477,
+            "text": "YOU ARE HEREBY BANNED FROM USING"
+          },
+          {
+            "index": 650,
+            "start": 889.477,
+            "end": 890.479,
+            "text": "THE ROYAL CAR!"
+          },
+          {
+            "index": 651,
+            "start": 890.479,
+            "end": 891.381,
+            "text": "[ SLAM! ]"
+          },
+          {
+            "index": 652,
+            "start": 891.381,
+            "end": 893.352,
+            "text": ">> SHUCKS! I LUMPING HATE THEM!"
+          },
+          {
+            "index": 653,
+            "start": 893.352,
+            "end": 895.524,
+            "text": "I'M REALLY, REALLY SORRY, FINN,"
+          },
+          {
+            "index": 654,
+            "start": 895.524,
+            "end": 897.694,
+            "text": "BUT I CAN'T HELP YOU, BECAUSE MY"
+          },
+          {
+            "index": 655,
+            "start": 897.694,
+            "end": 899.598,
+            "text": "PARENTS ARE HORRIBLE IDIOTS!"
+          },
+          {
+            "index": 656,
+            "start": 899.598,
+            "end": 901.034,
+            "text": ">> Finn: DON'T YOU KNOW ANYONE"
+          },
+          {
+            "index": 657,
+            "start": 901.034,
+            "end": 901.969,
+            "text": "ELSEWITH A CAR?"
+          },
+          {
+            "index": 658,
+            "start": 901.969,
+            "end": 903.405,
+            "text": ">> MY FRIEND MELISSA HAS A CAR,"
+          },
+          {
+            "index": 659,
+            "start": 903.405,
+            "end": 904.975,
+            "text": "BUT SHE'S DATING MY EX-BOYFRIEND"
+          }
+        ]
+      }
     }
   ]
 }
