@@ -201527,6 +201527,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "82f750a1-b8a7-41a6-a378-746cccf3ab22",
+      "createdAt": "2026-12-19T21:11:35.023009Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "SHEER",
+        "startOffset": 21,
+        "endOffset": 26,
+        "cueIndex": 701,
+        "cueStart": 959.117,
+        "cueEnd": 960.319,
+        "cueText": "BEATING IT BACK WITH SHEER"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 960.627,
+        "bottomCueIndex": 701,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "SHEER",
+      "context": {
+        "bottom": [
+          {
+            "index": 691,
+            "start": 945.356,
+            "end": 948.028,
+            "text": "TO MAKE OUT WITH HOT BOYS."
+          },
+          {
+            "index": 692,
+            "start": 948.028,
+            "end": 952.136,
+            "text": ">> LSP, YOU'RE SO BA-A-A-A-A-D!"
+          },
+          {
+            "index": 693,
+            "start": 952.136,
+            "end": 952.738,
+            "text": "BE THERE IN A SEC!"
+          },
+          {
+            "index": 694,
+            "start": 952.738,
+            "end": 953.305,
+            "text": ">> BYE-AH!"
+          },
+          {
+            "index": 695,
+            "start": 953.305,
+            "end": 954.073,
+            "text": "[ CELLPHONE BEEPS ]"
+          },
+          {
+            "index": 696,
+            "start": 954.073,
+            "end": 954.608,
+            "text": ">> HMPH."
+          },
+          {
+            "index": 697,
+            "start": 954.608,
+            "end": 956.144,
+            "text": ">> Finn: [ Normal voice ] SORRY,"
+          },
+          {
+            "index": 698,
+            "start": 956.144,
+            "end": 957.113,
+            "text": "BUT JAKE'S LUMPINESS IS"
+          },
+          {
+            "index": 699,
+            "start": 957.113,
+            "end": 957.48,
+            "text": "WORSENING."
+          },
+          {
+            "index": 700,
+            "start": 957.48,
+            "end": 959.117,
+            "text": ">> Jake: ACTUALLY, I THINK I'M"
+          },
+          {
+            "index": 701,
+            "start": 959.117,
+            "end": 960.319,
+            "text": "BEATING IT BACK WITH SHEER"
+          },
+          {
+            "index": 702,
+            "start": 960.319,
+            "end": 960.72,
+            "text": "WILLPOWER."
+          },
+          {
+            "index": 703,
+            "start": 960.72,
+            "end": 961.556,
+            "text": "[ POP! ]"
+          },
+          {
+            "index": 704,
+            "start": 961.556,
+            "end": 962.39,
+            "text": "OH, MY."
+          },
+          {
+            "index": 705,
+            "start": 962.39,
+            "end": 963.192,
+            "text": "[ SLOOP! ]"
+          },
+          {
+            "index": 706,
+            "start": 963.192,
+            "end": 964.16,
+            "text": ">> YEAH, WHATEVER."
+          },
+          {
+            "index": 707,
+            "start": 964.16,
+            "end": 965.396,
+            "text": "JUST DON'T MESS WITH MY PHONE"
+          },
+          {
+            "index": 708,
+            "start": 965.396,
+            "end": 966.031,
+            "text": "AGAIN."
+          },
+          {
+            "index": 709,
+            "start": 966.031,
+            "end": 967.099,
+            "text": ">> HEY!"
+          },
+          {
+            "index": 710,
+            "start": 967.099,
+            "end": 968.035,
+            "text": "[ SMACK! ]"
+          },
+          {
+            "index": 711,
+            "start": 968.035,
+            "end": 969.404,
+            "text": ">> Finn: UGH. OKAY."
+          }
+        ]
+      }
     }
   ]
 }
