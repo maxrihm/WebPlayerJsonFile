@@ -204281,6 +204281,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "561f2916-92f8-4c1d-913e-047c1aeaf043",
+      "createdAt": "2026-12-19T21:26:02.373667Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "LUMP",
+        "startOffset": 18,
+        "endOffset": 22,
+        "cueIndex": 885,
+        "cueStart": 1198.328,
+        "cueEnd": 1199.33,
+        "cueText": "DOWN ON THAT LAND LUMP."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1199.485,
+        "bottomCueIndex": 885,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "LUMP",
+      "context": {
+        "bottom": [
+          {
+            "index": 875,
+            "start": 1187.707,
+            "end": 1188.308,
+            "text": "HERE."
+          },
+          {
+            "index": 876,
+            "start": 1188.308,
+            "end": 1189.645,
+            "text": "[ PYOO! ]"
+          },
+          {
+            "index": 877,
+            "start": 1189.645,
+            "end": 1190.212,
+            "text": "TAKE IT."
+          },
+          {
+            "index": 878,
+            "start": 1190.212,
+            "end": 1191.214,
+            "text": "WIN YOUR GIRL BACK."
+          },
+          {
+            "index": 879,
+            "start": 1191.214,
+            "end": 1192.784,
+            "text": ">> Finn: YEAH, THERE'S NO GIRL."
+          },
+          {
+            "index": 880,
+            "start": 1192.784,
+            "end": 1194.32,
+            "text": "BUT THERE ISSTILL TIME TO SAVE"
+          },
+          {
+            "index": 881,
+            "start": 1194.32,
+            "end": 1194.721,
+            "text": "JAKE."
+          },
+          {
+            "index": 882,
+            "start": 1194.721,
+            "end": 1195.857,
+            "text": "DO YOU GUYS KNOW WHERE"
+          },
+          {
+            "index": 883,
+            "start": 1195.857,
+            "end": 1196.692,
+            "text": "PROMCOMING IS?"
+          },
+          {
+            "index": 884,
+            "start": 1196.692,
+            "end": 1198.328,
+            "text": ">> PROMCOMING TAKES PLACE WAY"
+          },
+          {
+            "index": 885,
+            "start": 1198.328,
+            "end": 1199.33,
+            "text": "DOWN ON THAT LAND LUMP."
+          },
+          {
+            "index": 886,
+            "start": 1199.33,
+            "end": 1200.265,
+            "text": ">> Finn: AWESOME."
+          },
+          {
+            "index": 887,
+            "start": 1200.265,
+            "end": 1201.635,
+            "text": "DO ANY OF Y'ALL HAVE WHEELS?"
+          },
+          {
+            "index": 888,
+            "start": 1201.635,
+            "end": 1201.969,
+            "text": ">> NAH."
+          },
+          {
+            "index": 889,
+            "start": 1201.969,
+            "end": 1203.639,
+            "text": "WE WERE ALL DITCHED HERE, JUST"
+          },
+          {
+            "index": 890,
+            "start": 1203.639,
+            "end": 1204.24,
+            "text": "LIKE YOU."
+          },
+          {
+            "index": 891,
+            "start": 1204.24,
+            "end": 1205.61,
+            "text": ">> Finn: WELL, YOU THINK I COULD"
+          },
+          {
+            "index": 892,
+            "start": 1205.61,
+            "end": 1206.946,
+            "text": "MAKE IT TO THAT LAND LUMP IF I"
+          },
+          {
+            "index": 893,
+            "start": 1206.946,
+            "end": 1207.948,
+            "text": "JUMPED OFF THIS CLIFF?"
+          },
+          {
+            "index": 894,
+            "start": 1207.948,
+            "end": 1208.649,
+            "text": ">> YOU KIDDING?"
+          },
+          {
+            "index": 895,
+            "start": 1208.649,
+            "end": 1210.219,
+            "text": "A SMOOTHIE LIKE YOU WILL PLUMMET"
+          }
+        ]
+      }
     }
   ]
 }
