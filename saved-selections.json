@@ -201068,6 +201068,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "65bd8a6f-d921-4edd-9730-8dfee7d8dbe8",
+      "createdAt": "2026-12-19T21:04:20.169902Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "PROMCOMING",
+        "startOffset": 0,
+        "endOffset": 10,
+        "cueIndex": 675,
+        "cueStart": 924.414,
+        "cueEnd": 925.951,
+        "cueText": "PROMCOMING DANCE!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 925.213,
+        "bottomCueIndex": 675,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "PROMCOMING",
+      "context": {
+        "bottom": [
+          {
+            "index": 665,
+            "start": 912.39,
+            "end": 912.991,
+            "text": ">> HELLO?"
+          },
+          {
+            "index": 666,
+            "start": 912.991,
+            "end": 914.36,
+            "text": ">> HEY, MELISSA. WHAT'S UP?"
+          },
+          {
+            "index": 667,
+            "start": 914.36,
+            "end": 915.964,
+            "text": ">> Finn: WHAT'S SHE SAYING?"
+          },
+          {
+            "index": 668,
+            "start": 915.964,
+            "end": 916.999,
+            "text": ">> I'M ASKING HER! GEEZ!"
+          },
+          {
+            "index": 669,
+            "start": 916.999,
+            "end": 918.335,
+            "text": "MELISSA, JUST LISTEN."
+          },
+          {
+            "index": 670,
+            "start": 918.335,
+            "end": 919.672,
+            "text": ">> Have you forgotten what day"
+          },
+          {
+            "index": 671,
+            "start": 919.672,
+            "end": 920.372,
+            "text": "this is?"
+          },
+          {
+            "index": 672,
+            "start": 920.372,
+            "end": 921.709,
+            "text": ">> MELISSA, I'M TRYING TO HELP"
+          },
+          {
+            "index": 673,
+            "start": 921.709,
+            "end": 922.678,
+            "text": "OUT SOME FRIENDS."
+          },
+          {
+            "index": 674,
+            "start": 922.678,
+            "end": 924.414,
+            "text": ">> TONIGHT IS THE WEEKLY"
+          },
+          {
+            "index": 675,
+            "start": 924.414,
+            "end": 925.951,
+            "text": "PROMCOMING DANCE!"
+          },
+          {
+            "index": 676,
+            "start": 925.951,
+            "end": 927.019,
+            "text": ">> OH, GLOB. I FORGOT."
+          },
+          {
+            "index": 677,
+            "start": 927.019,
+            "end": 928.388,
+            "text": ">> Finn: WHAT'D SHE SAY?"
+          },
+          {
+            "index": 678,
+            "start": 928.388,
+            "end": 929.992,
+            "text": ">> TONIGHT IS THE WEEKLY"
+          },
+          {
+            "index": 679,
+            "start": 929.992,
+            "end": 931.061,
+            "text": "PROMCOMING DANCE!"
+          },
+          {
+            "index": 680,
+            "start": 931.061,
+            "end": 932.43,
+            "text": "IT'S GONNA BE SO FLIPPIN'"
+          },
+          {
+            "index": 681,
+            "start": 932.43,
+            "end": 933.065,
+            "text": "AWESOME!"
+          },
+          {
+            "index": 682,
+            "start": 933.065,
+            "end": 934.602,
+            "text": ">> Finn: LSP, WE DON'T HAVE TIME"
+          },
+          {
+            "index": 683,
+            "start": 934.602,
+            "end": 935.436,
+            "text": "FOR THIS."
+          },
+          {
+            "index": 684,
+            "start": 935.436,
+            "end": 937.44,
+            "text": "ASK FOR THE RIDE, LSP."
+          },
+          {
+            "index": 685,
+            "start": 937.44,
+            "end": 940.045,
+            "text": ">> OH, OH, OH, OH, OH, OH, OH,"
+          }
+        ]
+      }
     }
   ]
 }
