@@ -203057,6 +203057,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "52c9a9e3-f698-4e63-b2c2-bb20367f7502",
+      "createdAt": "2026-12-19T21:20:22.289857Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "HOG",
+        "startOffset": 0,
+        "endOffset": 3,
+        "cueIndex": 802,
+        "cueStart": 1092.183,
+        "cueEnd": 1092.617,
+        "cueText": "HOG."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1092.547,
+        "bottomCueIndex": 802,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "HOG",
+      "context": {
+        "bottom": [
+          {
+            "index": 792,
+            "start": 1079.525,
+            "end": 1080.86,
+            "text": "LOOKIN' SMOOTH."
+          },
+          {
+            "index": 793,
+            "start": 1080.86,
+            "end": 1081.494,
+            "text": ">> REALLY?"
+          },
+          {
+            "index": 794,
+            "start": 1081.494,
+            "end": 1082.698,
+            "text": "YOU THINK WE'RE SMOOTH?"
+          },
+          {
+            "index": 795,
+            "start": 1082.698,
+            "end": 1084.5,
+            "text": ">> Finn: WELL, MOSTLY YOU IN THE"
+          },
+          {
+            "index": 796,
+            "start": 1084.5,
+            "end": 1085.202,
+            "text": "CENTER, BUT YEAH."
+          },
+          {
+            "index": 797,
+            "start": 1085.202,
+            "end": 1086.772,
+            "text": ">> WHY ARE YOU SUCKING UP TO US?"
+          },
+          {
+            "index": 798,
+            "start": 1086.772,
+            "end": 1088.543,
+            "text": ">> Finn: MY BEST FRIEND NEEDS AN"
+          },
+          {
+            "index": 799,
+            "start": 1088.543,
+            "end": 1089.511,
+            "text": "ANTIDOTE FOR LUMPINESS."
+          },
+          {
+            "index": 800,
+            "start": 1089.511,
+            "end": 1090.78,
+            "text": ">> YEAH, LUMPINESS SUCKS."
+          },
+          {
+            "index": 801,
+            "start": 1090.78,
+            "end": 1092.183,
+            "text": "HEY, MONTY, TIME'S UP, SPHERE"
+          },
+          {
+            "index": 802,
+            "start": 1092.183,
+            "end": 1092.617,
+            "text": "HOG."
+          },
+          {
+            "index": 803,
+            "start": 1092.617,
+            "end": 1093.218,
+            "text": "[ ZAP! ]"
+          },
+          {
+            "index": 804,
+            "start": 1093.218,
+            "end": 1094.22,
+            "text": "MY TURN."
+          },
+          {
+            "index": 805,
+            "start": 1094.22,
+            "end": 1095.189,
+            "text": "[ ZAP! ]"
+          },
+          {
+            "index": 806,
+            "start": 1095.189,
+            "end": 1096.625,
+            "text": ">> Finn: SO, THE ANTIDOTE IS IN"
+          },
+          {
+            "index": 807,
+            "start": 1096.625,
+            "end": 1098.228,
+            "text": "THAT ORB YOU WERE SITTING ON."
+          },
+          {
+            "index": 808,
+            "start": 1098.228,
+            "end": 1099.531,
+            "text": ">> THIS ORB ISTHE ANTIDOTE,"
+          },
+          {
+            "index": 809,
+            "start": 1099.531,
+            "end": 1099.798,
+            "text": "BRAH."
+          },
+          {
+            "index": 810,
+            "start": 1099.798,
+            "end": 1101.267,
+            "text": ">> Finn: CAN MY FRIEND BORROW"
+          },
+          {
+            "index": 811,
+            "start": 1101.267,
+            "end": 1101.535,
+            "text": "IT?"
+          },
+          {
+            "index": 812,
+            "start": 1101.535,
+            "end": 1102.738,
+            "text": ">> YEAH, SURE, AS LONG AS YOU"
+          }
+        ]
+      }
     }
   ]
 }
