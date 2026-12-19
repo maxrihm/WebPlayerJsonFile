@@ -200303,6 +200303,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "50d396b8-1051-4dce-a765-e21aa46e7343",
+      "createdAt": "2026-12-19T20:58:22.078712Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "SOCK",
+        "startOffset": 12,
+        "endOffset": 16,
+        "cueIndex": 561,
+        "cueStart": 764.562,
+        "cueEnd": 766.198,
+        "cueText": "I'LL...I'LL SOCK THE LUMPINESS"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 765.541,
+        "bottomCueIndex": 561,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "SOCK",
+      "context": {
+        "bottom": [
+          {
+            "index": 551,
+            "start": 754.508,
+            "end": 755.877,
+            "text": "ARRR! ARR-ARR-ARR! ARR!"
+          },
+          {
+            "index": 552,
+            "start": 755.877,
+            "end": 756.779,
+            "text": ">> Finn: OH, NO!"
+          },
+          {
+            "index": 553,
+            "start": 756.779,
+            "end": 757.38,
+            "text": ">> Jake: WHAT?"
+          },
+          {
+            "index": 554,
+            "start": 757.38,
+            "end": 758.85,
+            "text": "YOU THINK I'M GONNA TURN ALL"
+          },
+          {
+            "index": 555,
+            "start": 758.85,
+            "end": 759.885,
+            "text": "LUMPY, LIKE HER?"
+          },
+          {
+            "index": 556,
+            "start": 759.885,
+            "end": 760.52,
+            "text": "GET OUTTA HERE!"
+          },
+          {
+            "index": 557,
+            "start": 760.52,
+            "end": 761.188,
+            "text": "[ SWISH! ]"
+          },
+          {
+            "index": 558,
+            "start": 761.188,
+            "end": 761.789,
+            "text": "WHA?!"
+          },
+          {
+            "index": 559,
+            "start": 761.789,
+            "end": 763.225,
+            "text": "FINN, I THINK I'M FREAKING OUT!"
+          },
+          {
+            "index": 560,
+            "start": 763.225,
+            "end": 764.562,
+            "text": ">> Finn: CALM DOWN, BUD."
+          },
+          {
+            "index": 561,
+            "start": 764.562,
+            "end": 766.198,
+            "text": "I'LL...I'LL SOCK THE LUMPINESS"
+          },
+          {
+            "index": 562,
+            "start": 766.198,
+            "end": 767.2,
+            "text": "OUT OF YOU."
+          },
+          {
+            "index": 563,
+            "start": 767.2,
+            "end": 768.335,
+            "text": ">> Bubblegum: HEY, NOW."
+          },
+          {
+            "index": 564,
+            "start": 768.335,
+            "end": 769.17,
+            "text": "[ GRUNTING ]"
+          },
+          {
+            "index": 565,
+            "start": 769.17,
+            "end": 770.373,
+            "text": "ROYAL INTERVENTION."
+          },
+          {
+            "index": 566,
+            "start": 770.373,
+            "end": 772.243,
+            "text": "SURELY THERE MUST BE AN ANTIDOTE"
+          },
+          {
+            "index": 567,
+            "start": 772.243,
+            "end": 773.178,
+            "text": "TO THE LUMPS."
+          },
+          {
+            "index": 568,
+            "start": 773.178,
+            "end": 774.849,
+            "text": ">> YEAH, THERE'S AN ANTIDOTE,"
+          },
+          {
+            "index": 569,
+            "start": 774.849,
+            "end": 776.786,
+            "text": "BUT YOU HAVE TO GO ALL THE WAY"
+          },
+          {
+            "index": 570,
+            "start": 776.786,
+            "end": 778.355,
+            "text": "TO LUMPY SPACE TO GET IT, AND"
+          },
+          {
+            "index": 571,
+            "start": 778.355,
+            "end": 780.259,
+            "text": "JAKE HAS TO USE IT BY SUNSET."
+          }
+        ]
+      }
     }
   ]
 }
