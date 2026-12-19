@@ -204587,6 +204587,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "75643b82-abf7-40d0-b61d-6ff1cb2af42f",
+      "createdAt": "2026-12-19T21:27:16.836832Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "FLOATOVER",
+        "startOffset": 8,
+        "endOffset": 17,
+        "cueIndex": 898,
+        "cueStart": 1212.323,
+        "cueEnd": 1213.793,
+        "cueText": "COULD I FLOATOVER?"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1214.107,
+        "bottomCueIndex": 898,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "FLOATOVER",
+      "context": {
+        "bottom": [
+          {
+            "index": 888,
+            "start": 1201.635,
+            "end": 1201.969,
+            "text": ">> NAH."
+          },
+          {
+            "index": 889,
+            "start": 1201.969,
+            "end": 1203.639,
+            "text": "WE WERE ALL DITCHED HERE, JUST"
+          },
+          {
+            "index": 890,
+            "start": 1203.639,
+            "end": 1204.24,
+            "text": "LIKE YOU."
+          },
+          {
+            "index": 891,
+            "start": 1204.24,
+            "end": 1205.61,
+            "text": ">> Finn: WELL, YOU THINK I COULD"
+          },
+          {
+            "index": 892,
+            "start": 1205.61,
+            "end": 1206.946,
+            "text": "MAKE IT TO THAT LAND LUMP IF I"
+          },
+          {
+            "index": 893,
+            "start": 1206.946,
+            "end": 1207.948,
+            "text": "JUMPED OFF THIS CLIFF?"
+          },
+          {
+            "index": 894,
+            "start": 1207.948,
+            "end": 1208.649,
+            "text": ">> YOU KIDDING?"
+          },
+          {
+            "index": 895,
+            "start": 1208.649,
+            "end": 1210.219,
+            "text": "A SMOOTHIE LIKE YOU WILL PLUMMET"
+          },
+          {
+            "index": 896,
+            "start": 1210.219,
+            "end": 1211.254,
+            "text": "RIGHT INTO THE ETERNAL VOID!"
+          },
+          {
+            "index": 897,
+            "start": 1211.254,
+            "end": 1212.323,
+            "text": ">> Finn: WHAT IF I WAS LUMPY?"
+          },
+          {
+            "index": 898,
+            "start": 1212.323,
+            "end": 1213.793,
+            "text": "COULD I FLOATOVER?"
+          },
+          {
+            "index": 899,
+            "start": 1213.793,
+            "end": 1214.327,
+            "text": ">> NO, NO!"
+          },
+          {
+            "index": 900,
+            "start": 1214.327,
+            "end": 1216.364,
+            "text": "IT'S TOO DANGEROUS!"
+          },
+          {
+            "index": 901,
+            "start": 1216.364,
+            "end": 1217.634,
+            "text": ">> I'D SAY THERE'S A 50\/50"
+          },
+          {
+            "index": 902,
+            "start": 1217.634,
+            "end": 1218.803,
+            "text": "CHANCE OF YOU MAKING IT."
+          },
+          {
+            "index": 903,
+            "start": 1218.803,
+            "end": 1220.272,
+            "text": ">> Finn: THAT'S GOOD ENOUGH FOR"
+          },
+          {
+            "index": 904,
+            "start": 1220.272,
+            "end": 1220.64,
+            "text": "ME."
+          },
+          {
+            "index": 905,
+            "start": 1220.64,
+            "end": 1221.341,
+            "text": "NOW BITE ME!"
+          },
+          {
+            "index": 906,
+            "start": 1221.341,
+            "end": 1222.243,
+            "text": ">> ARE YOU CRAZY, MAN?!"
+          },
+          {
+            "index": 907,
+            "start": 1222.243,
+            "end": 1222.978,
+            "text": ">> WHAT ARE YOU TALKING ABOUT?!"
+          },
+          {
+            "index": 908,
+            "start": 1222.978,
+            "end": 1224.347,
+            "text": ">> Finn: RAAAAAAAH!"
+          }
+        ]
+      }
     }
   ]
 }
