@@ -198926,6 +198926,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "687d7701-bc01-4c26-b55f-b6865d984b9a",
+      "createdAt": "2026-12-19T20:50:10.944862Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "PERFECT",
+        "startOffset": 17,
+        "endOffset": 24,
+        "cueIndex": 450,
+        "cueStart": 617.768,
+        "cueEnd": 619.371,
+        "cueText": "FIGURE I NEED TO PERFECT MY"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 620.668,
+        "bottomCueIndex": 450,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "PERFECT",
+      "context": {
+        "bottom": [
+          {
+            "index": 440,
+            "start": 604.341,
+            "end": 605.343,
+            "text": "THAT WAS TOPS!"
+          },
+          {
+            "index": 441,
+            "start": 605.343,
+            "end": 607.18,
+            "text": "WHO'SNOT GOOD AT MATH?"
+          },
+          {
+            "index": 442,
+            "start": 607.18,
+            "end": 608.717,
+            "text": "I WAS ALL, \"4!\""
+          },
+          {
+            "index": 443,
+            "start": 608.717,
+            "end": 610.286,
+            "text": ">> Bubblegum: 4...4, 4, 4..."
+          },
+          {
+            "index": 444,
+            "start": 610.286,
+            "end": 611.188,
+            "text": "[ GASPS ]"
+          },
+          {
+            "index": 445,
+            "start": 611.188,
+            "end": 611.689,
+            "text": "THAT'S IT!"
+          },
+          {
+            "index": 446,
+            "start": 611.689,
+            "end": 613.66,
+            "text": "THE ANSWER WAS SO SIMPLE, I WAS"
+          },
+          {
+            "index": 447,
+            "start": 613.66,
+            "end": 614.695,
+            "text": "TOO SMART TO SEE IT!"
+          },
+          {
+            "index": 448,
+            "start": 614.695,
+            "end": 616.298,
+            "text": ">> Finn: YOU'RE WELCOME."
+          },
+          {
+            "index": 449,
+            "start": 616.298,
+            "end": 617.768,
+            "text": ">> Bubblegum: \"4\" IS THE LAST"
+          },
+          {
+            "index": 450,
+            "start": 617.768,
+            "end": 619.371,
+            "text": "FIGURE I NEED TO PERFECT MY"
+          },
+          {
+            "index": 451,
+            "start": 619.371,
+            "end": 621.876,
+            "text": "DECORPSINATOR SERUM."
+          },
+          {
+            "index": 452,
+            "start": 621.876,
+            "end": 624.247,
+            "text": "[ TWINKLE! POP! ]"
+          },
+          {
+            "index": 453,
+            "start": 624.247,
+            "end": 625.283,
+            "text": ">> GOLLY!"
+          },
+          {
+            "index": 454,
+            "start": 625.283,
+            "end": 627.888,
+            "text": "[ CANDY PEOPLE CHEERING ]"
+          },
+          {
+            "index": 455,
+            "start": 627.888,
+            "end": 629.825,
+            "text": ">> Finn: WHOO-HOO! YEAH!"
+          },
+          {
+            "index": 456,
+            "start": 629.825,
+            "end": 630.727,
+            "text": ">> Jake: THIS IS MESSED UP."
+          },
+          {
+            "index": 457,
+            "start": 630.727,
+            "end": 631.729,
+            "text": "BUT SWEET."
+          },
+          {
+            "index": 458,
+            "start": 631.729,
+            "end": 633.867,
+            "text": ">> [ SPEAKING KOREAN ]"
+          },
+          {
+            "index": 459,
+            "start": 633.867,
+            "end": 634.869,
+            "text": ">> UNCLE CHEWY!"
+          },
+          {
+            "index": 460,
+            "start": 634.869,
+            "end": 635.771,
+            "text": ">> GRANDMA!"
+          }
+        ]
+      }
     }
   ]
 }
