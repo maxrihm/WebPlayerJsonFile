@@ -203210,6 +203210,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "1b6cf17b-2d1d-4aa1-9f8a-953108da0ffc",
+      "createdAt": "2026-12-19T21:21:35.964978Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "RIGHT",
+        "startOffset": 10,
+        "endOffset": 15,
+        "cueIndex": 833,
+        "cueStart": 1124.715,
+        "cueEnd": 1126.251,
+        "cueText": "THEY WERE RIGHT ABOUT TO HAND"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1126.389,
+        "bottomCueIndex": 833,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "RIGHT",
+      "context": {
+        "bottom": [
+          {
+            "index": 823,
+            "start": 1113.225,
+            "end": 1114.26,
+            "text": ">> WHAT DO YOU CARE?"
+          },
+          {
+            "index": 824,
+            "start": 1114.26,
+            "end": 1115.53,
+            "text": "JUST GIVE HIM THE ANTIDOTE"
+          },
+          {
+            "index": 825,
+            "start": 1115.53,
+            "end": 1116.732,
+            "text": "ALREADY AND STOP BEING SUCH A"
+          },
+          {
+            "index": 826,
+            "start": 1116.732,
+            "end": 1117.199,
+            "text": "POSER."
+          },
+          {
+            "index": 827,
+            "start": 1117.199,
+            "end": 1118.636,
+            "text": ">> SORRY, KID."
+          },
+          {
+            "index": 828,
+            "start": 1118.636,
+            "end": 1120.339,
+            "text": "WE CHANGED OUR MINDS."
+          },
+          {
+            "index": 829,
+            "start": 1120.339,
+            "end": 1121.542,
+            "text": ">> Finn: WHY DID YOU HAVE TO SAY"
+          },
+          {
+            "index": 830,
+            "start": 1121.542,
+            "end": 1122.544,
+            "text": "ALL THOSE RUDE THINGS TO THEM?!"
+          },
+          {
+            "index": 831,
+            "start": 1122.544,
+            "end": 1123.713,
+            "text": ">> WHAT? I WAS HELPING YOU."
+          },
+          {
+            "index": 832,
+            "start": 1123.713,
+            "end": 1124.715,
+            "text": ">> Finn: THANKS A LOT!"
+          },
+          {
+            "index": 833,
+            "start": 1124.715,
+            "end": 1126.251,
+            "text": "THEY WERE RIGHT ABOUT TO HAND"
+          },
+          {
+            "index": 834,
+            "start": 1126.251,
+            "end": 1126.886,
+            "text": "OVER THE ANTIDOTE!"
+          },
+          {
+            "index": 835,
+            "start": 1126.886,
+            "end": 1128.155,
+            "text": ">> YOU'RE WELCOME A LOT."
+          },
+          {
+            "index": 836,
+            "start": 1128.155,
+            "end": 1129.323,
+            "text": ">> Finn: YOU INSULTED THEM, AND"
+          },
+          {
+            "index": 837,
+            "start": 1129.323,
+            "end": 1130.56,
+            "text": "THEY GOT MAD, AND NOW JAKE'S"
+          },
+          {
+            "index": 838,
+            "start": 1130.56,
+            "end": 1131.629,
+            "text": "GONNA BE LUMPY FOREVER!"
+          },
+          {
+            "index": 839,
+            "start": 1131.629,
+            "end": 1133.132,
+            "text": "THIS IS ALL YOUR FAULT!"
+          },
+          {
+            "index": 840,
+            "start": 1133.132,
+            "end": 1135.169,
+            "text": ">> WOW. NOW I KNOW HOW YOU REALLYFEEL."
+          },
+          {
+            "index": 841,
+            "start": 1135.169,
+            "end": 1136.539,
+            "text": "I WAS JUST TRYING TO HELP, BUT"
+          },
+          {
+            "index": 842,
+            "start": 1136.539,
+            "end": 1137.139,
+            "text": "WHATEVER."
+          },
+          {
+            "index": 843,
+            "start": 1137.139,
+            "end": 1137.908,
+            "text": "[ SNIFFLES ]"
+          }
+        ]
+      }
     }
   ]
 }
