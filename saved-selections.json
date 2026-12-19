@@ -200609,6 +200609,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "57c0b6f3-698f-4d51-b5b6-585ecf630ee1",
+      "createdAt": "2026-12-19T21:01:11.685522Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "MAKE-OUT",
+        "startOffset": 0,
+        "endOffset": 8,
+        "cueIndex": 621,
+        "cueStart": 846.592,
+        "cueEnd": 847.427,
+        "cueText": "MAKE-OUT POINT."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 847.694,
+        "bottomCueIndex": 621,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "MAKE-OUT",
+      "context": {
+        "bottom": [
+          {
+            "index": 611,
+            "start": 835.336,
+            "end": 836.238,
+            "text": ">> HOLD IT."
+          },
+          {
+            "index": 612,
+            "start": 836.238,
+            "end": 837.574,
+            "text": "FIRST, YOU SHOULD CHECK OUT MY"
+          },
+          {
+            "index": 613,
+            "start": 837.574,
+            "end": 838.242,
+            "text": "HOUSE."
+          },
+          {
+            "index": 614,
+            "start": 838.242,
+            "end": 839.578,
+            "text": "IT'S, LIKE, KIND OF LAME, BUT"
+          },
+          {
+            "index": 615,
+            "start": 839.578,
+            "end": 841.248,
+            "text": "WAY LESS LAME THAN, LIKE, YOUR"
+          },
+          {
+            "index": 616,
+            "start": 841.248,
+            "end": 841.516,
+            "text": "HOUSE."
+          },
+          {
+            "index": 617,
+            "start": 841.516,
+            "end": 843.285,
+            "text": ">> Jake: UH, CAN YOU SKIP TO THE"
+          },
+          {
+            "index": 618,
+            "start": 843.285,
+            "end": 844.622,
+            "text": "PART WHERE YOU'LL TELL US WHERE"
+          },
+          {
+            "index": 619,
+            "start": 844.622,
+            "end": 845.524,
+            "text": "THE ANTIDOTE IS?"
+          },
+          {
+            "index": 620,
+            "start": 845.524,
+            "end": 846.592,
+            "text": ">> IT'S UP THERE AT"
+          },
+          {
+            "index": 621,
+            "start": 846.592,
+            "end": 847.427,
+            "text": "MAKE-OUT POINT."
+          },
+          {
+            "index": 622,
+            "start": 847.427,
+            "end": 848.897,
+            "text": ">> Finn: THAT'S SO CLOSE!"
+          },
+          {
+            "index": 623,
+            "start": 848.897,
+            "end": 851.268,
+            "text": "WE CAN RUN THERE IN NO...TIME."
+          },
+          {
+            "index": 624,
+            "start": 851.268,
+            "end": 852.538,
+            "text": "AW, WHAT?!"
+          },
+          {
+            "index": 625,
+            "start": 852.538,
+            "end": 854.274,
+            "text": "IT'S LIKE A MILLION-MILE FALL"
+          },
+          {
+            "index": 626,
+            "start": 854.274,
+            "end": 854.975,
+            "text": "INTO SPACE!"
+          },
+          {
+            "index": 627,
+            "start": 854.975,
+            "end": 855.309,
+            "text": ">> YEAH."
+          },
+          {
+            "index": 628,
+            "start": 855.309,
+            "end": 857.08,
+            "text": "YOU HAVE TO TRAVEL BY CAR IN MY"
+          },
+          {
+            "index": 629,
+            "start": 857.08,
+            "end": 858.449,
+            "text": "WORLD, OR ELSE YOU'LL FALL INTO"
+          },
+          {
+            "index": 630,
+            "start": 858.449,
+            "end": 859.652,
+            "text": "THE LUMPY ABYSS."
+          },
+          {
+            "index": 631,
+            "start": 859.652,
+            "end": 860.62,
+            "text": ">> DAUGHTER!"
+          }
+        ]
+      }
     }
   ]
 }
