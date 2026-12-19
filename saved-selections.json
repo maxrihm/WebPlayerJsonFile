@@ -199691,6 +199691,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "8b7cbfbc-f9d7-4092-ae8b-b75870a6a65e",
+      "createdAt": "2026-12-19T20:55:19.878287Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "MALLOW",
+        "startOffset": 4,
+        "endOffset": 10,
+        "cueIndex": 510,
+        "cueStart": 703.773,
+        "cueEnd": 705.711,
+        "cueText": "THE MALLOW TEA CEREMONY TAKES"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 706.913,
+        "bottomCueIndex": 510,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "MALLOW",
+      "context": {
+        "bottom": [
+          {
+            "index": 500,
+            "start": 691.281,
+            "end": 692.483,
+            "text": ">> Bubblegum: CHEERS,"
+          },
+          {
+            "index": 501,
+            "start": 692.483,
+            "end": 693.92,
+            "text": "LUMPY SPACE PRINCESS."
+          },
+          {
+            "index": 502,
+            "start": 693.92,
+            "end": 695.122,
+            "text": "[ ALL CHEERING, LAUGHING ]"
+          },
+          {
+            "index": 503,
+            "start": 695.122,
+            "end": 697.828,
+            "text": ">> Jake: YEAH!"
+          },
+          {
+            "index": 504,
+            "start": 697.828,
+            "end": 698.362,
+            "text": "BOUNCING!"
+          },
+          {
+            "index": 505,
+            "start": 698.362,
+            "end": 699.832,
+            "text": ">> Finn: PRINCESS, THIS TEA"
+          },
+          {
+            "index": 506,
+            "start": 699.832,
+            "end": 701.134,
+            "text": "PARTY SUCKS IN A BIG WAY, BUT"
+          },
+          {
+            "index": 507,
+            "start": 701.134,
+            "end": 702.17,
+            "text": "THANKS FOR THE INVITE."
+          },
+          {
+            "index": 508,
+            "start": 702.17,
+            "end": 703.339,
+            "text": ">> Bubblegum: OH, DON'T WORRY,"
+          },
+          {
+            "index": 509,
+            "start": 703.339,
+            "end": 703.773,
+            "text": "FINN."
+          },
+          {
+            "index": 510,
+            "start": 703.773,
+            "end": 705.711,
+            "text": "THE MALLOW TEA CEREMONY TAKES"
+          },
+          {
+            "index": 511,
+            "start": 705.711,
+            "end": 706.846,
+            "text": "YEARSTO MASTER."
+          },
+          {
+            "index": 512,
+            "start": 706.846,
+            "end": 708.382,
+            "text": ">> Finn: PRINCESS, I THINK I"
+          },
+          {
+            "index": 513,
+            "start": 708.382,
+            "end": 709.919,
+            "text": "JUST NOW MASTERED IT."
+          },
+          {
+            "index": 514,
+            "start": 709.919,
+            "end": 710.821,
+            "text": "[ SPLASH! ]"
+          },
+          {
+            "index": 515,
+            "start": 710.821,
+            "end": 712.19,
+            "text": "ONE MORE BOUNCE."
+          },
+          {
+            "index": 516,
+            "start": 712.19,
+            "end": 713.192,
+            "text": "ALL RIGHT."
+          },
+          {
+            "index": 517,
+            "start": 713.192,
+            "end": 714.194,
+            "text": "[ GRUNTS ]"
+          },
+          {
+            "index": 518,
+            "start": 714.194,
+            "end": 715.797,
+            "text": "TEA-PARTYING'S HARD, HUH, JAKE?"
+          },
+          {
+            "index": 519,
+            "start": 715.797,
+            "end": 717.2,
+            "text": ">> Jake: OOF! YES."
+          },
+          {
+            "index": 520,
+            "start": 717.2,
+            "end": 718.402,
+            "text": ">> WHAT? NO WAY."
+          }
+        ]
+      }
     }
   ]
 }
