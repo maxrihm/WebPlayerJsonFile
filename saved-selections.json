@@ -203822,6 +203822,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "c0eeda7a-694a-4923-992c-a79e0934f6d3",
+      "createdAt": "2026-12-19T21:24:53.065257Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "DRAWN BACK",
+        "startOffset": 11,
+        "endOffset": 21,
+        "cueIndex": 870,
+        "cueStart": 1181.294,
+        "cueEnd": 1182.631,
+        "cueText": ">> WE WERE DRAWN BACK BY YOUR"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1183.041,
+        "bottomCueIndex": 870,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "DRAWN BACK",
+      "context": {
+        "bottom": [
+          {
+            "index": 860,
+            "start": 1162.791,
+            "end": 1164.394,
+            "text": "JUST GOT TO TURN MY BACK ON THIS"
+          },
+          {
+            "index": 861,
+            "start": 1164.394,
+            "end": 1165.096,
+            "text": "GUY."
+          },
+          {
+            "index": 862,
+            "start": 1165.096,
+            "end": 1166.766,
+            "text": "[ WHOOSH! ] >> Finn: JAKE!"
+          },
+          {
+            "index": 863,
+            "start": 1166.766,
+            "end": 1168.368,
+            "text": "IT'S ALMOST SUNSET!"
+          },
+          {
+            "index": 864,
+            "start": 1168.368,
+            "end": 1170.272,
+            "text": "JAKE -- DIDN'T SAVE HIM."
+          },
+          {
+            "index": 865,
+            "start": 1170.272,
+            "end": 1171.609,
+            "text": "I..."
+          },
+          {
+            "index": 866,
+            "start": 1171.609,
+            "end": 1174.681,
+            "text": "[ GROWLING, SNARLING ]"
+          },
+          {
+            "index": 867,
+            "start": 1174.681,
+            "end": 1179.056,
+            "text": "I'LL KILL YOU, LUMPY SPA-A-A-CE!"
+          },
+          {
+            "index": 868,
+            "start": 1179.056,
+            "end": 1179.958,
+            "text": ">> JAM ON, MAN. >> Finn: HUH?"
+          },
+          {
+            "index": 869,
+            "start": 1179.958,
+            "end": 1181.294,
+            "text": "I THOUGHT YOU GUYS LEFT."
+          },
+          {
+            "index": 870,
+            "start": 1181.294,
+            "end": 1182.631,
+            "text": ">> WE WERE DRAWN BACK BY YOUR"
+          },
+          {
+            "index": 871,
+            "start": 1182.631,
+            "end": 1183.398,
+            "text": "PLAINTIVE WAIL."
+          },
+          {
+            "index": 872,
+            "start": 1183.398,
+            "end": 1184.968,
+            "text": "WE DIG YOUR DIRECTIONLESS FURY."
+          },
+          {
+            "index": 873,
+            "start": 1184.968,
+            "end": 1186.404,
+            "text": ">> Finn: UM, THANKS."
+          },
+          {
+            "index": 874,
+            "start": 1186.404,
+            "end": 1187.707,
+            "text": ">> RESPECT."
+          },
+          {
+            "index": 875,
+            "start": 1187.707,
+            "end": 1188.308,
+            "text": "HERE."
+          },
+          {
+            "index": 876,
+            "start": 1188.308,
+            "end": 1189.645,
+            "text": "[ PYOO! ]"
+          },
+          {
+            "index": 877,
+            "start": 1189.645,
+            "end": 1190.212,
+            "text": "TAKE IT."
+          },
+          {
+            "index": 878,
+            "start": 1190.212,
+            "end": 1191.214,
+            "text": "WIN YOUR GIRL BACK."
+          },
+          {
+            "index": 879,
+            "start": 1191.214,
+            "end": 1192.784,
+            "text": ">> Finn: YEAH, THERE'S NO GIRL."
+          },
+          {
+            "index": 880,
+            "start": 1192.784,
+            "end": 1194.32,
+            "text": "BUT THERE ISSTILL TIME TO SAVE"
+          }
+        ]
+      }
     }
   ]
 }
