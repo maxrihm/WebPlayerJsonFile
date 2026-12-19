@@ -202445,6 +202445,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "2dabf38d-1638-4215-9698-7aa8f1be1893",
+      "createdAt": "2026-12-19T21:17:07.697777Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "SCOOCH OVER",
+        "startOffset": 3,
+        "endOffset": 14,
+        "cueIndex": 770,
+        "cueStart": 1049.464,
+        "cueEnd": 1051.067,
+        "cueText": ">> SCOOCH OVER, FINN."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1049.931,
+        "bottomCueIndex": 770,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "SCOOCH OVER",
+      "context": {
+        "bottom": [
+          {
+            "index": 760,
+            "start": 1036.104,
+            "end": 1037.541,
+            "text": ">> HEY, THIS IS HARD FOR ME,"
+          },
+          {
+            "index": 761,
+            "start": 1037.541,
+            "end": 1038.141,
+            "text": "TOO."
+          },
+          {
+            "index": 762,
+            "start": 1038.141,
+            "end": 1039.11,
+            "text": "I MEAN, I USED TO EAT"
+          },
+          {
+            "index": 763,
+            "start": 1039.11,
+            "end": 1040.714,
+            "text": "CHILI-CHEESE FRIES WITH BRAD, SO"
+          },
+          {
+            "index": 764,
+            "start": 1040.714,
+            "end": 1042.25,
+            "text": "THERE'S GONNA BE A LOT OF"
+          },
+          {
+            "index": 765,
+            "start": 1042.25,
+            "end": 1043.62,
+            "text": "ROMANTIC TENSION ON THIS RIDE."
+          },
+          {
+            "index": 766,
+            "start": 1043.62,
+            "end": 1044.12,
+            "text": ">> HEY."
+          },
+          {
+            "index": 767,
+            "start": 1044.12,
+            "end": 1046.124,
+            "text": ">> OH, BRAD. [ GIGGLES ]"
+          },
+          {
+            "index": 768,
+            "start": 1046.124,
+            "end": 1047.393,
+            "text": "[ SWISH! SWISH! SWISH! ]"
+          },
+          {
+            "index": 769,
+            "start": 1047.393,
+            "end": 1049.464,
+            "text": ">> YOU MISS ME YET, LSP?"
+          },
+          {
+            "index": 770,
+            "start": 1049.464,
+            "end": 1051.067,
+            "text": ">> SCOOCH OVER, FINN."
+          },
+          {
+            "index": 771,
+            "start": 1051.067,
+            "end": 1052.838,
+            "text": "I'M GONNA SIT IN THE BACK."
+          },
+          {
+            "index": 772,
+            "start": 1052.838,
+            "end": 1053.573,
+            "text": "[ ZOOM! ]"
+          },
+          {
+            "index": 773,
+            "start": 1053.573,
+            "end": 1055.577,
+            "text": "THIS IS IT."
+          },
+          {
+            "index": 774,
+            "start": 1055.577,
+            "end": 1056.512,
+            "text": ">> Finn: LET'S GO."
+          },
+          {
+            "index": 775,
+            "start": 1056.512,
+            "end": 1058.482,
+            "text": ">> WAIT. WATCH YOURSELF, FINN."
+          },
+          {
+            "index": 776,
+            "start": 1058.482,
+            "end": 1059.818,
+            "text": "THE GUYS WHO USE THE ANTIDOTE UP"
+          },
+          {
+            "index": 777,
+            "start": 1059.818,
+            "end": 1062.49,
+            "text": "HERE ARE NOTORIOUS FOR BEING..."
+          },
+          {
+            "index": 778,
+            "start": 1062.49,
+            "end": 1064.561,
+            "text": "smooth posers."
+          },
+          {
+            "index": 779,
+            "start": 1064.561,
+            "end": 1065.83,
+            "text": ">> Finn: WHAT DOES THATMEAN?"
+          },
+          {
+            "index": 780,
+            "start": 1065.83,
+            "end": 1067.5,
+            "text": ">> IT JUST MEANS WHAT IT MEANS."
+          }
+        ]
+      }
     }
   ]
 }
