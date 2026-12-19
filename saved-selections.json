@@ -198620,6 +198620,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "617ba134-1f00-4f8d-9225-fa32d0a849e4",
+      "createdAt": "2026-12-19T20:46:17.578545Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "SHATTER",
+        "startOffset": 11,
+        "endOffset": 18,
+        "cueIndex": 430,
+        "cueStart": 591.649,
+        "cueEnd": 593.185,
+        "cueText": "[ SHATTER! SHATTER! ]"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 594.156,
+        "bottomCueIndex": 430,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "SHATTER",
+      "context": {
+        "bottom": [
+          {
+            "index": 420,
+            "start": 571.843,
+            "end": 573.647,
+            "text": ">> Finn: [ GROANS ]"
+          },
+          {
+            "index": 421,
+            "start": 573.647,
+            "end": 575.751,
+            "text": ">> OH. WAIT, WAIT."
+          },
+          {
+            "index": 422,
+            "start": 575.751,
+            "end": 578.657,
+            "text": "I THOUGHT OF A BETTER ONE."
+          },
+          {
+            "index": 423,
+            "start": 578.657,
+            "end": 580.359,
+            "text": "YES! \"2+2\"!"
+          },
+          {
+            "index": 424,
+            "start": 580.359,
+            "end": 582.798,
+            "text": ">> SOLVE IT OR DIE."
+          },
+          {
+            "index": 425,
+            "start": 582.798,
+            "end": 583.834,
+            "text": ">> Finn: UHH..."
+          },
+          {
+            "index": 426,
+            "start": 583.834,
+            "end": 585.604,
+            "text": "4...RIGHT?"
+          },
+          {
+            "index": 427,
+            "start": 585.604,
+            "end": 588.71,
+            "text": "[ BOTH LAUGH ]"
+          },
+          {
+            "index": 428,
+            "start": 588.71,
+            "end": 589.846,
+            "text": ">> OH. CORRECT."
+          },
+          {
+            "index": 429,
+            "start": 589.846,
+            "end": 591.649,
+            "text": "[ RATTLE! RATTLE! ]"
+          },
+          {
+            "index": 430,
+            "start": 591.649,
+            "end": 593.185,
+            "text": "[ SHATTER! SHATTER! ]"
+          },
+          {
+            "index": 431,
+            "start": 593.185,
+            "end": 594.387,
+            "text": ">> Finn: WHAT'S HAPPENING,"
+          },
+          {
+            "index": 432,
+            "start": 594.387,
+            "end": 595.122,
+            "text": "PRINCESS?"
+          },
+          {
+            "index": 433,
+            "start": 595.122,
+            "end": 596.291,
+            "text": ">> Bubblegum: YOU DEFEATED THE"
+          },
+          {
+            "index": 434,
+            "start": 596.291,
+            "end": 597.293,
+            "text": "BROKEN ROYAL PROMISE!"
+          },
+          {
+            "index": 435,
+            "start": 597.293,
+            "end": 598.663,
+            "text": "THE GUMBALL GUARDIANS ARE"
+          },
+          {
+            "index": 436,
+            "start": 598.663,
+            "end": 600.734,
+            "text": "RESETTING!"
+          },
+          {
+            "index": 437,
+            "start": 600.734,
+            "end": 602.705,
+            "text": ">> Both: WHOA!"
+          },
+          {
+            "index": 438,
+            "start": 602.705,
+            "end": 603.205,
+            "text": "OOF!"
+          },
+          {
+            "index": 439,
+            "start": 603.205,
+            "end": 604.341,
+            "text": ">> Finn: SLAM-A-COW!"
+          },
+          {
+            "index": 440,
+            "start": 604.341,
+            "end": 605.343,
+            "text": "THAT WAS TOPS!"
+          }
+        ]
+      }
     }
   ]
 }
