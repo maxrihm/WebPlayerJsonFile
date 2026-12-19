@@ -202139,6 +202139,312 @@
           }
         ]
       }
+    },
+    {
+      "id": "b084205f-ac64-43eb-8a27-5067651f1552",
+      "createdAt": "2026-12-19T21:15:08.848367Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "USED TO",
+        "startOffset": 0,
+        "endOffset": 7,
+        "cueIndex": 735,
+        "cueStart": 1003.105,
+        "cueEnd": 1004.474,
+        "cueText": "USED TO LUMPY JAKE."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1005.158,
+        "bottomCueIndex": 735,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "USED TO",
+      "context": {
+        "bottom": [
+          {
+            "index": 725,
+            "start": 990.179,
+            "end": 991.582,
+            "text": "BECOME LUMPY, LIKE THEM, I WANT"
+          },
+          {
+            "index": 726,
+            "start": 991.582,
+            "end": 992.416,
+            "text": "YOU TO --"
+          },
+          {
+            "index": 727,
+            "start": 992.416,
+            "end": 993.452,
+            "text": ">> Finn: IT'S NOT GONNA COME TO"
+          },
+          {
+            "index": 728,
+            "start": 993.452,
+            "end": 994.02,
+            "text": "THAT!"
+          },
+          {
+            "index": 729,
+            "start": 994.02,
+            "end": 995.456,
+            "text": "BUT IF IT DOES, I'LL BURY YOU"
+          },
+          {
+            "index": 730,
+            "start": 995.456,
+            "end": 997.059,
+            "text": "BENEATH THE NICEST, MOST"
+          },
+          {
+            "index": 731,
+            "start": 997.059,
+            "end": 997.761,
+            "text": "SHADIEST TREE."
+          },
+          {
+            "index": 732,
+            "start": 997.761,
+            "end": 999.598,
+            "text": ">> Jake: WHOA, WHOA, WHOA, WHOA!"
+          },
+          {
+            "index": 733,
+            "start": 999.598,
+            "end": 1001.502,
+            "text": "I'M SAYING THAT IFI GO TOTALLY"
+          },
+          {
+            "index": 734,
+            "start": 1001.502,
+            "end": 1003.105,
+            "text": "LUMPY, THEN I WANT YOU TO GET"
+          },
+          {
+            "index": 735,
+            "start": 1003.105,
+            "end": 1004.474,
+            "text": "USED TO LUMPY JAKE."
+          },
+          {
+            "index": 736,
+            "start": 1004.474,
+            "end": 1006.411,
+            "text": "WHAT DID YOU THINKI WAS SAYING?"
+          },
+          {
+            "index": 737,
+            "start": 1006.411,
+            "end": 1007.413,
+            "text": ">> Finn: OH, UM..."
+          },
+          {
+            "index": 738,
+            "start": 1007.413,
+            "end": 1008.115,
+            "text": "[ CHUCKLES NERVOUSLY ]"
+          },
+          {
+            "index": 739,
+            "start": 1008.115,
+            "end": 1010.019,
+            "text": "CAN'T THIS CAR GO ANY FASTER?!"
+          },
+          {
+            "index": 740,
+            "start": 1010.019,
+            "end": 1011.121,
+            "text": ">> WE'RE ALREADY HERE."
+          },
+          {
+            "index": 741,
+            "start": 1011.121,
+            "end": 1011.789,
+            "text": "HI, FINN."
+          },
+          {
+            "index": 742,
+            "start": 1011.789,
+            "end": 1013.458,
+            "text": ">> WE'VE BEEN HERE FOR, LIKE,"
+          },
+          {
+            "index": 743,
+            "start": 1013.458,
+            "end": 1014.528,
+            "text": "FIVE MINUTES."
+          },
+          {
+            "index": 744,
+            "start": 1014.528,
+            "end": 1015.429,
+            "text": ">> Finn: FINALLY!"
+          },
+          {
+            "index": 745,
+            "start": 1015.429,
+            "end": 1016.031,
+            "text": "HUH?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "0a6edbd3-88a6-46b3-b4bc-bcaa47e4f386",
+      "createdAt": "2026-12-19T21:15:08.847663Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "GET",
+        "startOffset": 26,
+        "endOffset": 29,
+        "cueIndex": 734,
+        "cueStart": 1001.502,
+        "cueEnd": 1003.105,
+        "cueText": "LUMPY, THEN I WANT YOU TO GET"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1005.158,
+        "bottomCueIndex": 734,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "GET",
+      "context": {
+        "bottom": [
+          {
+            "index": 724,
+            "start": 986.606,
+            "end": 990.179,
+            "text": "THE LUMPS, IF I DOTURN, IF I"
+          },
+          {
+            "index": 725,
+            "start": 990.179,
+            "end": 991.582,
+            "text": "BECOME LUMPY, LIKE THEM, I WANT"
+          },
+          {
+            "index": 726,
+            "start": 991.582,
+            "end": 992.416,
+            "text": "YOU TO --"
+          },
+          {
+            "index": 727,
+            "start": 992.416,
+            "end": 993.452,
+            "text": ">> Finn: IT'S NOT GONNA COME TO"
+          },
+          {
+            "index": 728,
+            "start": 993.452,
+            "end": 994.02,
+            "text": "THAT!"
+          },
+          {
+            "index": 729,
+            "start": 994.02,
+            "end": 995.456,
+            "text": "BUT IF IT DOES, I'LL BURY YOU"
+          },
+          {
+            "index": 730,
+            "start": 995.456,
+            "end": 997.059,
+            "text": "BENEATH THE NICEST, MOST"
+          },
+          {
+            "index": 731,
+            "start": 997.059,
+            "end": 997.761,
+            "text": "SHADIEST TREE."
+          },
+          {
+            "index": 732,
+            "start": 997.761,
+            "end": 999.598,
+            "text": ">> Jake: WHOA, WHOA, WHOA, WHOA!"
+          },
+          {
+            "index": 733,
+            "start": 999.598,
+            "end": 1001.502,
+            "text": "I'M SAYING THAT IFI GO TOTALLY"
+          },
+          {
+            "index": 734,
+            "start": 1001.502,
+            "end": 1003.105,
+            "text": "LUMPY, THEN I WANT YOU TO GET"
+          },
+          {
+            "index": 735,
+            "start": 1003.105,
+            "end": 1004.474,
+            "text": "USED TO LUMPY JAKE."
+          },
+          {
+            "index": 736,
+            "start": 1004.474,
+            "end": 1006.411,
+            "text": "WHAT DID YOU THINKI WAS SAYING?"
+          },
+          {
+            "index": 737,
+            "start": 1006.411,
+            "end": 1007.413,
+            "text": ">> Finn: OH, UM..."
+          },
+          {
+            "index": 738,
+            "start": 1007.413,
+            "end": 1008.115,
+            "text": "[ CHUCKLES NERVOUSLY ]"
+          },
+          {
+            "index": 739,
+            "start": 1008.115,
+            "end": 1010.019,
+            "text": "CAN'T THIS CAR GO ANY FASTER?!"
+          },
+          {
+            "index": 740,
+            "start": 1010.019,
+            "end": 1011.121,
+            "text": ">> WE'RE ALREADY HERE."
+          },
+          {
+            "index": 741,
+            "start": 1011.121,
+            "end": 1011.789,
+            "text": "HI, FINN."
+          },
+          {
+            "index": 742,
+            "start": 1011.789,
+            "end": 1013.458,
+            "text": ">> WE'VE BEEN HERE FOR, LIKE,"
+          },
+          {
+            "index": 743,
+            "start": 1013.458,
+            "end": 1014.528,
+            "text": "FIVE MINUTES."
+          },
+          {
+            "index": 744,
+            "start": 1014.528,
+            "end": 1015.429,
+            "text": ">> Finn: FINALLY!"
+          }
+        ]
+      }
     }
   ]
 }
