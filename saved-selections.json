@@ -199232,6 +199232,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "34c16398-c506-4ae0-9837-1347f670c994",
+      "createdAt": "2026-12-19T20:52:17.395169Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "WHAT'S UP",
+        "startOffset": 7,
+        "endOffset": 16,
+        "cueIndex": 469,
+        "cueStart": 646.391,
+        "cueEnd": 647.393,
+        "cueText": "I KNOW WHAT'S UP."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 648.503,
+        "bottomCueIndex": 469,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "WHAT'S UP",
+      "context": {
+        "bottom": [
+          {
+            "index": 459,
+            "start": 633.867,
+            "end": 634.869,
+            "text": ">> UNCLE CHEWY!"
+          },
+          {
+            "index": 460,
+            "start": 634.869,
+            "end": 635.771,
+            "text": ">> GRANDMA!"
+          },
+          {
+            "index": 461,
+            "start": 635.771,
+            "end": 637.741,
+            "text": ">> FORMER DEAD RELATIVE!"
+          },
+          {
+            "index": 462,
+            "start": 637.741,
+            "end": 638.877,
+            "text": ">> Jake: STARCHIE!"
+          },
+          {
+            "index": 463,
+            "start": 638.877,
+            "end": 639.779,
+            "text": ">> MORNIN'."
+          },
+          {
+            "index": 464,
+            "start": 639.779,
+            "end": 641.883,
+            "text": ">> Jake: MAN, YOU BROKE A ROYAL"
+          },
+          {
+            "index": 465,
+            "start": 641.883,
+            "end": 642.718,
+            "text": "PROMISE?"
+          },
+          {
+            "index": 466,
+            "start": 642.718,
+            "end": 643.72,
+            "text": "YOU'RE NUTS."
+          },
+          {
+            "index": 467,
+            "start": 643.72,
+            "end": 645.323,
+            "text": "ALL'S YOU HAD TO SAY WAS THAT IT"
+          },
+          {
+            "index": 468,
+            "start": 645.323,
+            "end": 646.391,
+            "text": "WAS A ROYAL SECRET."
+          },
+          {
+            "index": 469,
+            "start": 646.391,
+            "end": 647.393,
+            "text": "I KNOW WHAT'S UP."
+          },
+          {
+            "index": 470,
+            "start": 647.393,
+            "end": 648.93,
+            "text": ">> Bubblegum: I HOPE YOU GRASP"
+          },
+          {
+            "index": 471,
+            "start": 648.93,
+            "end": 650.233,
+            "text": "THE FULL CONSEQUENCES OF"
+          },
+          {
+            "index": 472,
+            "start": 650.233,
+            "end": 651.803,
+            "text": "BREAKING PROMISES."
+          },
+          {
+            "index": 473,
+            "start": 651.803,
+            "end": 652.838,
+            "text": ">> Finn: HECK YEAH!"
+          },
+          {
+            "index": 474,
+            "start": 652.838,
+            "end": 654.307,
+            "text": "IF I BREAK A ROYAL PROMISE, I"
+          },
+          {
+            "index": 475,
+            "start": 654.307,
+            "end": 655.677,
+            "text": "GET TO FIGHT ZOMBIES, THROW"
+          },
+          {
+            "index": 476,
+            "start": 655.677,
+            "end": 657.247,
+            "text": "SLUMBER PARTIES, AWAKE GUMBALL"
+          },
+          {
+            "index": 477,
+            "start": 657.247,
+            "end": 658.249,
+            "text": "GUARDIANS, AND -- AND --"
+          },
+          {
+            "index": 478,
+            "start": 658.249,
+            "end": 659.752,
+            "text": ">> Bubblegum: ALL RIGHT, ALL"
+          },
+          {
+            "index": 479,
+            "start": 659.752,
+            "end": 660.253,
+            "text": "RIGHT!"
+          }
+        ]
+      }
     }
   ]
 }
