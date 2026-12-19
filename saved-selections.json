@@ -198467,6 +198467,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "bbd3a472-06c2-4c77-8958-3d67cfff57cc",
+      "createdAt": "2026-12-19T20:45:48.328103Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "BETTER ONE",
+        "startOffset": 15,
+        "endOffset": 25,
+        "cueIndex": 422,
+        "cueStart": 575.751,
+        "cueEnd": 578.657,
+        "cueText": "I THOUGHT OF A BETTER ONE."
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 578.445,
+        "bottomCueIndex": 422,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "BETTER ONE",
+      "context": {
+        "bottom": [
+          {
+            "index": 412,
+            "start": 557.648,
+            "end": 559.484,
+            "text": ">> [ Robotic voice ] MATH"
+          },
+          {
+            "index": 413,
+            "start": 559.484,
+            "end": 561.155,
+            "text": "QUESTIONS! >> Finn: MATHEMATICAL!"
+          },
+          {
+            "index": 414,
+            "start": 561.155,
+            "end": 562.591,
+            "text": ">> Bubblegum: FINN, YOU'RE"
+          },
+          {
+            "index": 415,
+            "start": 562.591,
+            "end": 563.593,
+            "text": "TERRIBLE AT MATH."
+          },
+          {
+            "index": 416,
+            "start": 563.593,
+            "end": 564.227,
+            "text": ">> Finn: AWW!"
+          },
+          {
+            "index": 417,
+            "start": 564.227,
+            "end": 568.135,
+            "text": ">> NOW...SOLVE THIS!"
+          },
+          {
+            "index": 418,
+            "start": 568.135,
+            "end": 569.739,
+            "text": "[ FWOOM! ]"
+          },
+          {
+            "index": 419,
+            "start": 569.739,
+            "end": 571.843,
+            "text": "[ RAPID BEEPING ]"
+          },
+          {
+            "index": 420,
+            "start": 571.843,
+            "end": 573.647,
+            "text": ">> Finn: [ GROANS ]"
+          },
+          {
+            "index": 421,
+            "start": 573.647,
+            "end": 575.751,
+            "text": ">> OH. WAIT, WAIT."
+          },
+          {
+            "index": 422,
+            "start": 575.751,
+            "end": 578.657,
+            "text": "I THOUGHT OF A BETTER ONE."
+          },
+          {
+            "index": 423,
+            "start": 578.657,
+            "end": 580.359,
+            "text": "YES! \"2+2\"!"
+          },
+          {
+            "index": 424,
+            "start": 580.359,
+            "end": 582.798,
+            "text": ">> SOLVE IT OR DIE."
+          },
+          {
+            "index": 425,
+            "start": 582.798,
+            "end": 583.834,
+            "text": ">> Finn: UHH..."
+          },
+          {
+            "index": 426,
+            "start": 583.834,
+            "end": 585.604,
+            "text": "4...RIGHT?"
+          },
+          {
+            "index": 427,
+            "start": 585.604,
+            "end": 588.71,
+            "text": "[ BOTH LAUGH ]"
+          },
+          {
+            "index": 428,
+            "start": 588.71,
+            "end": 589.846,
+            "text": ">> OH. CORRECT."
+          },
+          {
+            "index": 429,
+            "start": 589.846,
+            "end": 591.649,
+            "text": "[ RATTLE! RATTLE! ]"
+          },
+          {
+            "index": 430,
+            "start": 591.649,
+            "end": 593.185,
+            "text": "[ SHATTER! SHATTER! ]"
+          },
+          {
+            "index": 431,
+            "start": 593.185,
+            "end": 594.387,
+            "text": ">> Finn: WHAT'S HAPPENING,"
+          },
+          {
+            "index": 432,
+            "start": 594.387,
+            "end": 595.122,
+            "text": "PRINCESS?"
+          }
+        ]
+      }
     }
   ]
 }
