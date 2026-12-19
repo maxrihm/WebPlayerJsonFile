@@ -199844,6 +199844,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "6eccbf12-8459-4245-a632-ea441f0f853d",
+      "createdAt": "2026-12-19T20:57:10.278050Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "OMINOUS",
+        "startOffset": 8,
+        "endOffset": 15,
+        "cueIndex": 539,
+        "cueStart": 739.21,
+        "cueEnd": 741.081,
+        "cueText": "NOTHING OMINOUS, THOUGH -- JUST"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 740.766,
+        "bottomCueIndex": 539,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "OMINOUS",
+      "context": {
+        "bottom": [
+          {
+            "index": 529,
+            "start": 727.855,
+            "end": 728.489,
+            "text": "OH, SNAP!"
+          },
+          {
+            "index": 530,
+            "start": 728.489,
+            "end": 729.224,
+            "text": "[ CRUNCH! ]"
+          },
+          {
+            "index": 531,
+            "start": 729.224,
+            "end": 730.226,
+            "text": ">> Jake: AAH!"
+          },
+          {
+            "index": 532,
+            "start": 730.226,
+            "end": 731.328,
+            "text": ">> [ Muffled ] AH, LAME."
+          },
+          {
+            "index": 533,
+            "start": 731.328,
+            "end": 732.497,
+            "text": "SORRY I BIT YOUR LEG."
+          },
+          {
+            "index": 534,
+            "start": 732.497,
+            "end": 734.167,
+            "text": ">> Jake: YOU'RE STILLBITING ME!"
+          },
+          {
+            "index": 535,
+            "start": 734.167,
+            "end": 735.737,
+            "text": ">> OH, MY GOSH. OH, RIGHT."
+          },
+          {
+            "index": 536,
+            "start": 735.737,
+            "end": 736.138,
+            "text": "SORRY."
+          },
+          {
+            "index": 537,
+            "start": 736.138,
+            "end": 737.775,
+            "text": ">> Finn: DUDE, YOUR LEG!"
+          },
+          {
+            "index": 538,
+            "start": 737.775,
+            "end": 739.21,
+            "text": ">> Jake: THIS IS...NEW."
+          },
+          {
+            "index": 539,
+            "start": 739.21,
+            "end": 741.081,
+            "text": "NOTHING OMINOUS, THOUGH -- JUST"
+          },
+          {
+            "index": 540,
+            "start": 741.081,
+            "end": 741.481,
+            "text": "A BUMP."
+          },
+          {
+            "index": 541,
+            "start": 741.481,
+            "end": 743.218,
+            "text": ">> NAH -- THAT'S NO BUMP."
+          },
+          {
+            "index": 542,
+            "start": 743.218,
+            "end": 744.855,
+            "text": "IT'S THE EARLY STAGE OF THE"
+          },
+          {
+            "index": 543,
+            "start": 744.855,
+            "end": 745.222,
+            "text": "LUMPS."
+          },
+          {
+            "index": 544,
+            "start": 745.222,
+            "end": 746.859,
+            "text": ">> Finn: IS IT SERIOUS?"
+          },
+          {
+            "index": 545,
+            "start": 746.859,
+            "end": 748.395,
+            "text": ">> IT JUST MEANS HE'S CHANGING"
+          },
+          {
+            "index": 546,
+            "start": 748.395,
+            "end": 750.099,
+            "text": "INTO A LUMPY SPACE GUY, ON"
+          },
+          {
+            "index": 547,
+            "start": 750.099,
+            "end": 751.268,
+            "text": "ACCOUNT OF MY BITE."
+          },
+          {
+            "index": 548,
+            "start": 751.268,
+            "end": 752.938,
+            "text": "IT'S JUST LIKE, UM, YOU KNOW,"
+          },
+          {
+            "index": 549,
+            "start": 752.938,
+            "end": 753.94,
+            "text": "WEREWOLF RULES."
+          }
+        ]
+      }
     }
   ]
 }
