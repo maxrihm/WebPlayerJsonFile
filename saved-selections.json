@@ -198314,6 +198314,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "f039b382-abe3-4d59-9a81-d717f624ccc7",
+      "createdAt": "2026-12-19T20:44:51.253458Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "OPTION",
+        "startOffset": 20,
+        "endOffset": 26,
+        "cueIndex": 406,
+        "cueStart": 546.726,
+        "cueEnd": 548.697,
+        "cueText": "ISN'T THERE ANOTHER OPTION?!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 548.155,
+        "bottomCueIndex": 406,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "OPTION",
+      "context": {
+        "bottom": [
+          {
+            "index": 396,
+            "start": 531.663,
+            "end": 532.698,
+            "text": "[ CRASH! ]"
+          },
+          {
+            "index": 397,
+            "start": 532.698,
+            "end": 533.8,
+            "text": "[ BOTH SCREAMING ]"
+          },
+          {
+            "index": 398,
+            "start": 533.8,
+            "end": 535.637,
+            "text": ">> [ Robotic voice ] FINN THE"
+          },
+          {
+            "index": 399,
+            "start": 535.637,
+            "end": 537.608,
+            "text": "HUMAN, YOU HAVE BROKEN A ROYAL"
+          },
+          {
+            "index": 400,
+            "start": 537.608,
+            "end": 540.213,
+            "text": "PROMISE, FOR WHICH THE PENALTY"
+          },
+          {
+            "index": 401,
+            "start": 540.213,
+            "end": 542.183,
+            "text": "IS TRIAL BY FIRE."
+          },
+          {
+            "index": 402,
+            "start": 542.183,
+            "end": 543.285,
+            "text": "[ FOOSH! ]"
+          },
+          {
+            "index": 403,
+            "start": 543.285,
+            "end": 544.756,
+            "text": ">> Finn: THAT'S STUPID."
+          },
+          {
+            "index": 404,
+            "start": 544.756,
+            "end": 545.624,
+            "text": ">> Bubblegum: WAIT!"
+          },
+          {
+            "index": 405,
+            "start": 545.624,
+            "end": 546.726,
+            "text": "HE'S MY FRIEND!"
+          },
+          {
+            "index": 406,
+            "start": 546.726,
+            "end": 548.697,
+            "text": "ISN'T THERE ANOTHER OPTION?!"
+          },
+          {
+            "index": 407,
+            "start": 548.697,
+            "end": 549.665,
+            "text": ">> YES."
+          },
+          {
+            "index": 408,
+            "start": 549.665,
+            "end": 551.301,
+            "text": "BECAUSE YOU CARE FOR THE"
+          },
+          {
+            "index": 409,
+            "start": 551.301,
+            "end": 553.673,
+            "text": "PROMISE-BREAKER, WE WILL GIVE"
+          },
+          {
+            "index": 410,
+            "start": 553.673,
+            "end": 555.143,
+            "text": "HIM A LESS-HOT TRIAL."
+          },
+          {
+            "index": 411,
+            "start": 555.143,
+            "end": 557.648,
+            "text": "YOU MUST NOW ANSWER..."
+          },
+          {
+            "index": 412,
+            "start": 557.648,
+            "end": 559.484,
+            "text": ">> [ Robotic voice ] MATH"
+          },
+          {
+            "index": 413,
+            "start": 559.484,
+            "end": 561.155,
+            "text": "QUESTIONS! >> Finn: MATHEMATICAL!"
+          },
+          {
+            "index": 414,
+            "start": 561.155,
+            "end": 562.591,
+            "text": ">> Bubblegum: FINN, YOU'RE"
+          },
+          {
+            "index": 415,
+            "start": 562.591,
+            "end": 563.593,
+            "text": "TERRIBLE AT MATH."
+          },
+          {
+            "index": 416,
+            "start": 563.593,
+            "end": 564.227,
+            "text": ">> Finn: AWW!"
+          }
+        ]
+      }
     }
   ]
 }
