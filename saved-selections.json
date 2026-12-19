@@ -204434,6 +204434,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "6b49179d-8287-4af4-938d-05a681b87405",
+      "createdAt": "2026-12-19T21:26:27.356940Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "DITCHED",
+        "startOffset": 12,
+        "endOffset": 19,
+        "cueIndex": 889,
+        "cueStart": 1201.969,
+        "cueEnd": 1203.639,
+        "cueText": "WE WERE ALL DITCHED HERE, JUST"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 1204.161,
+        "bottomCueIndex": 889,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "DITCHED",
+      "context": {
+        "bottom": [
+          {
+            "index": 879,
+            "start": 1191.214,
+            "end": 1192.784,
+            "text": ">> Finn: YEAH, THERE'S NO GIRL."
+          },
+          {
+            "index": 880,
+            "start": 1192.784,
+            "end": 1194.32,
+            "text": "BUT THERE ISSTILL TIME TO SAVE"
+          },
+          {
+            "index": 881,
+            "start": 1194.32,
+            "end": 1194.721,
+            "text": "JAKE."
+          },
+          {
+            "index": 882,
+            "start": 1194.721,
+            "end": 1195.857,
+            "text": "DO YOU GUYS KNOW WHERE"
+          },
+          {
+            "index": 883,
+            "start": 1195.857,
+            "end": 1196.692,
+            "text": "PROMCOMING IS?"
+          },
+          {
+            "index": 884,
+            "start": 1196.692,
+            "end": 1198.328,
+            "text": ">> PROMCOMING TAKES PLACE WAY"
+          },
+          {
+            "index": 885,
+            "start": 1198.328,
+            "end": 1199.33,
+            "text": "DOWN ON THAT LAND LUMP."
+          },
+          {
+            "index": 886,
+            "start": 1199.33,
+            "end": 1200.265,
+            "text": ">> Finn: AWESOME."
+          },
+          {
+            "index": 887,
+            "start": 1200.265,
+            "end": 1201.635,
+            "text": "DO ANY OF Y'ALL HAVE WHEELS?"
+          },
+          {
+            "index": 888,
+            "start": 1201.635,
+            "end": 1201.969,
+            "text": ">> NAH."
+          },
+          {
+            "index": 889,
+            "start": 1201.969,
+            "end": 1203.639,
+            "text": "WE WERE ALL DITCHED HERE, JUST"
+          },
+          {
+            "index": 890,
+            "start": 1203.639,
+            "end": 1204.24,
+            "text": "LIKE YOU."
+          },
+          {
+            "index": 891,
+            "start": 1204.24,
+            "end": 1205.61,
+            "text": ">> Finn: WELL, YOU THINK I COULD"
+          },
+          {
+            "index": 892,
+            "start": 1205.61,
+            "end": 1206.946,
+            "text": "MAKE IT TO THAT LAND LUMP IF I"
+          },
+          {
+            "index": 893,
+            "start": 1206.946,
+            "end": 1207.948,
+            "text": "JUMPED OFF THIS CLIFF?"
+          },
+          {
+            "index": 894,
+            "start": 1207.948,
+            "end": 1208.649,
+            "text": ">> YOU KIDDING?"
+          },
+          {
+            "index": 895,
+            "start": 1208.649,
+            "end": 1210.219,
+            "text": "A SMOOTHIE LIKE YOU WILL PLUMMET"
+          },
+          {
+            "index": 896,
+            "start": 1210.219,
+            "end": 1211.254,
+            "text": "RIGHT INTO THE ETERNAL VOID!"
+          },
+          {
+            "index": 897,
+            "start": 1211.254,
+            "end": 1212.323,
+            "text": ">> Finn: WHAT IF I WAS LUMPY?"
+          },
+          {
+            "index": 898,
+            "start": 1212.323,
+            "end": 1213.793,
+            "text": "COULD I FLOATOVER?"
+          },
+          {
+            "index": 899,
+            "start": 1213.793,
+            "end": 1214.327,
+            "text": ">> NO, NO!"
+          }
+        ]
+      }
     }
   ]
 }
