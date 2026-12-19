@@ -201833,6 +201833,159 @@
           }
         ]
       }
+    },
+    {
+      "id": "6b67a157-d19b-4b9c-8596-0ebd93ea7357",
+      "createdAt": "2026-12-19T21:13:15.698857Z",
+      "videoName": "Adventure Time",
+      "audioTrackName": "",
+      "selection": {
+        "rawText": "GRACIOUS",
+        "startOffset": 17,
+        "endOffset": 25,
+        "cueIndex": 721,
+        "cueStart": 982.196,
+        "cueEnd": 983.398,
+        "cueText": "[ Normal voice ] GRACIOUS!"
+      },
+      "bottomSubPath": "",
+      "capturedAt": {
+        "playbackTime": 983.39,
+        "bottomCueIndex": 721,
+        "topCueIndex": -1
+      },
+      "sourceUrl": "https:\/\/www.disneyplus.com\/play\/a69d6262-1e86-4437-a69c-3bd6806ec7f5",
+      "selectedText": "GRACIOUS",
+      "context": {
+        "bottom": [
+          {
+            "index": 711,
+            "start": 968.035,
+            "end": 969.404,
+            "text": ">> Finn: UGH. OKAY."
+          },
+          {
+            "index": 712,
+            "start": 969.404,
+            "end": 971.709,
+            "text": "LET'S GO! LET'S GO! LET'S GO!"
+          },
+          {
+            "index": 713,
+            "start": 971.709,
+            "end": 975.049,
+            "text": "[ UP-TEMPO MUSIC PLAYS ]"
+          },
+          {
+            "index": 714,
+            "start": 975.049,
+            "end": 976.384,
+            "text": ">> Jake: AW, FINN, THIS MUSIC"
+          },
+          {
+            "index": 715,
+            "start": 976.384,
+            "end": 977.086,
+            "text": "\"DUCKS,\" RIGHT?"
+          },
+          {
+            "index": 716,
+            "start": 977.086,
+            "end": 977.721,
+            "text": "[ WOBBLE! WOBBLE! ]"
+          },
+          {
+            "index": 717,
+            "start": 977.721,
+            "end": 979.324,
+            "text": "[ Lumpy voice ] AW, I LOVE THIS"
+          },
+          {
+            "index": 718,
+            "start": 979.324,
+            "end": 979.758,
+            "text": "SONG."
+          },
+          {
+            "index": 719,
+            "start": 979.758,
+            "end": 981.161,
+            "text": "WE SHOULD TOTALLY T.P."
+          },
+          {
+            "index": 720,
+            "start": 981.161,
+            "end": 982.196,
+            "text": "SHAWNDALA'S HOUSE."
+          },
+          {
+            "index": 721,
+            "start": 982.196,
+            "end": 983.398,
+            "text": "[ Normal voice ] GRACIOUS!"
+          },
+          {
+            "index": 722,
+            "start": 983.398,
+            "end": 984.4,
+            "text": "THAT WAS TERRIBLE!"
+          },
+          {
+            "index": 723,
+            "start": 984.4,
+            "end": 986.606,
+            "text": "FINN, IF YOU CAN'T SAVE ME FROM"
+          },
+          {
+            "index": 724,
+            "start": 986.606,
+            "end": 990.179,
+            "text": "THE LUMPS, IF I DOTURN, IF I"
+          },
+          {
+            "index": 725,
+            "start": 990.179,
+            "end": 991.582,
+            "text": "BECOME LUMPY, LIKE THEM, I WANT"
+          },
+          {
+            "index": 726,
+            "start": 991.582,
+            "end": 992.416,
+            "text": "YOU TO --"
+          },
+          {
+            "index": 727,
+            "start": 992.416,
+            "end": 993.452,
+            "text": ">> Finn: IT'S NOT GONNA COME TO"
+          },
+          {
+            "index": 728,
+            "start": 993.452,
+            "end": 994.02,
+            "text": "THAT!"
+          },
+          {
+            "index": 729,
+            "start": 994.02,
+            "end": 995.456,
+            "text": "BUT IF IT DOES, I'LL BURY YOU"
+          },
+          {
+            "index": 730,
+            "start": 995.456,
+            "end": 997.059,
+            "text": "BENEATH THE NICEST, MOST"
+          },
+          {
+            "index": 731,
+            "start": 997.059,
+            "end": 997.761,
+            "text": "SHADIEST TREE."
+          }
+        ]
+      }
     }
   ]
 }
