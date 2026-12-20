@@ -220398,6 +220398,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "954f03e7-4aa4-49db-b378-0f14cc88f3a8",
+      "createdAt": "2026-12-20T23:12:01.394081Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "RUSTLING",
+        "startOffset": 7,
+        "endOffset": 15,
+        "cueIndex": 514,
+        "cueStart": 2105.978,
+        "cueEnd": 2107.437,
+        "cueText": "[WINGS RUSTLING]"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2112.426,
+        "bottomCueIndex": 514,
+        "topCueIndex": -1
+      },
+      "selectedText": "RUSTLING",
+      "context": {
+        "bottom": [
+          {
+            "index": 504,
+            "start": 1987.61,
+            "end": 1989.82,
+            "text": "BOY 1: What's the matter? Don't you like snakes?"
+          },
+          {
+            "index": 505,
+            "start": 1989.988,
+            "end": 1991.655,
+            "text": "- You're in. SPAZ: Get away from me, okay?"
+          },
+          {
+            "index": 506,
+            "start": 1991.823,
+            "end": 1994.366,
+            "text": "BOY 2: Spaz, why don't you check your pockets?"
+          },
+          {
+            "index": 507,
+            "start": 1995.618,
+            "end": 1997.244,
+            "text": "Come on, Spaz. I have to brush my teeth."
+          },
+          {
+            "index": 508,
+            "start": 1997.412,
+            "end": 1999.121,
+            "text": "SPAZ: Hurry up, get off."
+          },
+          {
+            "index": 509,
+            "start": 1999.288,
+            "end": 2002.249,
+            "text": "Cut out that racket in there."
+          },
+          {
+            "index": 510,
+            "start": 2045.376,
+            "end": 2046.543,
+            "text": "BOY 1 [WHISPERING]: Let's go."
+          },
+          {
+            "index": 511,
+            "start": 2046.711,
+            "end": 2048.17,
+            "text": "[DOG BARKING]"
+          },
+          {
+            "index": 512,
+            "start": 2050.298,
+            "end": 2053.175,
+            "text": "BOY 2: Let's go, let's go, come on."
+          },
+          {
+            "index": 513,
+            "start": 2067.19,
+            "end": 2070.817,
+            "text": "BOY 3: Let's get out of here. BOY 4: Go. Shh."
+          },
+          {
+            "index": 514,
+            "start": 2105.978,
+            "end": 2107.437,
+            "text": "[WINGS RUSTLING]"
+          },
+          {
+            "index": 515,
+            "start": 2156.195,
+            "end": 2158.28,
+            "text": "[OWL HOOTING]"
+          },
+          {
+            "index": 516,
+            "start": 2163.286,
+            "end": 2165.495,
+            "text": "- Yarr! I'm a dead poet. MEEKS: Jesus, Charlie."
+          },
+          {
+            "index": 517,
+            "start": 2165.663,
+            "end": 2169.374,
+            "text": "CHARLIE: Guys, over here. Ha, ha, ha. MEEKS: You're funny. You're real funny."
+          },
+          {
+            "index": 518,
+            "start": 2170.126,
+            "end": 2171.877,
+            "text": "It's too wet."
+          },
+          {
+            "index": 519,
+            "start": 2172.044,
+            "end": 2173.837,
+            "text": "CHARLIE: God, you trying to smoke us out of here?"
+          },
+          {
+            "index": 520,
+            "start": 2174.005,
+            "end": 2175.922,
+            "text": "MEEKS: No, the smoke's going right up this opening."
+          },
+          {
+            "index": 521,
+            "start": 2176.09,
+            "end": 2178.008,
+            "text": "[PITTS YELLS AND BOYS LAUGHING]"
+          },
+          {
+            "index": 522,
+            "start": 2179.26,
+            "end": 2181.344,
+            "text": "NEIL: You okay? PITTS: Arghh."
+          },
+          {
+            "index": 523,
+            "start": 2181.512,
+            "end": 2183.805,
+            "text": "KNOX: Oh, God. MEEKS: Clod."
+          },
+          {
+            "index": 524,
+            "start": 2183.973,
+            "end": 2186.725,
+            "text": "NEIL: All right, all right, forget the fire. MEEKS: Forget it, forget it."
+          }
+        ]
+      }
     }
   ]
 }
