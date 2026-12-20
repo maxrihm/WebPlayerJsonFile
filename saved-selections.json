@@ -219790,6 +219790,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "8ba83efe-fd6c-48be-8e71-d51b7a74c879",
+      "createdAt": "2026-12-20T23:06:26.328016Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "swoon",
+        "startOffset": 49,
+        "endOffset": 54,
+        "cueIndex": 476,
+        "cueStart": 1892.307,
+        "cueEnd": 1895.684,
+        "cueText": "- Women swoon. Ha, ha, ha. KNOX: But why do they swoon?"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1894.902,
+        "bottomCueIndex": 476,
+        "topCueIndex": -1
+      },
+      "selectedText": "swoon",
+      "context": {
+        "bottom": [
+          {
+            "index": 466,
+            "start": 1869.325,
+            "end": 1871.201,
+            "text": "- Me too. - I don't know, Neil."
+          },
+          {
+            "index": 467,
+            "start": 1871.369,
+            "end": 1872.619,
+            "text": "What? Pitts."
+          },
+          {
+            "index": 468,
+            "start": 1872.829,
+            "end": 1874.663,
+            "text": "CHARLIE: Pittsie, come on. MEEKS: His grades are hurting."
+          },
+          {
+            "index": 469,
+            "start": 1874.831,
+            "end": 1877.666,
+            "text": "- You can help him, Meeks. - What is this, a midnight study group?"
+          },
+          {
+            "index": 470,
+            "start": 1877.834,
+            "end": 1880.168,
+            "text": "Forget it, you're coming. Meeks, your grades hurting too?"
+          },
+          {
+            "index": 471,
+            "start": 1880.336,
+            "end": 1882.671,
+            "text": "- I'll try anything once. - Except sex."
+          },
+          {
+            "index": 472,
+            "start": 1882.839,
+            "end": 1885.173,
+            "text": "CAMERON: I'm in as long as we're careful."
+          },
+          {
+            "index": 473,
+            "start": 1885.341,
+            "end": 1887.634,
+            "text": "- What about you, Knox? KNOX: I don't know, Charlie."
+          },
+          {
+            "index": 474,
+            "start": 1887.802,
+            "end": 1889.887,
+            "text": "Come on, Knox. It'll help you get Chris."
+          },
+          {
+            "index": 475,
+            "start": 1890.054,
+            "end": 1892.139,
+            "text": "Yeah? How?"
+          },
+          {
+            "index": 476,
+            "start": 1892.307,
+            "end": 1895.684,
+            "text": "- Women swoon. Ha, ha, ha. KNOX: But why do they swoon?"
+          },
+          {
+            "index": 477,
+            "start": 1895.852,
+            "end": 1899.313,
+            "text": "Charlie, tell me why they swoon. Charlie."
+          },
+          {
+            "index": 478,
+            "start": 1900.106,
+            "end": 1901.732,
+            "text": "NEIL [WHISPERING]: You're not listening."
+          },
+          {
+            "index": 479,
+            "start": 1901.9,
+            "end": 1904.318,
+            "text": "Look, you follow the stream to the waterfall."
+          },
+          {
+            "index": 480,
+            "start": 1904.527,
+            "end": 1906.111,
+            "text": "It's right there. It's got to be like..."
+          },
+          {
+            "index": 481,
+            "start": 1906.279,
+            "end": 1908.447,
+            "text": "CAMERON: I don't know, guys, it's starting to sound dangerous."
+          },
+          {
+            "index": 482,
+            "start": 1908.615,
+            "end": 1911.783,
+            "text": "- Well, why don't you stay home? - You're crazy."
+          },
+          {
+            "index": 483,
+            "start": 1912.368,
+            "end": 1916.288,
+            "text": "For God's sake, stop chattering and sit down."
+          },
+          {
+            "index": 484,
+            "start": 1916.915,
+            "end": 1918.999,
+            "text": "[WHISPERING]"
+          },
+          {
+            "index": 485,
+            "start": 1922.962,
+            "end": 1925.464,
+            "text": "NEIL: Todd, are you coming tonight? - No."
+          },
+          {
+            "index": 486,
+            "start": 1926.049,
+            "end": 1927.799,
+            "text": "Why not? You were there. You heard Keating."
+          }
+        ]
+      }
     }
   ]
 }
