@@ -213710,6 +213710,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "2ba8c245-00ad-4868-bcc4-f89b4b2a5c05",
+      "createdAt": "2026-12-20T22:41:45.270303Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Rip",
+        "startOffset": 0,
+        "endOffset": 3,
+        "cueIndex": 333,
+        "cueStart": 1409.282,
+        "cueEnd": 1411.951,
+        "cueText": "Rip, shred, tear. Rip it out."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1411.883,
+        "bottomCueIndex": 333,
+        "topCueIndex": -1
+      },
+      "selectedText": "Rip",
+      "context": {
+        "bottom": [
+          {
+            "index": 323,
+            "start": 1376.375,
+            "end": 1379.126,
+            "text": "Now, I want you to rip out that page."
+          },
+          {
+            "index": 324,
+            "start": 1380.629,
+            "end": 1383.547,
+            "text": "Go on. Rip out the entire page."
+          },
+          {
+            "index": 325,
+            "start": 1386.259,
+            "end": 1388.052,
+            "text": "You heard me. Rip it out."
+          },
+          {
+            "index": 326,
+            "start": 1388.22,
+            "end": 1390.805,
+            "text": "Rip it out."
+          },
+          {
+            "index": 327,
+            "start": 1391.473,
+            "end": 1393.516,
+            "text": "Go on. Rip it out."
+          },
+          {
+            "index": 328,
+            "start": 1395.477,
+            "end": 1397.311,
+            "text": "Thank you, Mr. Dalton."
+          },
+          {
+            "index": 329,
+            "start": 1397.521,
+            "end": 1401.148,
+            "text": "Tell you what, don't just tear out that page, tear out the entire introduction."
+          },
+          {
+            "index": 330,
+            "start": 1401.358,
+            "end": 1404.276,
+            "text": "I want it gone, history. Leave nothing of it."
+          },
+          {
+            "index": 331,
+            "start": 1404.486,
+            "end": 1405.986,
+            "text": "Rip it out. Rip."
+          },
+          {
+            "index": 332,
+            "start": 1406.154,
+            "end": 1408.697,
+            "text": "Be gone, J. Evans Pritchard, Ph. D."
+          },
+          {
+            "index": 333,
+            "start": 1409.282,
+            "end": 1411.951,
+            "text": "Rip, shred, tear. Rip it out."
+          },
+          {
+            "index": 334,
+            "start": 1412.119,
+            "end": 1415.037,
+            "text": "I want to hear nothing but ripping of Mr. Pritchard."
+          },
+          {
+            "index": 335,
+            "start": 1415.205,
+            "end": 1417.164,
+            "text": "We'll perforate it, put it on a roll."
+          },
+          {
+            "index": 336,
+            "start": 1417.666,
+            "end": 1420.709,
+            "text": "It's not the Bible. You're not gonna go to hell for this."
+          },
+          {
+            "index": 337,
+            "start": 1421.211,
+            "end": 1425.005,
+            "text": "Go on. Make a clean tear. I want nothing left of it."
+          },
+          {
+            "index": 338,
+            "start": 1425.173,
+            "end": 1426.799,
+            "text": "[STUDENTS CHATTERING]"
+          },
+          {
+            "index": 339,
+            "start": 1426.967,
+            "end": 1430.636,
+            "text": "- We shouldn't be doing this. - Rip, rip, rip."
+          },
+          {
+            "index": 340,
+            "start": 1430.846,
+            "end": 1432.012,
+            "text": "KEATING: Rip it out. Rip."
+          },
+          {
+            "index": 341,
+            "start": 1434.766,
+            "end": 1436.225,
+            "text": "BOY 1: Rip, rip."
+          },
+          {
+            "index": 342,
+            "start": 1438.27,
+            "end": 1440.02,
+            "text": "BOY 2: Yeah."
+          },
+          {
+            "index": 343,
+            "start": 1440.23,
+            "end": 1442.064,
+            "text": "BOY 3: Rip it out."
+          }
+        ]
+      }
     }
   ]
 }
