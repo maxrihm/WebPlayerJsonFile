@@ -210214,6 +210214,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "edc96fbb-ad8e-4712-88a6-885d348a6918",
+      "createdAt": "2026-12-20T22:19:46.719621Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "BUZZING",
+        "startOffset": 15,
+        "endOffset": 22,
+        "cueIndex": 286,
+        "cueStart": 1242.324,
+        "cueEnd": 1244.242,
+        "cueText": "[SQUEALING AND BUZZING]"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1245.035,
+        "bottomCueIndex": 286,
+        "topCueIndex": -1
+      },
+      "selectedText": "BUZZING",
+      "context": {
+        "bottom": [
+          {
+            "index": 276,
+            "start": 1214.755,
+            "end": 1217.673,
+            "text": "To Chet Danburry."
+          },
+          {
+            "index": 277,
+            "start": 1217.841,
+            "end": 1220.134,
+            "text": "- The guy could eat a football. - Too bad."
+          },
+          {
+            "index": 278,
+            "start": 1220.302,
+            "end": 1223.763,
+            "text": "Too bad? It's worse than too bad, Pitts, it's a tragedy."
+          },
+          {
+            "index": 279,
+            "start": 1223.931,
+            "end": 1226.39,
+            "text": "A girl this beautiful in love with such a jerk."
+          },
+          {
+            "index": 280,
+            "start": 1226.6,
+            "end": 1228.976,
+            "text": "All the good ones go for jerks, you know that."
+          },
+          {
+            "index": 281,
+            "start": 1229.186,
+            "end": 1232.271,
+            "text": "Yeah, forget her. Open your trig book and try and figure out Problem 5."
+          },
+          {
+            "index": 282,
+            "start": 1232.439,
+            "end": 1236.067,
+            "text": "I can't just forget her, Cameron. And I certainly can't think about trig."
+          },
+          {
+            "index": 283,
+            "start": 1236.652,
+            "end": 1237.693,
+            "text": "[RADIO SQUEALS]"
+          },
+          {
+            "index": 284,
+            "start": 1237.861,
+            "end": 1239.695,
+            "text": "- We got it. BOY 4: Turn that up."
+          },
+          {
+            "index": 285,
+            "start": 1239.863,
+            "end": 1242.114,
+            "text": "All right, gentlemen. Five minutes."
+          },
+          {
+            "index": 286,
+            "start": 1242.324,
+            "end": 1244.242,
+            "text": "[SQUEALING AND BUZZING]"
+          },
+          {
+            "index": 287,
+            "start": 1244.409,
+            "end": 1246.953,
+            "text": "- Let's go. - Did you see her naked?"
+          },
+          {
+            "index": 288,
+            "start": 1247.12,
+            "end": 1248.412,
+            "text": "Very funny, Dalton."
+          },
+          {
+            "index": 289,
+            "start": 1248.622,
+            "end": 1253.125,
+            "text": "That wouldn't be a radio in your lap, would it, Mr. Pitts?"
+          },
+          {
+            "index": 290,
+            "start": 1253.293,
+            "end": 1255.962,
+            "text": "No, sir. Science experiment."
+          },
+          {
+            "index": 291,
+            "start": 1257.422,
+            "end": 1259.09,
+            "text": "Radar."
+          },
+          {
+            "index": 292,
+            "start": 1263.512,
+            "end": 1267.556,
+            "text": "Gentlemen, open your texts to Page 21 of the introduction."
+          },
+          {
+            "index": 293,
+            "start": 1267.724,
+            "end": 1271.018,
+            "text": "Mr. Perry, will you read the opening paragraph of the preface,"
+          },
+          {
+            "index": 294,
+            "start": 1271.186,
+            "end": 1273.312,
+            "text": "entitled \"Understanding Poetry\"?"
+          },
+          {
+            "index": 295,
+            "start": 1274.69,
+            "end": 1279.527,
+            "text": "\"Understanding Poetry, by Dr. J. Evans Pritchard, Ph. D."
+          },
+          {
+            "index": 296,
+            "start": 1279.695,
+            "end": 1281.028,
+            "text": "To fully understand poetry,"
+          }
+        ]
+      }
     }
   ]
 }
