@@ -219486,6 +219486,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "3d51e38a-5ac0-4296-855e-ebf147681106",
+      "createdAt": "2026-12-20T23:04:53.070960Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "demerits",
+        "startOffset": 18,
+        "endOffset": 26,
+        "cueIndex": 456,
+        "cueStart": 1844.551,
+        "cueEnd": 1846.218,
+        "cueText": "You know how many demerits we're talking?"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1845.227,
+        "bottomCueIndex": 456,
+        "topCueIndex": -1
+      },
+      "selectedText": "demerits",
+      "context": {
+        "bottom": [
+          {
+            "index": 446,
+            "start": 1814.229,
+            "end": 1816.897,
+            "text": "Thank you, Mr. Perry, for this stroll down amnesia lane."
+          },
+          {
+            "index": 447,
+            "start": 1817.065,
+            "end": 1820.484,
+            "text": "Burn that. Especially my picture."
+          },
+          {
+            "index": 448,
+            "start": 1825.448,
+            "end": 1829.117,
+            "text": "- Dead Poets Society. CAMERON: What?"
+          },
+          {
+            "index": 449,
+            "start": 1829.285,
+            "end": 1831.37,
+            "text": "[BELL RINGING]"
+          },
+          {
+            "index": 450,
+            "start": 1833.54,
+            "end": 1834.832,
+            "text": "I say we go tonight."
+          },
+          {
+            "index": 451,
+            "start": 1834.999,
+            "end": 1836.083,
+            "text": "CHARLIE: Tonight? - Wait a minute."
+          },
+          {
+            "index": 452,
+            "start": 1836.251,
+            "end": 1838.669,
+            "text": "- Everybody in? - Where's this cave he's talking about?"
+          },
+          {
+            "index": 453,
+            "start": 1838.837,
+            "end": 1840.587,
+            "text": "It's beyond the stream. I know where it is."
+          },
+          {
+            "index": 454,
+            "start": 1840.755,
+            "end": 1842.381,
+            "text": "That's miles."
+          },
+          {
+            "index": 455,
+            "start": 1842.549,
+            "end": 1844.383,
+            "text": "- Sounds boring to me. - Don't go."
+          },
+          {
+            "index": 456,
+            "start": 1844.551,
+            "end": 1846.218,
+            "text": "You know how many demerits we're talking?"
+          },
+          {
+            "index": 457,
+            "start": 1846.386,
+            "end": 1847.886,
+            "text": "So don't come, please."
+          },
+          {
+            "index": 458,
+            "start": 1848.054,
+            "end": 1850.597,
+            "text": "Look, all I'm saying is that we have to be careful."
+          },
+          {
+            "index": 459,
+            "start": 1850.765,
+            "end": 1853.642,
+            "text": "- We can't get caught. - No shit, Sherlock."
+          },
+          {
+            "index": 460,
+            "start": 1853.852,
+            "end": 1856.562,
+            "text": "You boys there, hurry up."
+          },
+          {
+            "index": 461,
+            "start": 1856.729,
+            "end": 1858.564,
+            "text": "All right. Who's in?"
+          },
+          {
+            "index": 462,
+            "start": 1858.773,
+            "end": 1861.358,
+            "text": "- Come on, Neil, Hager's there... - Forget Hager. No."
+          },
+          {
+            "index": 463,
+            "start": 1861.526,
+            "end": 1863.193,
+            "text": "Who's in?"
+          },
+          {
+            "index": 464,
+            "start": 1864.07,
+            "end": 1865.153,
+            "text": "I'm in."
+          },
+          {
+            "index": 465,
+            "start": 1865.738,
+            "end": 1869.157,
+            "text": "HAGER: I'm warning you. Move."
+          },
+          {
+            "index": 466,
+            "start": 1869.325,
+            "end": 1871.201,
+            "text": "- Me too. - I don't know, Neil."
+          }
+        ]
+      }
     }
   ]
 }
