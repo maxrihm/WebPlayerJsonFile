@@ -214774,6 +214774,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "40f363a2-bdfb-4c37-a7b1-d5830efad806",
+      "createdAt": "2026-12-20T22:47:04.602678Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "business",
+        "startOffset": 25,
+        "endOffset": 33,
+        "cueIndex": 366,
+        "cueStart": 1514.971,
+        "cueEnd": 1519.266,
+        "cueText": "and go quietly about the business of achieving other ambitions. \""
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1516.498,
+        "bottomCueIndex": 366,
+        "topCueIndex": -1
+      },
+      "selectedText": "business",
+      "context": {
+        "bottom": [
+          {
+            "index": 356,
+            "start": 1481.98,
+            "end": 1485.483,
+            "text": "No. We'll not have that here. No more of Mr. J. Evans Pritchard."
+          },
+          {
+            "index": 357,
+            "start": 1485.65,
+            "end": 1489.153,
+            "text": "Now, in my class, you will learn to think for yourselves again."
+          },
+          {
+            "index": 358,
+            "start": 1489.321,
+            "end": 1492.823,
+            "text": "You will learn to savor words and language."
+          },
+          {
+            "index": 359,
+            "start": 1493.033,
+            "end": 1499.371,
+            "text": "No matter what anybody tells you, words and ideas can change the world."
+          },
+          {
+            "index": 360,
+            "start": 1499.539,
+            "end": 1502.917,
+            "text": "Now, I see that look in Mr. Pitts' eye, like 19th-century literature"
+          },
+          {
+            "index": 361,
+            "start": 1503.084,
+            "end": 1505.753,
+            "text": "has nothing to do with going to business school or medical school."
+          },
+          {
+            "index": 362,
+            "start": 1505.921,
+            "end": 1508.255,
+            "text": "Right? Maybe."
+          },
+          {
+            "index": 363,
+            "start": 1508.423,
+            "end": 1510.257,
+            "text": "Mr. Hopkins, you may agree with him, thinking,"
+          },
+          {
+            "index": 364,
+            "start": 1510.425,
+            "end": 1513.469,
+            "text": "\"Yes, we should simply study our Mr. Pritchard"
+          },
+          {
+            "index": 365,
+            "start": 1513.637,
+            "end": 1514.803,
+            "text": "and learn our rhyme and meter"
+          },
+          {
+            "index": 366,
+            "start": 1514.971,
+            "end": 1519.266,
+            "text": "and go quietly about the business of achieving other ambitions. \""
+          },
+          {
+            "index": 367,
+            "start": 1520.018,
+            "end": 1522.686,
+            "text": "I have a little secret for you. Huddle up."
+          },
+          {
+            "index": 368,
+            "start": 1522.854,
+            "end": 1524.647,
+            "text": "Huddle up."
+          },
+          {
+            "index": 369,
+            "start": 1532.656,
+            "end": 1536.158,
+            "text": "We don't read and write poetry because it's cute."
+          },
+          {
+            "index": 370,
+            "start": 1536.618,
+            "end": 1540.746,
+            "text": "We read and write poetry because we are members of the human race."
+          },
+          {
+            "index": 371,
+            "start": 1540.914,
+            "end": 1545.376,
+            "text": "And the human race is filled with passion."
+          },
+          {
+            "index": 372,
+            "start": 1546.002,
+            "end": 1549.338,
+            "text": "And medicine, law, business, engineering, these are noble pursuits,"
+          },
+          {
+            "index": 373,
+            "start": 1549.506,
+            "end": 1551.507,
+            "text": "and necessary to sustain life."
+          },
+          {
+            "index": 374,
+            "start": 1552.676,
+            "end": 1558.347,
+            "text": "But poetry, beauty, romance, love,"
+          },
+          {
+            "index": 375,
+            "start": 1558.515,
+            "end": 1560.891,
+            "text": "these are what we stay alive for."
+          },
+          {
+            "index": 376,
+            "start": 1561.476,
+            "end": 1563.561,
+            "text": "To quote from Whitman:"
+          }
+        ]
+      }
     }
   ]
 }
