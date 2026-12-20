@@ -208998,6 +208998,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "7847ba08-c409-4bdf-ac72-6653f56fb447",
+      "createdAt": "2026-12-20T22:12:27.602125Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "get that",
+        "startOffset": 29,
+        "endOffset": 37,
+        "cueIndex": 245,
+        "cueStart": 1121.954,
+        "cueEnd": 1123.287,
+        "cueText": "MRS. DANBURRY: Chet, can you get that?"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1124.433,
+        "bottomCueIndex": 245,
+        "topCueIndex": -1
+      },
+      "selectedText": "get that",
+      "context": {
+        "bottom": [
+          {
+            "index": 235,
+            "start": 1036.535,
+            "end": 1039.62,
+            "text": "KNOX: Friends of my dad's. They're probably in their 90s or something."
+          },
+          {
+            "index": 236,
+            "start": 1039.788,
+            "end": 1040.83,
+            "text": "Sounds great, doesn't it?"
+          },
+          {
+            "index": 237,
+            "start": 1040.998,
+            "end": 1042.874,
+            "text": "Anything's better than Hell-ton hash, Knox."
+          },
+          {
+            "index": 238,
+            "start": 1043.042,
+            "end": 1045.918,
+            "text": "CHARLIE: I'll second that. KNOX: Yeah, we'll see."
+          },
+          {
+            "index": 239,
+            "start": 1046.086,
+            "end": 1049.422,
+            "text": "Hey. Coming to the study group tonight?"
+          },
+          {
+            "index": 240,
+            "start": 1049.59,
+            "end": 1053.551,
+            "text": "Uh, no. No, I've got some history I want to do."
+          },
+          {
+            "index": 241,
+            "start": 1053.719,
+            "end": 1055.47,
+            "text": "Suit yourself."
+          },
+          {
+            "index": 242,
+            "start": 1089.963,
+            "end": 1092.09,
+            "text": "Ready, Overstreet?"
+          },
+          {
+            "index": 243,
+            "start": 1093.634,
+            "end": 1095.551,
+            "text": "Ready to go, sir."
+          },
+          {
+            "index": 244,
+            "start": 1120.536,
+            "end": 1121.786,
+            "text": "[DOORBELL RINGS]"
+          },
+          {
+            "index": 245,
+            "start": 1121.954,
+            "end": 1123.287,
+            "text": "MRS. DANBURRY: Chet, can you get that?"
+          },
+          {
+            "index": 246,
+            "start": 1123.455,
+            "end": 1125.498,
+            "text": "CHET: Can't, Mom. CHRIS: I'll get it."
+          },
+          {
+            "index": 247,
+            "start": 1131.922,
+            "end": 1133.005,
+            "text": "Can I help you?"
+          },
+          {
+            "index": 248,
+            "start": 1133.966,
+            "end": 1137.51,
+            "text": "Hi. Knox Overstreet. Uh..."
+          },
+          {
+            "index": 249,
+            "start": 1137.678,
+            "end": 1140.388,
+            "text": "- Dr. Hager. CHRIS: Hi."
+          },
+          {
+            "index": 250,
+            "start": 1141.056,
+            "end": 1144.308,
+            "text": "- This is the Danburrys', right? - Are you here to see Chet?"
+          },
+          {
+            "index": 251,
+            "start": 1144.935,
+            "end": 1147.061,
+            "text": "- Mrs. Danburry? - No."
+          },
+          {
+            "index": 252,
+            "start": 1147.229,
+            "end": 1150.022,
+            "text": "Sorry. Thank you, Chris. I'm Mrs. Danburry."
+          },
+          {
+            "index": 253,
+            "start": 1150.232,
+            "end": 1152.024,
+            "text": "- You must be Knox. - Yes."
+          },
+          {
+            "index": 254,
+            "start": 1152.192,
+            "end": 1154.193,
+            "text": "MRS. DANBURRY: Back by 9? Please, come on in."
+          },
+          {
+            "index": 255,
+            "start": 1154.361,
+            "end": 1155.862,
+            "text": "CHET: Chris, come on. What are you doing?"
+          }
+        ]
+      }
     }
   ]
 }
