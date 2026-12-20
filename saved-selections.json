@@ -209758,6 +209758,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "992a5a17-50ef-4081-9a93-cf281f2219c4",
+      "createdAt": "2026-12-20T22:17:20.539956Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "hogging",
+        "startOffset": 52,
+        "endOffset": 59,
+        "cueIndex": 267,
+        "cueStart": 1184.349,
+        "cueEnd": 1187.685,
+        "cueText": "BOY 3: Do you think I can get in there? You've been hogging it all day."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1187.194,
+        "bottomCueIndex": 267,
+        "topCueIndex": -1
+      },
+      "selectedText": "hogging",
+      "context": {
+        "bottom": [
+          {
+            "index": 257,
+            "start": 1158.073,
+            "end": 1160.241,
+            "text": "- How are you? Joe Danburry. - Nice to meet you, sir."
+          },
+          {
+            "index": 258,
+            "start": 1160.409,
+            "end": 1162.618,
+            "text": "Well, he's the spitting image of his father, isn't he?"
+          },
+          {
+            "index": 259,
+            "start": 1162.786,
+            "end": 1164.12,
+            "text": "- How is he? Come on in. CHET: Chris."
+          },
+          {
+            "index": 260,
+            "start": 1164.288,
+            "end": 1165.955,
+            "text": "He's great. He just did a big case for GM."
+          },
+          {
+            "index": 261,
+            "start": 1166.123,
+            "end": 1167.874,
+            "text": "- I know where you're headed. CHRIS: I'm coming."
+          },
+          {
+            "index": 262,
+            "start": 1168.041,
+            "end": 1169.292,
+            "text": "Like father, like son, huh?"
+          },
+          {
+            "index": 263,
+            "start": 1173.088,
+            "end": 1174.255,
+            "text": "- Yes. - Bishop to queen six."
+          },
+          {
+            "index": 264,
+            "start": 1174.423,
+            "end": 1177.133,
+            "text": "BOY 1: All right, I think that's good. BOY 2: Another game?"
+          },
+          {
+            "index": 265,
+            "start": 1178.844,
+            "end": 1181.304,
+            "text": "Just replace these numbers here with X... For X and Y."
+          },
+          {
+            "index": 266,
+            "start": 1181.471,
+            "end": 1184.14,
+            "text": "- Of course. - Of course, so, what's the problem?"
+          },
+          {
+            "index": 267,
+            "start": 1184.349,
+            "end": 1187.685,
+            "text": "BOY 3: Do you think I can get in there? You've been hogging it all day."
+          },
+          {
+            "index": 268,
+            "start": 1188.312,
+            "end": 1189.854,
+            "text": "How was dinner?"
+          },
+          {
+            "index": 269,
+            "start": 1190.022,
+            "end": 1191.272,
+            "text": "Huh?"
+          },
+          {
+            "index": 270,
+            "start": 1191.732,
+            "end": 1193.566,
+            "text": "CHARLIE: How was dinner?"
+          },
+          {
+            "index": 271,
+            "start": 1194.318,
+            "end": 1196.277,
+            "text": "Terrible."
+          },
+          {
+            "index": 272,
+            "start": 1197.112,
+            "end": 1200.031,
+            "text": "- Awful. CHARLIE: Why? What happened?"
+          },
+          {
+            "index": 273,
+            "start": 1203.535,
+            "end": 1210.041,
+            "text": "Tonight I met the most beautiful girl I have ever seen in my entire life."
+          },
+          {
+            "index": 274,
+            "start": 1210.25,
+            "end": 1212.46,
+            "text": "Are you crazy? What's wrong with that?"
+          },
+          {
+            "index": 275,
+            "start": 1212.628,
+            "end": 1214.587,
+            "text": "KNOX: She's practically engaged."
+          },
+          {
+            "index": 276,
+            "start": 1214.755,
+            "end": 1217.673,
+            "text": "To Chet Danburry."
+          },
+          {
+            "index": 277,
+            "start": 1217.841,
+            "end": 1220.134,
+            "text": "- The guy could eat a football. - Too bad."
+          }
+        ]
+      }
     }
   ]
 }
