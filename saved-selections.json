@@ -216446,6 +216446,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "21043e54-7352-4873-8dbd-8fcd596a7d09",
+      "createdAt": "2026-12-20T22:52:34.652806Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "grateful",
+        "startOffset": 61,
+        "endOffset": 69,
+        "cueIndex": 386,
+        "cueStart": 1609.399,
+        "cueEnd": 1615.195,
+        "cueText": "For what we are about to receive, may the Lord make us truly grateful."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1614.78,
+        "bottomCueIndex": 386,
+        "topCueIndex": -1
+      },
+      "selectedText": "grateful",
+      "context": {
+        "bottom": [
+          {
+            "index": 376,
+            "start": 1561.476,
+            "end": 1563.561,
+            "text": "To quote from Whitman:"
+          },
+          {
+            "index": 377,
+            "start": 1564.062,
+            "end": 1568.774,
+            "text": "O me! O life! Of the questions of these recurring;"
+          },
+          {
+            "index": 378,
+            "start": 1568.942,
+            "end": 1571.11,
+            "text": "Of the endless trains of the faithless..."
+          },
+          {
+            "index": 379,
+            "start": 1571.653,
+            "end": 1573.487,
+            "text": "Of cities filled with the foolish;"
+          },
+          {
+            "index": 380,
+            "start": 1573.655,
+            "end": 1577.825,
+            "text": "What good amid these, O me, O life?"
+          },
+          {
+            "index": 381,
+            "start": 1577.993,
+            "end": 1579.41,
+            "text": "Answer."
+          },
+          {
+            "index": 382,
+            "start": 1579.578,
+            "end": 1581.62,
+            "text": "That you are here..."
+          },
+          {
+            "index": 383,
+            "start": 1581.788,
+            "end": 1585.958,
+            "text": "That life exists, and identity;"
+          },
+          {
+            "index": 384,
+            "start": 1586.459,
+            "end": 1599.555,
+            "text": "That the powerful play goes on And you may contribute a verse."
+          },
+          {
+            "index": 385,
+            "start": 1603.768,
+            "end": 1605.269,
+            "text": "What will your verse be?"
+          },
+          {
+            "index": 386,
+            "start": 1609.399,
+            "end": 1615.195,
+            "text": "For what we are about to receive, may the Lord make us truly grateful."
+          },
+          {
+            "index": 387,
+            "start": 1615.363,
+            "end": 1617.656,
+            "text": "Amen."
+          },
+          {
+            "index": 388,
+            "start": 1621.953,
+            "end": 1624.038,
+            "text": "[PEOPLE CHATTERING]"
+          },
+          {
+            "index": 389,
+            "start": 1629.252,
+            "end": 1631.92,
+            "text": "Quite an interesting class you gave today, Mr. Keating."
+          },
+          {
+            "index": 390,
+            "start": 1632.088,
+            "end": 1633.714,
+            "text": "Sorry if I shocked you, Mr. McAllister."
+          },
+          {
+            "index": 391,
+            "start": 1633.882,
+            "end": 1636.091,
+            "text": "There's no need to apologize. It was very fascinating."
+          },
+          {
+            "index": 392,
+            "start": 1636.259,
+            "end": 1639.803,
+            "text": "- Misguided though it was. - You think so?"
+          },
+          {
+            "index": 393,
+            "start": 1639.971,
+            "end": 1643.223,
+            "text": "You take a big risk by encouraging them to become artists, John."
+          },
+          {
+            "index": 394,
+            "start": 1643.391,
+            "end": 1647.144,
+            "text": "When they realize that they're not Rembrandts, Shakespeares or Mozarts,"
+          },
+          {
+            "index": 395,
+            "start": 1647.312,
+            "end": 1648.604,
+            "text": "they'll hate you for it."
+          },
+          {
+            "index": 396,
+            "start": 1648.772,
+            "end": 1652.107,
+            "text": "We're not talking artists, George, we're talking free thinkers."
+          }
+        ]
+      }
     }
   ]
 }
