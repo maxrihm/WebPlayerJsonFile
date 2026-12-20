@@ -208846,6 +208846,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "d6ad2693-8494-41c1-a3b4-60937fbf0d5b",
+      "createdAt": "2026-12-20T22:11:01.079519Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Suit yourself",
+        "startOffset": 0,
+        "endOffset": 13,
+        "cueIndex": 241,
+        "cueStart": 1053.719,
+        "cueEnd": 1055.47,
+        "cueText": "Suit yourself."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1054.77,
+        "bottomCueIndex": 241,
+        "topCueIndex": -1
+      },
+      "selectedText": "Suit yourself",
+      "context": {
+        "bottom": [
+          {
+            "index": 231,
+            "start": 1027.818,
+            "end": 1029.777,
+            "text": "- What? - I can't make it, guys."
+          },
+          {
+            "index": 232,
+            "start": 1029.945,
+            "end": 1032.697,
+            "text": "I have to have dinner at the Danburrys' house tonight."
+          },
+          {
+            "index": 233,
+            "start": 1032.865,
+            "end": 1034.365,
+            "text": "PITTS: The Danburrys? Who are the Danburrys?"
+          },
+          {
+            "index": 234,
+            "start": 1034.533,
+            "end": 1036.367,
+            "text": "CAMERON: Big alums. How'd you swing that?"
+          },
+          {
+            "index": 235,
+            "start": 1036.535,
+            "end": 1039.62,
+            "text": "KNOX: Friends of my dad's. They're probably in their 90s or something."
+          },
+          {
+            "index": 236,
+            "start": 1039.788,
+            "end": 1040.83,
+            "text": "Sounds great, doesn't it?"
+          },
+          {
+            "index": 237,
+            "start": 1040.998,
+            "end": 1042.874,
+            "text": "Anything's better than Hell-ton hash, Knox."
+          },
+          {
+            "index": 238,
+            "start": 1043.042,
+            "end": 1045.918,
+            "text": "CHARLIE: I'll second that. KNOX: Yeah, we'll see."
+          },
+          {
+            "index": 239,
+            "start": 1046.086,
+            "end": 1049.422,
+            "text": "Hey. Coming to the study group tonight?"
+          },
+          {
+            "index": 240,
+            "start": 1049.59,
+            "end": 1053.551,
+            "text": "Uh, no. No, I've got some history I want to do."
+          },
+          {
+            "index": 241,
+            "start": 1053.719,
+            "end": 1055.47,
+            "text": "Suit yourself."
+          },
+          {
+            "index": 242,
+            "start": 1089.963,
+            "end": 1092.09,
+            "text": "Ready, Overstreet?"
+          },
+          {
+            "index": 243,
+            "start": 1093.634,
+            "end": 1095.551,
+            "text": "Ready to go, sir."
+          },
+          {
+            "index": 244,
+            "start": 1120.536,
+            "end": 1121.786,
+            "text": "[DOORBELL RINGS]"
+          },
+          {
+            "index": 245,
+            "start": 1121.954,
+            "end": 1123.287,
+            "text": "MRS. DANBURRY: Chet, can you get that?"
+          },
+          {
+            "index": 246,
+            "start": 1123.455,
+            "end": 1125.498,
+            "text": "CHET: Can't, Mom. CHRIS: I'll get it."
+          },
+          {
+            "index": 247,
+            "start": 1131.922,
+            "end": 1133.005,
+            "text": "Can I help you?"
+          },
+          {
+            "index": 248,
+            "start": 1133.966,
+            "end": 1137.51,
+            "text": "Hi. Knox Overstreet. Uh..."
+          },
+          {
+            "index": 249,
+            "start": 1137.678,
+            "end": 1140.388,
+            "text": "- Dr. Hager. CHRIS: Hi."
+          },
+          {
+            "index": 250,
+            "start": 1141.056,
+            "end": 1144.308,
+            "text": "- This is the Danburrys', right? - Are you here to see Chet?"
+          },
+          {
+            "index": 251,
+            "start": 1144.935,
+            "end": 1147.061,
+            "text": "- Mrs. Danburry? - No."
+          }
+        ]
+      }
     }
   ]
 }
