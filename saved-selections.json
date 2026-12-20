@@ -216598,6 +216598,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "8b84f90c-6999-4f45-b132-ef12facc789b",
+      "createdAt": "2026-12-20T22:53:00.919288Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "fascinating",
+        "startOffset": 42,
+        "endOffset": 53,
+        "cueIndex": 391,
+        "cueStart": 1633.882,
+        "cueEnd": 1636.091,
+        "cueText": "There's no need to apologize. It was very fascinating."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1635.712,
+        "bottomCueIndex": 391,
+        "topCueIndex": -1
+      },
+      "selectedText": "fascinating",
+      "context": {
+        "bottom": [
+          {
+            "index": 381,
+            "start": 1577.993,
+            "end": 1579.41,
+            "text": "Answer."
+          },
+          {
+            "index": 382,
+            "start": 1579.578,
+            "end": 1581.62,
+            "text": "That you are here..."
+          },
+          {
+            "index": 383,
+            "start": 1581.788,
+            "end": 1585.958,
+            "text": "That life exists, and identity;"
+          },
+          {
+            "index": 384,
+            "start": 1586.459,
+            "end": 1599.555,
+            "text": "That the powerful play goes on And you may contribute a verse."
+          },
+          {
+            "index": 385,
+            "start": 1603.768,
+            "end": 1605.269,
+            "text": "What will your verse be?"
+          },
+          {
+            "index": 386,
+            "start": 1609.399,
+            "end": 1615.195,
+            "text": "For what we are about to receive, may the Lord make us truly grateful."
+          },
+          {
+            "index": 387,
+            "start": 1615.363,
+            "end": 1617.656,
+            "text": "Amen."
+          },
+          {
+            "index": 388,
+            "start": 1621.953,
+            "end": 1624.038,
+            "text": "[PEOPLE CHATTERING]"
+          },
+          {
+            "index": 389,
+            "start": 1629.252,
+            "end": 1631.92,
+            "text": "Quite an interesting class you gave today, Mr. Keating."
+          },
+          {
+            "index": 390,
+            "start": 1632.088,
+            "end": 1633.714,
+            "text": "Sorry if I shocked you, Mr. McAllister."
+          },
+          {
+            "index": 391,
+            "start": 1633.882,
+            "end": 1636.091,
+            "text": "There's no need to apologize. It was very fascinating."
+          },
+          {
+            "index": 392,
+            "start": 1636.259,
+            "end": 1639.803,
+            "text": "- Misguided though it was. - You think so?"
+          },
+          {
+            "index": 393,
+            "start": 1639.971,
+            "end": 1643.223,
+            "text": "You take a big risk by encouraging them to become artists, John."
+          },
+          {
+            "index": 394,
+            "start": 1643.391,
+            "end": 1647.144,
+            "text": "When they realize that they're not Rembrandts, Shakespeares or Mozarts,"
+          },
+          {
+            "index": 395,
+            "start": 1647.312,
+            "end": 1648.604,
+            "text": "they'll hate you for it."
+          },
+          {
+            "index": 396,
+            "start": 1648.772,
+            "end": 1652.107,
+            "text": "We're not talking artists, George, we're talking free thinkers."
+          },
+          {
+            "index": 397,
+            "start": 1652.275,
+            "end": 1654.777,
+            "text": "Free thinkers at 17?"
+          },
+          {
+            "index": 398,
+            "start": 1655.111,
+            "end": 1656.737,
+            "text": "Funny, I never pegged you as a cynic."
+          },
+          {
+            "index": 399,
+            "start": 1659.407,
+            "end": 1661.45,
+            "text": "Not a cynic."
+          },
+          {
+            "index": 400,
+            "start": 1662.035,
+            "end": 1663.869,
+            "text": "A realist."
+          },
+          {
+            "index": 401,
+            "start": 1664.871,
+            "end": 1668.29,
+            "text": "Show me the heart Unfettered by foolish dreams"
+          }
+        ]
+      }
     }
   ]
 }
