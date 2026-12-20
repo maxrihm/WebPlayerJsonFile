@@ -211582,6 +211582,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "08ed19fb-c22e-4536-a6ce-4977c9752dfe",
+      "createdAt": "2026-12-20T22:34:40.520804Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "perfection",
+        "startOffset": 30,
+        "endOffset": 40,
+        "cueIndex": 301,
+        "cueStart": 1292.541,
+        "cueEnd": 1295.001,
+        "cueText": "Question one rates the poem's perfection."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1295.281,
+        "bottomCueIndex": 301,
+        "topCueIndex": -1
+      },
+      "selectedText": "perfection",
+      "context": {
+        "bottom": [
+          {
+            "index": 291,
+            "start": 1257.422,
+            "end": 1259.09,
+            "text": "Radar."
+          },
+          {
+            "index": 292,
+            "start": 1263.512,
+            "end": 1267.556,
+            "text": "Gentlemen, open your texts to Page 21 of the introduction."
+          },
+          {
+            "index": 293,
+            "start": 1267.724,
+            "end": 1271.018,
+            "text": "Mr. Perry, will you read the opening paragraph of the preface,"
+          },
+          {
+            "index": 294,
+            "start": 1271.186,
+            "end": 1273.312,
+            "text": "entitled \"Understanding Poetry\"?"
+          },
+          {
+            "index": 295,
+            "start": 1274.69,
+            "end": 1279.527,
+            "text": "\"Understanding Poetry, by Dr. J. Evans Pritchard, Ph. D."
+          },
+          {
+            "index": 296,
+            "start": 1279.695,
+            "end": 1281.028,
+            "text": "To fully understand poetry,"
+          },
+          {
+            "index": 297,
+            "start": 1281.196,
+            "end": 1285.324,
+            "text": "we must first be fluent with its meter, rhyme and figures of speech,"
+          },
+          {
+            "index": 298,
+            "start": 1285.492,
+            "end": 1286.909,
+            "text": "then ask two questions."
+          },
+          {
+            "index": 299,
+            "start": 1287.077,
+            "end": 1289.704,
+            "text": "One: How artfully has the objective of the poem been rendered?"
+          },
+          {
+            "index": 300,
+            "start": 1289.871,
+            "end": 1292.373,
+            "text": "And two: How important is that objective?"
+          },
+          {
+            "index": 301,
+            "start": 1292.541,
+            "end": 1295.001,
+            "text": "Question one rates the poem's perfection."
+          },
+          {
+            "index": 302,
+            "start": 1295.168,
+            "end": 1297.169,
+            "text": "Question two rates its importance."
+          },
+          {
+            "index": 303,
+            "start": 1297.337,
+            "end": 1299.547,
+            "text": "And once these questions have been answered,"
+          },
+          {
+            "index": 304,
+            "start": 1299.715,
+            "end": 1303.342,
+            "text": "determining the poem's greatness becomes a relatively simple matter."
+          },
+          {
+            "index": 305,
+            "start": 1303.51,
+            "end": 1308.097,
+            "text": "If the poem's score for perfection is plotted on the horizontal of a graph,"
+          },
+          {
+            "index": 306,
+            "start": 1308.265,
+            "end": 1311.934,
+            "text": "and its importance is plotted on the vertical,"
+          },
+          {
+            "index": 307,
+            "start": 1312.394,
+            "end": 1315.646,
+            "text": "then calculating the total area of the poem"
+          },
+          {
+            "index": 308,
+            "start": 1315.814,
+            "end": 1317.732,
+            "text": "yields the measure of its greatness."
+          },
+          {
+            "index": 309,
+            "start": 1321.278,
+            "end": 1325.698,
+            "text": "A sonnet by Byron might score high on the vertical,"
+          },
+          {
+            "index": 310,
+            "start": 1325.866,
+            "end": 1328.784,
+            "text": "but only average on the horizontal."
+          },
+          {
+            "index": 311,
+            "start": 1328.952,
+            "end": 1330.828,
+            "text": "A Shakespearean sonnet, on the other hand,"
+          }
+        ]
+      }
     }
   ]
 }
