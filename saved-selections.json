@@ -217662,6 +217662,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "b90a94bb-f567-4329-b494-8980e369a30d",
+      "createdAt": "2026-12-20T22:59:13.503545Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "would look too favorably upon that",
+        "startOffset": 35,
+        "endOffset": 69,
+        "cueIndex": 429,
+        "cueStart": 1752.917,
+        "cueEnd": 1756.295,
+        "cueText": "I doubt the present administration would look too favorably upon that."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1754.951,
+        "bottomCueIndex": 429,
+        "topCueIndex": -1
+      },
+      "selectedText": "would look too favorably upon that",
+      "context": {
+        "bottom": [
+          {
+            "index": 419,
+            "start": 1724.472,
+            "end": 1725.681,
+            "text": "Say something."
+          },
+          {
+            "index": 420,
+            "start": 1725.849,
+            "end": 1727.099,
+            "text": "O Captain, My Captain?"
+          },
+          {
+            "index": 421,
+            "start": 1727.976,
+            "end": 1729.017,
+            "text": "Gentlemen."
+          },
+          {
+            "index": 422,
+            "start": 1729.185,
+            "end": 1730.227,
+            "text": "[BOYS LAUGHING]"
+          },
+          {
+            "index": 423,
+            "start": 1730.395,
+            "end": 1733.397,
+            "text": "NEIL: We were just looking in your old annual."
+          },
+          {
+            "index": 424,
+            "start": 1733.69,
+            "end": 1735.733,
+            "text": "Oh, my God."
+          },
+          {
+            "index": 425,
+            "start": 1736.443,
+            "end": 1738.402,
+            "text": "No, that's not me."
+          },
+          {
+            "index": 426,
+            "start": 1740.113,
+            "end": 1742.239,
+            "text": "Stanley \"The Tool\" Wilson."
+          },
+          {
+            "index": 427,
+            "start": 1744.2,
+            "end": 1746.034,
+            "text": "[CHUCKLING]"
+          },
+          {
+            "index": 428,
+            "start": 1746.202,
+            "end": 1748.454,
+            "text": "- God. - What was the Dead Poets Society?"
+          },
+          {
+            "index": 429,
+            "start": 1752.917,
+            "end": 1756.295,
+            "text": "I doubt the present administration would look too favorably upon that."
+          },
+          {
+            "index": 430,
+            "start": 1756.838,
+            "end": 1759.089,
+            "text": "Why? What was it?"
+          },
+          {
+            "index": 431,
+            "start": 1762.177,
+            "end": 1764.803,
+            "text": "Gentlemen, can you keep a secret?"
+          },
+          {
+            "index": 432,
+            "start": 1765.305,
+            "end": 1766.972,
+            "text": "Sure."
+          },
+          {
+            "index": 433,
+            "start": 1768.808,
+            "end": 1773.854,
+            "text": "The Dead Poets were dedicated to sucking the marrow out of life."
+          },
+          {
+            "index": 434,
+            "start": 1774.022,
+            "end": 1777.566,
+            "text": "That's a phrase from Thoreau we would invoke at the beginning of every meeting."
+          },
+          {
+            "index": 435,
+            "start": 1777.734,
+            "end": 1780.152,
+            "text": "See, we would gather at the old Indian cave"
+          },
+          {
+            "index": 436,
+            "start": 1780.32,
+            "end": 1784.615,
+            "text": "and take turns reading from Thoreau, Whitman, Shelley, the biggies."
+          },
+          {
+            "index": 437,
+            "start": 1785.325,
+            "end": 1786.492,
+            "text": "Even some of our own verse."
+          },
+          {
+            "index": 438,
+            "start": 1786.701,
+            "end": 1790.245,
+            "text": "And in the enchantment of the moment, we'd let poetry work its magic."
+          },
+          {
+            "index": 439,
+            "start": 1790.455,
+            "end": 1793.499,
+            "text": "You mean it was a bunch of guys sitting around reading poetry?"
+          }
+        ]
+      }
     }
   ]
 }
