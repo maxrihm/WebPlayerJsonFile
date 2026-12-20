@@ -220246,6 +220246,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "07f407d3-5880-4da7-ae40-449b275ee6f0",
+      "createdAt": "2026-12-20T23:09:46.365992Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Cut out",
+        "startOffset": 0,
+        "endOffset": 7,
+        "cueIndex": 509,
+        "cueStart": 1999.288,
+        "cueEnd": 2002.249,
+        "cueText": "Cut out that racket in there."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2001.443,
+        "bottomCueIndex": 509,
+        "topCueIndex": -1
+      },
+      "selectedText": "Cut out",
+      "context": {
+        "bottom": [
+          {
+            "index": 499,
+            "start": 1970.843,
+            "end": 1972.761,
+            "text": "- No, no. NEIL: I'll be right back."
+          },
+          {
+            "index": 500,
+            "start": 1972.929,
+            "end": 1974.68,
+            "text": "Neil. Neil."
+          },
+          {
+            "index": 501,
+            "start": 1978.893,
+            "end": 1981.353,
+            "text": "Oh, shut up, will you?"
+          },
+          {
+            "index": 502,
+            "start": 1983.523,
+            "end": 1986.191,
+            "text": "SPAZ: That's for my asthma, okay? Could you give that back, please?"
+          },
+          {
+            "index": 503,
+            "start": 1986.359,
+            "end": 1987.442,
+            "text": "Could you give that back?"
+          },
+          {
+            "index": 504,
+            "start": 1987.61,
+            "end": 1989.82,
+            "text": "BOY 1: What's the matter? Don't you like snakes?"
+          },
+          {
+            "index": 505,
+            "start": 1989.988,
+            "end": 1991.655,
+            "text": "- You're in. SPAZ: Get away from me, okay?"
+          },
+          {
+            "index": 506,
+            "start": 1991.823,
+            "end": 1994.366,
+            "text": "BOY 2: Spaz, why don't you check your pockets?"
+          },
+          {
+            "index": 507,
+            "start": 1995.618,
+            "end": 1997.244,
+            "text": "Come on, Spaz. I have to brush my teeth."
+          },
+          {
+            "index": 508,
+            "start": 1997.412,
+            "end": 1999.121,
+            "text": "SPAZ: Hurry up, get off."
+          },
+          {
+            "index": 509,
+            "start": 1999.288,
+            "end": 2002.249,
+            "text": "Cut out that racket in there."
+          },
+          {
+            "index": 510,
+            "start": 2045.376,
+            "end": 2046.543,
+            "text": "BOY 1 [WHISPERING]: Let's go."
+          },
+          {
+            "index": 511,
+            "start": 2046.711,
+            "end": 2048.17,
+            "text": "[DOG BARKING]"
+          },
+          {
+            "index": 512,
+            "start": 2050.298,
+            "end": 2053.175,
+            "text": "BOY 2: Let's go, let's go, come on."
+          },
+          {
+            "index": 513,
+            "start": 2067.19,
+            "end": 2070.817,
+            "text": "BOY 3: Let's get out of here. BOY 4: Go. Shh."
+          },
+          {
+            "index": 514,
+            "start": 2105.978,
+            "end": 2107.437,
+            "text": "[WINGS RUSTLING]"
+          },
+          {
+            "index": 515,
+            "start": 2156.195,
+            "end": 2158.28,
+            "text": "[OWL HOOTING]"
+          },
+          {
+            "index": 516,
+            "start": 2163.286,
+            "end": 2165.495,
+            "text": "- Yarr! I'm a dead poet. MEEKS: Jesus, Charlie."
+          },
+          {
+            "index": 517,
+            "start": 2165.663,
+            "end": 2169.374,
+            "text": "CHARLIE: Guys, over here. Ha, ha, ha. MEEKS: You're funny. You're real funny."
+          },
+          {
+            "index": 518,
+            "start": 2170.126,
+            "end": 2171.877,
+            "text": "It's too wet."
+          },
+          {
+            "index": 519,
+            "start": 2172.044,
+            "end": 2173.837,
+            "text": "CHARLIE: God, you trying to smoke us out of here?"
+          }
+        ]
+      }
     }
   ]
 }
