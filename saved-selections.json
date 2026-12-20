@@ -206262,6 +206262,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "088d18e5-59d4-4909-bd24-01ab256d80d3",
+      "createdAt": "2026-12-20T21:57:01.876302Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "term",
+        "startOffset": 10,
+        "endOffset": 14,
+        "cueIndex": 185,
+        "cueStart": 850.683,
+        "cueEnd": 854.185,
+        "cueText": "The Latin term for that sentiment is carpe diem."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 853.415,
+        "bottomCueIndex": 185,
+        "topCueIndex": -1
+      },
+      "selectedText": "term",
+      "context": {
+        "bottom": [
+          {
+            "index": 175,
+            "start": 812.019,
+            "end": 816.523,
+            "text": "That's a rather unfortunate name. Mr. Pitts, where are you?"
+          },
+          {
+            "index": 176,
+            "start": 817.733,
+            "end": 821.277,
+            "text": "Mr. Pitts, will you open your hymnal to page 542?"
+          },
+          {
+            "index": 177,
+            "start": 821.445,
+            "end": 824.239,
+            "text": "Read the first stanza of the poem you find there."
+          },
+          {
+            "index": 178,
+            "start": 827.827,
+            "end": 829.452,
+            "text": "\"To the Virgins, To Make Much of Time\"?"
+          },
+          {
+            "index": 179,
+            "start": 829.62,
+            "end": 831.12,
+            "text": "KEATING: Yes, that's the one."
+          },
+          {
+            "index": 180,
+            "start": 832.873,
+            "end": 834.791,
+            "text": "Somewhat appropriate, isn't it?"
+          },
+          {
+            "index": 181,
+            "start": 836.252,
+            "end": 840.213,
+            "text": "Gather ye rosebuds while ye may Old time is still a-flying:"
+          },
+          {
+            "index": 182,
+            "start": 840.381,
+            "end": 843.716,
+            "text": "And this same flower that smiles to-day To-morrow will be dying."
+          },
+          {
+            "index": 183,
+            "start": 844.635,
+            "end": 846.511,
+            "text": "Thank you, Mr. Pitts."
+          },
+          {
+            "index": 184,
+            "start": 847.304,
+            "end": 850.515,
+            "text": "Gather ye rosebuds while ye may"
+          },
+          {
+            "index": 185,
+            "start": 850.683,
+            "end": 854.185,
+            "text": "The Latin term for that sentiment is carpe diem."
+          },
+          {
+            "index": 186,
+            "start": 854.353,
+            "end": 856.271,
+            "text": "Now, who knows what that means?"
+          },
+          {
+            "index": 187,
+            "start": 858.148,
+            "end": 860.108,
+            "text": "Carpe diem, that's \"seize the day. \""
+          },
+          {
+            "index": 188,
+            "start": 860.317,
+            "end": 861.985,
+            "text": "- Very good, Mr? MEEKS: Meeks."
+          },
+          {
+            "index": 189,
+            "start": 862.152,
+            "end": 865.238,
+            "text": "Meeks. Another unusual name."
+          },
+          {
+            "index": 190,
+            "start": 865.614,
+            "end": 867.991,
+            "text": "Seize the day."
+          },
+          {
+            "index": 191,
+            "start": 868.158,
+            "end": 871.16,
+            "text": "Gather ye rosebuds while ye may"
+          },
+          {
+            "index": 192,
+            "start": 872.246,
+            "end": 875.081,
+            "text": "- Why does the writer use these lines? - Because he's in a hurry."
+          },
+          {
+            "index": 193,
+            "start": 875.291,
+            "end": 876.666,
+            "text": "No. Ding."
+          },
+          {
+            "index": 194,
+            "start": 876.876,
+            "end": 879.043,
+            "text": "Thanks for playing anyway."
+          },
+          {
+            "index": 195,
+            "start": 881.38,
+            "end": 884.507,
+            "text": "Because we are food for worms, lads."
+          }
+        ]
+      }
     }
   ]
 }
