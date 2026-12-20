@@ -217510,6 +217510,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "b8bde2a1-bfac-40ef-903b-83d1990d01b6",
+      "createdAt": "2026-12-20T22:57:43.399835Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "hell-raiser",
+        "startOffset": 23,
+        "endOffset": 34,
+        "cueIndex": 412,
+        "cueStart": 1701.616,
+        "cueEnd": 1704.576,
+        "cueText": "Thigh man. Mr. K was a hell-raiser."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1704.494,
+        "bottomCueIndex": 412,
+        "topCueIndex": -1
+      },
+      "selectedText": "hell-raiser",
+      "context": {
+        "bottom": [
+          {
+            "index": 402,
+            "start": 1668.458,
+            "end": 1670.334,
+            "text": "And I'll show you a happy man."
+          },
+          {
+            "index": 403,
+            "start": 1671.419,
+            "end": 1674.129,
+            "text": "But only in their dreams Can men be truly free"
+          },
+          {
+            "index": 404,
+            "start": 1674.297,
+            "end": 1677.132,
+            "text": "'Twas always thus And always thus will be."
+          },
+          {
+            "index": 405,
+            "start": 1678.635,
+            "end": 1682.179,
+            "text": "- Tennyson? - No, Keating."
+          },
+          {
+            "index": 406,
+            "start": 1683.598,
+            "end": 1685.265,
+            "text": "[CHUCKLING]"
+          },
+          {
+            "index": 407,
+            "start": 1686.935,
+            "end": 1688.894,
+            "text": "Hey, I found his senior annual in the library."
+          },
+          {
+            "index": 408,
+            "start": 1690.271,
+            "end": 1692.022,
+            "text": "Listen to this: Captain of the soccer team,"
+          },
+          {
+            "index": 409,
+            "start": 1692.232,
+            "end": 1695.025,
+            "text": "editor of the school annual, Cambridge bound,"
+          },
+          {
+            "index": 410,
+            "start": 1695.235,
+            "end": 1698.32,
+            "text": "thigh man, and the Dead Poets Society."
+          },
+          {
+            "index": 411,
+            "start": 1698.53,
+            "end": 1701.115,
+            "text": "\"Man most likely to do anything. \""
+          },
+          {
+            "index": 412,
+            "start": 1701.616,
+            "end": 1704.576,
+            "text": "Thigh man. Mr. K was a hell-raiser."
+          },
+          {
+            "index": 413,
+            "start": 1706.329,
+            "end": 1708.497,
+            "text": "- What's the Dead Poets Society? KNOX: Is there a picture?"
+          },
+          {
+            "index": 414,
+            "start": 1708.665,
+            "end": 1713.752,
+            "text": "- Nothing, no other mention of it. NOLAN: That boy there, see me after lunch."
+          },
+          {
+            "index": 415,
+            "start": 1715.046,
+            "end": 1716.88,
+            "text": "[KEATING WHISTLING]"
+          },
+          {
+            "index": 416,
+            "start": 1717.048,
+            "end": 1718.757,
+            "text": "NEIL: Mr. Keating."
+          },
+          {
+            "index": 417,
+            "start": 1719.551,
+            "end": 1721.135,
+            "text": "Mr. Keating."
+          },
+          {
+            "index": 418,
+            "start": 1723.179,
+            "end": 1724.304,
+            "text": "Sir?"
+          },
+          {
+            "index": 419,
+            "start": 1724.472,
+            "end": 1725.681,
+            "text": "Say something."
+          },
+          {
+            "index": 420,
+            "start": 1725.849,
+            "end": 1727.099,
+            "text": "O Captain, My Captain?"
+          },
+          {
+            "index": 421,
+            "start": 1727.976,
+            "end": 1729.017,
+            "text": "Gentlemen."
+          },
+          {
+            "index": 422,
+            "start": 1729.185,
+            "end": 1730.227,
+            "text": "[BOYS LAUGHING]"
+          }
+        ]
+      }
     }
   ]
 }
