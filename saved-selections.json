@@ -209910,6 +209910,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "1b940b58-559e-485b-a070-bf4e59b4259e",
+      "createdAt": "2026-12-20T22:18:06.005661Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "practically",
+        "startOffset": 12,
+        "endOffset": 23,
+        "cueIndex": 275,
+        "cueStart": 1212.628,
+        "cueEnd": 1214.587,
+        "cueText": "KNOX: She's practically engaged."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1213.462,
+        "bottomCueIndex": 275,
+        "topCueIndex": -1
+      },
+      "selectedText": "practically",
+      "context": {
+        "bottom": [
+          {
+            "index": 265,
+            "start": 1178.844,
+            "end": 1181.304,
+            "text": "Just replace these numbers here with X... For X and Y."
+          },
+          {
+            "index": 266,
+            "start": 1181.471,
+            "end": 1184.14,
+            "text": "- Of course. - Of course, so, what's the problem?"
+          },
+          {
+            "index": 267,
+            "start": 1184.349,
+            "end": 1187.685,
+            "text": "BOY 3: Do you think I can get in there? You've been hogging it all day."
+          },
+          {
+            "index": 268,
+            "start": 1188.312,
+            "end": 1189.854,
+            "text": "How was dinner?"
+          },
+          {
+            "index": 269,
+            "start": 1190.022,
+            "end": 1191.272,
+            "text": "Huh?"
+          },
+          {
+            "index": 270,
+            "start": 1191.732,
+            "end": 1193.566,
+            "text": "CHARLIE: How was dinner?"
+          },
+          {
+            "index": 271,
+            "start": 1194.318,
+            "end": 1196.277,
+            "text": "Terrible."
+          },
+          {
+            "index": 272,
+            "start": 1197.112,
+            "end": 1200.031,
+            "text": "- Awful. CHARLIE: Why? What happened?"
+          },
+          {
+            "index": 273,
+            "start": 1203.535,
+            "end": 1210.041,
+            "text": "Tonight I met the most beautiful girl I have ever seen in my entire life."
+          },
+          {
+            "index": 274,
+            "start": 1210.25,
+            "end": 1212.46,
+            "text": "Are you crazy? What's wrong with that?"
+          },
+          {
+            "index": 275,
+            "start": 1212.628,
+            "end": 1214.587,
+            "text": "KNOX: She's practically engaged."
+          },
+          {
+            "index": 276,
+            "start": 1214.755,
+            "end": 1217.673,
+            "text": "To Chet Danburry."
+          },
+          {
+            "index": 277,
+            "start": 1217.841,
+            "end": 1220.134,
+            "text": "- The guy could eat a football. - Too bad."
+          },
+          {
+            "index": 278,
+            "start": 1220.302,
+            "end": 1223.763,
+            "text": "Too bad? It's worse than too bad, Pitts, it's a tragedy."
+          },
+          {
+            "index": 279,
+            "start": 1223.931,
+            "end": 1226.39,
+            "text": "A girl this beautiful in love with such a jerk."
+          },
+          {
+            "index": 280,
+            "start": 1226.6,
+            "end": 1228.976,
+            "text": "All the good ones go for jerks, you know that."
+          },
+          {
+            "index": 281,
+            "start": 1229.186,
+            "end": 1232.271,
+            "text": "Yeah, forget her. Open your trig book and try and figure out Problem 5."
+          },
+          {
+            "index": 282,
+            "start": 1232.439,
+            "end": 1236.067,
+            "text": "I can't just forget her, Cameron. And I certainly can't think about trig."
+          },
+          {
+            "index": 283,
+            "start": 1236.652,
+            "end": 1237.693,
+            "text": "[RADIO SQUEALS]"
+          },
+          {
+            "index": 284,
+            "start": 1237.861,
+            "end": 1239.695,
+            "text": "- We got it. BOY 4: Turn that up."
+          },
+          {
+            "index": 285,
+            "start": 1239.863,
+            "end": 1242.114,
+            "text": "All right, gentlemen. Five minutes."
+          }
+        ]
+      }
     }
   ]
 }
