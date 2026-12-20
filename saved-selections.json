@@ -218574,6 +218574,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "d2312d7a-2c32-4081-b85a-1c56365bd9cb",
+      "createdAt": "2026-12-20T23:01:20.155183Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "enchantment",
+        "startOffset": 11,
+        "endOffset": 22,
+        "cueIndex": 438,
+        "cueStart": 1786.701,
+        "cueEnd": 1790.245,
+        "cueText": "And in the enchantment of the moment, we'd let poetry work its magic."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1789.882,
+        "bottomCueIndex": 438,
+        "topCueIndex": -1
+      },
+      "selectedText": "enchantment",
+      "context": {
+        "bottom": [
+          {
+            "index": 428,
+            "start": 1746.202,
+            "end": 1748.454,
+            "text": "- God. - What was the Dead Poets Society?"
+          },
+          {
+            "index": 429,
+            "start": 1752.917,
+            "end": 1756.295,
+            "text": "I doubt the present administration would look too favorably upon that."
+          },
+          {
+            "index": 430,
+            "start": 1756.838,
+            "end": 1759.089,
+            "text": "Why? What was it?"
+          },
+          {
+            "index": 431,
+            "start": 1762.177,
+            "end": 1764.803,
+            "text": "Gentlemen, can you keep a secret?"
+          },
+          {
+            "index": 432,
+            "start": 1765.305,
+            "end": 1766.972,
+            "text": "Sure."
+          },
+          {
+            "index": 433,
+            "start": 1768.808,
+            "end": 1773.854,
+            "text": "The Dead Poets were dedicated to sucking the marrow out of life."
+          },
+          {
+            "index": 434,
+            "start": 1774.022,
+            "end": 1777.566,
+            "text": "That's a phrase from Thoreau we would invoke at the beginning of every meeting."
+          },
+          {
+            "index": 435,
+            "start": 1777.734,
+            "end": 1780.152,
+            "text": "See, we would gather at the old Indian cave"
+          },
+          {
+            "index": 436,
+            "start": 1780.32,
+            "end": 1784.615,
+            "text": "and take turns reading from Thoreau, Whitman, Shelley, the biggies."
+          },
+          {
+            "index": 437,
+            "start": 1785.325,
+            "end": 1786.492,
+            "text": "Even some of our own verse."
+          },
+          {
+            "index": 438,
+            "start": 1786.701,
+            "end": 1790.245,
+            "text": "And in the enchantment of the moment, we'd let poetry work its magic."
+          },
+          {
+            "index": 439,
+            "start": 1790.455,
+            "end": 1793.499,
+            "text": "You mean it was a bunch of guys sitting around reading poetry?"
+          },
+          {
+            "index": 440,
+            "start": 1793.708,
+            "end": 1796.919,
+            "text": "No, Mr. Overstreet, it wasn't just guys."
+          },
+          {
+            "index": 441,
+            "start": 1797.086,
+            "end": 1800.005,
+            "text": "We weren't a Greek organization, we were romantics."
+          },
+          {
+            "index": 442,
+            "start": 1800.173,
+            "end": 1804.968,
+            "text": "And we didn't just read poetry, we let it drip from our tongues like honey."
+          },
+          {
+            "index": 443,
+            "start": 1805.637,
+            "end": 1808.138,
+            "text": "Spirits soared, women swooned,"
+          },
+          {
+            "index": 444,
+            "start": 1808.306,
+            "end": 1810.474,
+            "text": "and gods were created, gentlemen."
+          },
+          {
+            "index": 445,
+            "start": 1810.642,
+            "end": 1812.267,
+            "text": "Not a bad way to spend an evening, eh?"
+          },
+          {
+            "index": 446,
+            "start": 1814.229,
+            "end": 1816.897,
+            "text": "Thank you, Mr. Perry, for this stroll down amnesia lane."
+          },
+          {
+            "index": 447,
+            "start": 1817.065,
+            "end": 1820.484,
+            "text": "Burn that. Especially my picture."
+          },
+          {
+            "index": 448,
+            "start": 1825.448,
+            "end": 1829.117,
+            "text": "- Dead Poets Society. CAMERON: What?"
+          }
+        ]
+      }
     }
   ]
 }
