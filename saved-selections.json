@@ -212950,6 +212950,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "2d20de2a-25b7-48b8-a927-7cb8a30c0f4e",
+      "createdAt": "2026-12-20T22:39:50.126463Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "laying",
+        "startOffset": 10,
+        "endOffset": 16,
+        "cueIndex": 320,
+        "cueStart": 1366.073,
+        "cueEnd": 1368.616,
+        "cueText": "We're not laying pipe. We're talking about poetry."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1368.672,
+        "bottomCueIndex": 320,
+        "topCueIndex": -1
+      },
+      "selectedText": "laying",
+      "context": {
+        "bottom": [
+          {
+            "index": 310,
+            "start": 1325.866,
+            "end": 1328.784,
+            "text": "but only average on the horizontal."
+          },
+          {
+            "index": 311,
+            "start": 1328.952,
+            "end": 1330.828,
+            "text": "A Shakespearean sonnet, on the other hand,"
+          },
+          {
+            "index": 312,
+            "start": 1330.996,
+            "end": 1335.291,
+            "text": "would score high both horizontally and vertically,"
+          },
+          {
+            "index": 313,
+            "start": 1335.5,
+            "end": 1337.293,
+            "text": "yielding a massive total area,"
+          },
+          {
+            "index": 314,
+            "start": 1337.878,
+            "end": 1340.671,
+            "text": "thereby revealing the poem to be truly great."
+          },
+          {
+            "index": 315,
+            "start": 1342.132,
+            "end": 1345.551,
+            "text": "As you proceed through the poetry in this book, practice this rating method."
+          },
+          {
+            "index": 316,
+            "start": 1345.719,
+            "end": 1349.305,
+            "text": "As your ability to evaluate poems in this manner grows,"
+          },
+          {
+            "index": 317,
+            "start": 1349.473,
+            "end": 1354.477,
+            "text": "so will your enjoyment and understanding of poetry. \""
+          },
+          {
+            "index": 318,
+            "start": 1359.316,
+            "end": 1360.608,
+            "text": "Excrement."
+          },
+          {
+            "index": 319,
+            "start": 1363.153,
+            "end": 1365.363,
+            "text": "That's what I think of Mr. J. Evans Pritchard."
+          },
+          {
+            "index": 320,
+            "start": 1366.073,
+            "end": 1368.616,
+            "text": "We're not laying pipe. We're talking about poetry."
+          },
+          {
+            "index": 321,
+            "start": 1369.493,
+            "end": 1371.952,
+            "text": "How can you describe poetry like American Bandstand?"
+          },
+          {
+            "index": 322,
+            "start": 1372.12,
+            "end": 1376.207,
+            "text": "\"I like Byron. I give him a 42, but I can't dance to it. \""
+          },
+          {
+            "index": 323,
+            "start": 1376.375,
+            "end": 1379.126,
+            "text": "Now, I want you to rip out that page."
+          },
+          {
+            "index": 324,
+            "start": 1380.629,
+            "end": 1383.547,
+            "text": "Go on. Rip out the entire page."
+          },
+          {
+            "index": 325,
+            "start": 1386.259,
+            "end": 1388.052,
+            "text": "You heard me. Rip it out."
+          },
+          {
+            "index": 326,
+            "start": 1388.22,
+            "end": 1390.805,
+            "text": "Rip it out."
+          },
+          {
+            "index": 327,
+            "start": 1391.473,
+            "end": 1393.516,
+            "text": "Go on. Rip it out."
+          },
+          {
+            "index": 328,
+            "start": 1395.477,
+            "end": 1397.311,
+            "text": "Thank you, Mr. Dalton."
+          },
+          {
+            "index": 329,
+            "start": 1397.521,
+            "end": 1401.148,
+            "text": "Tell you what, don't just tear out that page, tear out the entire introduction."
+          },
+          {
+            "index": 330,
+            "start": 1401.358,
+            "end": 1404.276,
+            "text": "I want it gone, history. Leave nothing of it."
+          }
+        ]
+      }
     }
   ]
 }
