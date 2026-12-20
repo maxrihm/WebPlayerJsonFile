@@ -219942,6 +219942,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "3f502a3c-69dc-4b8c-a615-5dc677277668",
+      "createdAt": "2026-12-20T23:08:20.737702Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "gonna go up",
+        "startOffset": 20,
+        "endOffset": 31,
+        "cueIndex": 498,
+        "cueStart": 1967.131,
+        "cueEnd": 1969.508,
+        "cueText": "What? What, are you gonna go up and ask them if?"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1969.973,
+        "bottomCueIndex": 498,
+        "topCueIndex": -1
+      },
+      "selectedText": "gonna go up",
+      "context": {
+        "bottom": [
+          {
+            "index": 488,
+            "start": 1929.636,
+            "end": 1931.762,
+            "text": "Yes, but, uh..."
+          },
+          {
+            "index": 489,
+            "start": 1932.889,
+            "end": 1934.514,
+            "text": "But what?"
+          },
+          {
+            "index": 490,
+            "start": 1936.768,
+            "end": 1940.437,
+            "text": "Keating said that everybody took turns reading,"
+          },
+          {
+            "index": 491,
+            "start": 1941.064,
+            "end": 1943.065,
+            "text": "and I don't want to do that."
+          },
+          {
+            "index": 492,
+            "start": 1943.232,
+            "end": 1946.318,
+            "text": "Gosh, you really have a problem with that, don't you?"
+          },
+          {
+            "index": 493,
+            "start": 1948.112,
+            "end": 1951.657,
+            "text": "No, I don't have a problem. Neil, I just..."
+          },
+          {
+            "index": 494,
+            "start": 1951.824,
+            "end": 1954.868,
+            "text": "- I don't want to do it, okay? - All right."
+          },
+          {
+            "index": 495,
+            "start": 1956.162,
+            "end": 1959.456,
+            "text": "What if you didn't have to read? What if you just came and listened?"
+          },
+          {
+            "index": 496,
+            "start": 1959.624,
+            "end": 1962.542,
+            "text": "- That's not how it works. - Forget how it works."
+          },
+          {
+            "index": 497,
+            "start": 1962.71,
+            "end": 1965.754,
+            "text": "What if they said it was okay?"
+          },
+          {
+            "index": 498,
+            "start": 1967.131,
+            "end": 1969.508,
+            "text": "What? What, are you gonna go up and ask them if?"
+          },
+          {
+            "index": 499,
+            "start": 1970.843,
+            "end": 1972.761,
+            "text": "- No, no. NEIL: I'll be right back."
+          },
+          {
+            "index": 500,
+            "start": 1972.929,
+            "end": 1974.68,
+            "text": "Neil. Neil."
+          },
+          {
+            "index": 501,
+            "start": 1978.893,
+            "end": 1981.353,
+            "text": "Oh, shut up, will you?"
+          },
+          {
+            "index": 502,
+            "start": 1983.523,
+            "end": 1986.191,
+            "text": "SPAZ: That's for my asthma, okay? Could you give that back, please?"
+          },
+          {
+            "index": 503,
+            "start": 1986.359,
+            "end": 1987.442,
+            "text": "Could you give that back?"
+          },
+          {
+            "index": 504,
+            "start": 1987.61,
+            "end": 1989.82,
+            "text": "BOY 1: What's the matter? Don't you like snakes?"
+          },
+          {
+            "index": 505,
+            "start": 1989.988,
+            "end": 1991.655,
+            "text": "- You're in. SPAZ: Get away from me, okay?"
+          },
+          {
+            "index": 506,
+            "start": 1991.823,
+            "end": 1994.366,
+            "text": "BOY 2: Spaz, why don't you check your pockets?"
+          },
+          {
+            "index": 507,
+            "start": 1995.618,
+            "end": 1997.244,
+            "text": "Come on, Spaz. I have to brush my teeth."
+          },
+          {
+            "index": 508,
+            "start": 1997.412,
+            "end": 1999.121,
+            "text": "SPAZ: Hurry up, get off."
+          }
+        ]
+      }
     }
   ]
 }
