@@ -214166,6 +214166,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "20b1a23a-e9a7-49b7-84c4-697d4da2d7b8",
+      "createdAt": "2026-12-20T22:44:52.944207Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "savor",
+        "startOffset": 18,
+        "endOffset": 23,
+        "cueIndex": 358,
+        "cueStart": 1489.321,
+        "cueEnd": 1492.823,
+        "cueText": "You will learn to savor words and language."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1491.414,
+        "bottomCueIndex": 358,
+        "topCueIndex": -1
+      },
+      "selectedText": "savor",
+      "context": {
+        "bottom": [
+          {
+            "index": 348,
+            "start": 1460.5,
+            "end": 1461.584,
+            "text": "I am."
+          },
+          {
+            "index": 349,
+            "start": 1462.335,
+            "end": 1465.504,
+            "text": "Ah. So you are."
+          },
+          {
+            "index": 350,
+            "start": 1466.423,
+            "end": 1468.09,
+            "text": "Excuse me."
+          },
+          {
+            "index": 351,
+            "start": 1469.593,
+            "end": 1471.76,
+            "text": "Keep ripping, gentlemen."
+          },
+          {
+            "index": 352,
+            "start": 1471.97,
+            "end": 1474.555,
+            "text": "This is a battle, a war."
+          },
+          {
+            "index": 353,
+            "start": 1474.764,
+            "end": 1476.765,
+            "text": "And the casualties could be your hearts and souls."
+          },
+          {
+            "index": 354,
+            "start": 1476.933,
+            "end": 1478.35,
+            "text": "Thank you, Mr. Dalton."
+          },
+          {
+            "index": 355,
+            "start": 1478.518,
+            "end": 1481.812,
+            "text": "Armies of academics going forward measuring poetry."
+          },
+          {
+            "index": 356,
+            "start": 1481.98,
+            "end": 1485.483,
+            "text": "No. We'll not have that here. No more of Mr. J. Evans Pritchard."
+          },
+          {
+            "index": 357,
+            "start": 1485.65,
+            "end": 1489.153,
+            "text": "Now, in my class, you will learn to think for yourselves again."
+          },
+          {
+            "index": 358,
+            "start": 1489.321,
+            "end": 1492.823,
+            "text": "You will learn to savor words and language."
+          },
+          {
+            "index": 359,
+            "start": 1493.033,
+            "end": 1499.371,
+            "text": "No matter what anybody tells you, words and ideas can change the world."
+          },
+          {
+            "index": 360,
+            "start": 1499.539,
+            "end": 1502.917,
+            "text": "Now, I see that look in Mr. Pitts' eye, like 19th-century literature"
+          },
+          {
+            "index": 361,
+            "start": 1503.084,
+            "end": 1505.753,
+            "text": "has nothing to do with going to business school or medical school."
+          },
+          {
+            "index": 362,
+            "start": 1505.921,
+            "end": 1508.255,
+            "text": "Right? Maybe."
+          },
+          {
+            "index": 363,
+            "start": 1508.423,
+            "end": 1510.257,
+            "text": "Mr. Hopkins, you may agree with him, thinking,"
+          },
+          {
+            "index": 364,
+            "start": 1510.425,
+            "end": 1513.469,
+            "text": "\"Yes, we should simply study our Mr. Pritchard"
+          },
+          {
+            "index": 365,
+            "start": 1513.637,
+            "end": 1514.803,
+            "text": "and learn our rhyme and meter"
+          },
+          {
+            "index": 366,
+            "start": 1514.971,
+            "end": 1519.266,
+            "text": "and go quietly about the business of achieving other ambitions. \""
+          },
+          {
+            "index": 367,
+            "start": 1520.018,
+            "end": 1522.686,
+            "text": "I have a little secret for you. Huddle up."
+          },
+          {
+            "index": 368,
+            "start": 1522.854,
+            "end": 1524.647,
+            "text": "Huddle up."
+          }
+        ]
+      }
     }
   ]
 }
