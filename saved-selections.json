@@ -221158,6 +221158,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "d3d19326-f0a6-4753-8ee4-5aaf5bc73bf6",
+      "createdAt": "2026-12-20T23:14:47.478961Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "will keep minutes",
+        "startOffset": 0,
+        "endOffset": 17,
+        "cueIndex": 532,
+        "cueStart": 2202.909,
+        "cueEnd": 2205.243,
+        "cueText": "will keep minutes of the meetings."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2205.074,
+        "bottomCueIndex": 532,
+        "topCueIndex": -1
+      },
+      "selectedText": "will keep minutes",
+      "context": {
+        "bottom": [
+          {
+            "index": 522,
+            "start": 2179.26,
+            "end": 2181.344,
+            "text": "NEIL: You okay? PITTS: Arghh."
+          },
+          {
+            "index": 523,
+            "start": 2181.512,
+            "end": 2183.805,
+            "text": "KNOX: Oh, God. MEEKS: Clod."
+          },
+          {
+            "index": 524,
+            "start": 2183.973,
+            "end": 2186.725,
+            "text": "NEIL: All right, all right, forget the fire. MEEKS: Forget it, forget it."
+          },
+          {
+            "index": 525,
+            "start": 2186.893,
+            "end": 2189.978,
+            "text": "NEIL: Let's go, gentlemen. MEEKS: It's like trying to light a swamp."
+          },
+          {
+            "index": 526,
+            "start": 2190.396,
+            "end": 2193.315,
+            "text": "I hereby reconvene the Dead Poets Society."
+          },
+          {
+            "index": 527,
+            "start": 2193.482,
+            "end": 2195.233,
+            "text": "BOYS: Yay."
+          },
+          {
+            "index": 528,
+            "start": 2195.401,
+            "end": 2196.484,
+            "text": "Welton Chapter."
+          },
+          {
+            "index": 529,
+            "start": 2196.652,
+            "end": 2198.361,
+            "text": "The meetings will be conducted by myself"
+          },
+          {
+            "index": 530,
+            "start": 2198.529,
+            "end": 2200.697,
+            "text": "and the other new initiates now present."
+          },
+          {
+            "index": 531,
+            "start": 2200.865,
+            "end": 2202.699,
+            "text": "Todd Anderson, because he prefers not to read,"
+          },
+          {
+            "index": 532,
+            "start": 2202.909,
+            "end": 2205.243,
+            "text": "will keep minutes of the meetings."
+          },
+          {
+            "index": 533,
+            "start": 2205.453,
+            "end": 2207.287,
+            "text": "I'll now read the traditional opening message"
+          },
+          {
+            "index": 534,
+            "start": 2207.455,
+            "end": 2210.373,
+            "text": "by society member Henry David Thoreau."
+          },
+          {
+            "index": 535,
+            "start": 2211.042,
+            "end": 2213.543,
+            "text": "\"I went to the woods because I wanted to live deliberately."
+          },
+          {
+            "index": 536,
+            "start": 2213.711,
+            "end": 2216.171,
+            "text": "I wanted to live deep and suck out all the marrow of life. \""
+          },
+          {
+            "index": 537,
+            "start": 2216.38,
+            "end": 2217.839,
+            "text": "I'll second that."
+          },
+          {
+            "index": 538,
+            "start": 2218.466,
+            "end": 2220.425,
+            "text": "\"To put to rout all that was not life,"
+          },
+          {
+            "index": 539,
+            "start": 2220.593,
+            "end": 2224.804,
+            "text": "and not, when I had come to die, discover that I had not lived. \""
+          },
+          {
+            "index": 540,
+            "start": 2225.556,
+            "end": 2227.015,
+            "text": "[WHISTLES]"
+          },
+          {
+            "index": 541,
+            "start": 2227.391,
+            "end": 2230.018,
+            "text": "And Keating's marked a bunch of other pages."
+          },
+          {
+            "index": 542,
+            "start": 2230.186,
+            "end": 2231.436,
+            "text": "CHARLIE: All right, intermission."
+          }
+        ]
+      }
     }
   ]
 }
