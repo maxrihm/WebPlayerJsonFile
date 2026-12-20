@@ -205654,6 +205654,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "5ad1d6fe-5df8-442d-9b3f-1c1b4b1774fe",
+      "createdAt": "2026-12-20T21:54:49.342466Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Somewhat",
+        "startOffset": 0,
+        "endOffset": 8,
+        "cueIndex": 180,
+        "cueStart": 832.873,
+        "cueEnd": 834.791,
+        "cueText": "Somewhat appropriate, isn't it?"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 833.693,
+        "bottomCueIndex": 180,
+        "topCueIndex": -1
+      },
+      "selectedText": "Somewhat",
+      "context": {
+        "bottom": [
+          {
+            "index": 170,
+            "start": 794.794,
+            "end": 798.254,
+            "text": "I was the intellectual equivalent of a 98-pound weakling."
+          },
+          {
+            "index": 171,
+            "start": 798.422,
+            "end": 799.464,
+            "text": "I would go to the beach"
+          },
+          {
+            "index": 172,
+            "start": 799.632,
+            "end": 802.05,
+            "text": "and people would kick copies of Byron in my face."
+          },
+          {
+            "index": 173,
+            "start": 806.43,
+            "end": 807.514,
+            "text": "Now,"
+          },
+          {
+            "index": 174,
+            "start": 808.349,
+            "end": 811.851,
+            "text": "Mr. Pitts."
+          },
+          {
+            "index": 175,
+            "start": 812.019,
+            "end": 816.523,
+            "text": "That's a rather unfortunate name. Mr. Pitts, where are you?"
+          },
+          {
+            "index": 176,
+            "start": 817.733,
+            "end": 821.277,
+            "text": "Mr. Pitts, will you open your hymnal to page 542?"
+          },
+          {
+            "index": 177,
+            "start": 821.445,
+            "end": 824.239,
+            "text": "Read the first stanza of the poem you find there."
+          },
+          {
+            "index": 178,
+            "start": 827.827,
+            "end": 829.452,
+            "text": "\"To the Virgins, To Make Much of Time\"?"
+          },
+          {
+            "index": 179,
+            "start": 829.62,
+            "end": 831.12,
+            "text": "KEATING: Yes, that's the one."
+          },
+          {
+            "index": 180,
+            "start": 832.873,
+            "end": 834.791,
+            "text": "Somewhat appropriate, isn't it?"
+          },
+          {
+            "index": 181,
+            "start": 836.252,
+            "end": 840.213,
+            "text": "Gather ye rosebuds while ye may Old time is still a-flying:"
+          },
+          {
+            "index": 182,
+            "start": 840.381,
+            "end": 843.716,
+            "text": "And this same flower that smiles to-day To-morrow will be dying."
+          },
+          {
+            "index": 183,
+            "start": 844.635,
+            "end": 846.511,
+            "text": "Thank you, Mr. Pitts."
+          },
+          {
+            "index": 184,
+            "start": 847.304,
+            "end": 850.515,
+            "text": "Gather ye rosebuds while ye may"
+          },
+          {
+            "index": 185,
+            "start": 850.683,
+            "end": 854.185,
+            "text": "The Latin term for that sentiment is carpe diem."
+          },
+          {
+            "index": 186,
+            "start": 854.353,
+            "end": 856.271,
+            "text": "Now, who knows what that means?"
+          },
+          {
+            "index": 187,
+            "start": 858.148,
+            "end": 860.108,
+            "text": "Carpe diem, that's \"seize the day. \""
+          },
+          {
+            "index": 188,
+            "start": 860.317,
+            "end": 861.985,
+            "text": "- Very good, Mr? MEEKS: Meeks."
+          },
+          {
+            "index": 189,
+            "start": 862.152,
+            "end": 865.238,
+            "text": "Meeks. Another unusual name."
+          },
+          {
+            "index": 190,
+            "start": 865.614,
+            "end": 867.991,
+            "text": "Seize the day."
+          }
+        ]
+      }
     }
   ]
 }
