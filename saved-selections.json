@@ -219638,6 +219638,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "bb7a67b3-bfc3-4323-b950-adecb8f595e9",
+      "createdAt": "2026-12-20T23:05:39.580519Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "hurting",
+        "startOffset": 49,
+        "endOffset": 56,
+        "cueIndex": 468,
+        "cueStart": 1872.829,
+        "cueEnd": 1874.663,
+        "cueText": "CHARLIE: Pittsie, come on. MEEKS: His grades are hurting."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1874.579,
+        "bottomCueIndex": 468,
+        "topCueIndex": -1
+      },
+      "selectedText": "hurting",
+      "context": {
+        "bottom": [
+          {
+            "index": 458,
+            "start": 1848.054,
+            "end": 1850.597,
+            "text": "Look, all I'm saying is that we have to be careful."
+          },
+          {
+            "index": 459,
+            "start": 1850.765,
+            "end": 1853.642,
+            "text": "- We can't get caught. - No shit, Sherlock."
+          },
+          {
+            "index": 460,
+            "start": 1853.852,
+            "end": 1856.562,
+            "text": "You boys there, hurry up."
+          },
+          {
+            "index": 461,
+            "start": 1856.729,
+            "end": 1858.564,
+            "text": "All right. Who's in?"
+          },
+          {
+            "index": 462,
+            "start": 1858.773,
+            "end": 1861.358,
+            "text": "- Come on, Neil, Hager's there... - Forget Hager. No."
+          },
+          {
+            "index": 463,
+            "start": 1861.526,
+            "end": 1863.193,
+            "text": "Who's in?"
+          },
+          {
+            "index": 464,
+            "start": 1864.07,
+            "end": 1865.153,
+            "text": "I'm in."
+          },
+          {
+            "index": 465,
+            "start": 1865.738,
+            "end": 1869.157,
+            "text": "HAGER: I'm warning you. Move."
+          },
+          {
+            "index": 466,
+            "start": 1869.325,
+            "end": 1871.201,
+            "text": "- Me too. - I don't know, Neil."
+          },
+          {
+            "index": 467,
+            "start": 1871.369,
+            "end": 1872.619,
+            "text": "What? Pitts."
+          },
+          {
+            "index": 468,
+            "start": 1872.829,
+            "end": 1874.663,
+            "text": "CHARLIE: Pittsie, come on. MEEKS: His grades are hurting."
+          },
+          {
+            "index": 469,
+            "start": 1874.831,
+            "end": 1877.666,
+            "text": "- You can help him, Meeks. - What is this, a midnight study group?"
+          },
+          {
+            "index": 470,
+            "start": 1877.834,
+            "end": 1880.168,
+            "text": "Forget it, you're coming. Meeks, your grades hurting too?"
+          },
+          {
+            "index": 471,
+            "start": 1880.336,
+            "end": 1882.671,
+            "text": "- I'll try anything once. - Except sex."
+          },
+          {
+            "index": 472,
+            "start": 1882.839,
+            "end": 1885.173,
+            "text": "CAMERON: I'm in as long as we're careful."
+          },
+          {
+            "index": 473,
+            "start": 1885.341,
+            "end": 1887.634,
+            "text": "- What about you, Knox? KNOX: I don't know, Charlie."
+          },
+          {
+            "index": 474,
+            "start": 1887.802,
+            "end": 1889.887,
+            "text": "Come on, Knox. It'll help you get Chris."
+          },
+          {
+            "index": 475,
+            "start": 1890.054,
+            "end": 1892.139,
+            "text": "Yeah? How?"
+          },
+          {
+            "index": 476,
+            "start": 1892.307,
+            "end": 1895.684,
+            "text": "- Women swoon. Ha, ha, ha. KNOX: But why do they swoon?"
+          },
+          {
+            "index": 477,
+            "start": 1895.852,
+            "end": 1899.313,
+            "text": "Charlie, tell me why they swoon. Charlie."
+          },
+          {
+            "index": 478,
+            "start": 1900.106,
+            "end": 1901.732,
+            "text": "NEIL [WHISPERING]: You're not listening."
+          }
+        ]
+      }
     }
   ]
 }
