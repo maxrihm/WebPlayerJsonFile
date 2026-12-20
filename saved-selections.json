@@ -207174,6 +207174,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "72f44349-83bb-404b-8dc3-c840d97a4700",
+      "createdAt": "2026-12-20T22:00:50.316496Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "The world is their oyster",
+        "startOffset": 0,
+        "endOffset": 25,
+        "cueIndex": 206,
+        "cueStart": 922.504,
+        "cueEnd": 924.464,
+        "cueText": "The world is their oyster."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 923.523,
+        "bottomCueIndex": 206,
+        "topCueIndex": -1
+      },
+      "selectedText": "The world is their oyster",
+      "context": {
+        "bottom": [
+          {
+            "index": 196,
+            "start": 885.175,
+            "end": 888.136,
+            "text": "Because, believe it or not, each and every one of us in this room"
+          },
+          {
+            "index": 197,
+            "start": 888.304,
+            "end": 892.974,
+            "text": "is one day going to stop breathing, turn cold and die."
+          },
+          {
+            "index": 198,
+            "start": 895.227,
+            "end": 897.812,
+            "text": "I would like you to step forward over here"
+          },
+          {
+            "index": 199,
+            "start": 897.98,
+            "end": 900.106,
+            "text": "and peruse some of the faces from the past."
+          },
+          {
+            "index": 200,
+            "start": 900.274,
+            "end": 901.941,
+            "text": "You've walked past them many times,"
+          },
+          {
+            "index": 201,
+            "start": 902.109,
+            "end": 904.36,
+            "text": "but I don't think you've really looked at them."
+          },
+          {
+            "index": 202,
+            "start": 910.659,
+            "end": 912.869,
+            "text": "They're not that different from you, are they?"
+          },
+          {
+            "index": 203,
+            "start": 914.038,
+            "end": 915.663,
+            "text": "Same haircuts."
+          },
+          {
+            "index": 204,
+            "start": 915.873,
+            "end": 918.833,
+            "text": "Full of hormones, just like you."
+          },
+          {
+            "index": 205,
+            "start": 919.293,
+            "end": 922.337,
+            "text": "Invincible, just like you feel."
+          },
+          {
+            "index": 206,
+            "start": 922.504,
+            "end": 924.464,
+            "text": "The world is their oyster."
+          },
+          {
+            "index": 207,
+            "start": 924.632,
+            "end": 927.55,
+            "text": "They believe they're destined for great things, just like many of you."
+          },
+          {
+            "index": 208,
+            "start": 927.76,
+            "end": 931.137,
+            "text": "Their eyes are full of hope, just like you."
+          },
+          {
+            "index": 209,
+            "start": 931.305,
+            "end": 933.765,
+            "text": "Did they wait until it was too late to make from their lives"
+          },
+          {
+            "index": 210,
+            "start": 933.933,
+            "end": 936.184,
+            "text": "even one iota of what they were capable?"
+          },
+          {
+            "index": 211,
+            "start": 936.352,
+            "end": 941.94,
+            "text": "Because, you see, gentlemen, these boys are now fertilizing daffodils."
+          },
+          {
+            "index": 212,
+            "start": 944.318,
+            "end": 946.694,
+            "text": "But if you listen real close,"
+          },
+          {
+            "index": 213,
+            "start": 946.862,
+            "end": 949.53,
+            "text": "you can hear them whisper their legacy to you."
+          },
+          {
+            "index": 214,
+            "start": 950.157,
+            "end": 952.241,
+            "text": "Go on, lean in."
+          },
+          {
+            "index": 215,
+            "start": 952.409,
+            "end": 955.37,
+            "text": "Listen. You hear it?"
+          },
+          {
+            "index": 216,
+            "start": 963.253,
+            "end": 965.38,
+            "text": "[WHISPERING] Carpe..."
+          }
+        ]
+      }
     }
   ]
 }
