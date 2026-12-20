@@ -217054,6 +217054,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "b04db9ff-5711-46e1-8645-3e661da823b8",
+      "createdAt": "2026-12-20T22:54:19.086929Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Unfettered",
+        "startOffset": 18,
+        "endOffset": 28,
+        "cueIndex": 401,
+        "cueStart": 1664.871,
+        "cueEnd": 1668.29,
+        "cueText": "Show me the heart Unfettered by foolish dreams"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 1667.605,
+        "bottomCueIndex": 401,
+        "topCueIndex": -1
+      },
+      "selectedText": "Unfettered",
+      "context": {
+        "bottom": [
+          {
+            "index": 391,
+            "start": 1633.882,
+            "end": 1636.091,
+            "text": "There's no need to apologize. It was very fascinating."
+          },
+          {
+            "index": 392,
+            "start": 1636.259,
+            "end": 1639.803,
+            "text": "- Misguided though it was. - You think so?"
+          },
+          {
+            "index": 393,
+            "start": 1639.971,
+            "end": 1643.223,
+            "text": "You take a big risk by encouraging them to become artists, John."
+          },
+          {
+            "index": 394,
+            "start": 1643.391,
+            "end": 1647.144,
+            "text": "When they realize that they're not Rembrandts, Shakespeares or Mozarts,"
+          },
+          {
+            "index": 395,
+            "start": 1647.312,
+            "end": 1648.604,
+            "text": "they'll hate you for it."
+          },
+          {
+            "index": 396,
+            "start": 1648.772,
+            "end": 1652.107,
+            "text": "We're not talking artists, George, we're talking free thinkers."
+          },
+          {
+            "index": 397,
+            "start": 1652.275,
+            "end": 1654.777,
+            "text": "Free thinkers at 17?"
+          },
+          {
+            "index": 398,
+            "start": 1655.111,
+            "end": 1656.737,
+            "text": "Funny, I never pegged you as a cynic."
+          },
+          {
+            "index": 399,
+            "start": 1659.407,
+            "end": 1661.45,
+            "text": "Not a cynic."
+          },
+          {
+            "index": 400,
+            "start": 1662.035,
+            "end": 1663.869,
+            "text": "A realist."
+          },
+          {
+            "index": 401,
+            "start": 1664.871,
+            "end": 1668.29,
+            "text": "Show me the heart Unfettered by foolish dreams"
+          },
+          {
+            "index": 402,
+            "start": 1668.458,
+            "end": 1670.334,
+            "text": "And I'll show you a happy man."
+          },
+          {
+            "index": 403,
+            "start": 1671.419,
+            "end": 1674.129,
+            "text": "But only in their dreams Can men be truly free"
+          },
+          {
+            "index": 404,
+            "start": 1674.297,
+            "end": 1677.132,
+            "text": "'Twas always thus And always thus will be."
+          },
+          {
+            "index": 405,
+            "start": 1678.635,
+            "end": 1682.179,
+            "text": "- Tennyson? - No, Keating."
+          },
+          {
+            "index": 406,
+            "start": 1683.598,
+            "end": 1685.265,
+            "text": "[CHUCKLING]"
+          },
+          {
+            "index": 407,
+            "start": 1686.935,
+            "end": 1688.894,
+            "text": "Hey, I found his senior annual in the library."
+          },
+          {
+            "index": 408,
+            "start": 1690.271,
+            "end": 1692.022,
+            "text": "Listen to this: Captain of the soccer team,"
+          },
+          {
+            "index": 409,
+            "start": 1692.232,
+            "end": 1695.025,
+            "text": "editor of the school annual, Cambridge bound,"
+          },
+          {
+            "index": 410,
+            "start": 1695.235,
+            "end": 1698.32,
+            "text": "thigh man, and the Dead Poets Society."
+          },
+          {
+            "index": 411,
+            "start": 1698.53,
+            "end": 1701.115,
+            "text": "\"Man most likely to do anything. \""
+          }
+        ]
+      }
     }
   ]
 }
