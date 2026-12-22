@@ -236054,6 +236054,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "2b6ce8f3-7672-4c33-a861-343fccf461c4",
+      "createdAt": "2026-12-22T01:14:08.573042Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "indeed",
+        "startOffset": 3,
+        "endOffset": 9,
+        "cueIndex": 800,
+        "cueStart": 3120.867,
+        "cueEnd": 3123.786,
+        "cueText": "To indeed be a god."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3125.441,
+        "bottomCueIndex": 800,
+        "topCueIndex": -1
+      },
+      "selectedText": "indeed",
+      "context": {
+        "bottom": [
+          {
+            "index": 790,
+            "start": 3084.164,
+            "end": 3087.875,
+            "text": "O while I live to be the ruler of life Not a slave."
+          },
+          {
+            "index": 791,
+            "start": 3089.127,
+            "end": 3090.252,
+            "text": "To mount the scaffolds"
+          },
+          {
+            "index": 792,
+            "start": 3090.42,
+            "end": 3093.506,
+            "text": "To advance to the muzzles of guns With perfect nonchalance!"
+          },
+          {
+            "index": 793,
+            "start": 3093.84,
+            "end": 3095.925,
+            "text": "[CLASSICAL MUSIC PLAYING OVER PHONOGRAPH]"
+          },
+          {
+            "index": 794,
+            "start": 3099.137,
+            "end": 3100.971,
+            "text": "Come on, Meeks. Listen to the music."
+          },
+          {
+            "index": 795,
+            "start": 3101.723,
+            "end": 3107.061,
+            "text": "To dance, clap hands, exult Shout, skip, roll on, float on!"
+          },
+          {
+            "index": 796,
+            "start": 3107.229,
+            "end": 3108.854,
+            "text": "KEATING: Yes."
+          },
+          {
+            "index": 797,
+            "start": 3110.315,
+            "end": 3115.027,
+            "text": "O to have life henceforth A poem of new joys"
+          },
+          {
+            "index": 798,
+            "start": 3115.695,
+            "end": 3117.863,
+            "text": "Aw, pbbt. Boo."
+          },
+          {
+            "index": 799,
+            "start": 3118.031,
+            "end": 3120.241,
+            "text": "Come on, Charlie, let it fill your soul."
+          },
+          {
+            "index": 800,
+            "start": 3120.867,
+            "end": 3123.786,
+            "text": "To indeed be a god."
+          },
+          {
+            "index": 801,
+            "start": 3124.996,
+            "end": 3128.332,
+            "text": "Charlie, I got the part. Rah!"
+          },
+          {
+            "index": 802,
+            "start": 3128.5,
+            "end": 3130.501,
+            "text": "I'm gonna play Puck. I'm gonna play Puck."
+          },
+          {
+            "index": 803,
+            "start": 3130.669,
+            "end": 3132.086,
+            "text": "PITTS: What did he say? KNOX: Puck?"
+          },
+          {
+            "index": 804,
+            "start": 3132.254,
+            "end": 3133.546,
+            "text": "- The main part. KNOX: Great, Neil."
+          },
+          {
+            "index": 805,
+            "start": 3133.713,
+            "end": 3134.755,
+            "text": "NEIL: Charlie, I got it."
+          },
+          {
+            "index": 806,
+            "start": 3134.923,
+            "end": 3138.175,
+            "text": "CAMERON: Congratulations. CHARLIE: Good for you, Neil. Good for you."
+          },
+          {
+            "index": 807,
+            "start": 3138.76,
+            "end": 3141.262,
+            "text": "Okay, okay, okay."
+          },
+          {
+            "index": 808,
+            "start": 3141.972,
+            "end": 3144.223,
+            "text": "Neil, how are you gonna do this?"
+          },
+          {
+            "index": 809,
+            "start": 3144.391,
+            "end": 3148.102,
+            "text": "They need a letter of permission from my father and Mr. Nolan."
+          },
+          {
+            "index": 810,
+            "start": 3148.27,
+            "end": 3151.063,
+            "text": "- You're not gonna write it. - Oh, yes, I am."
+          }
+        ]
+      }
     }
   ]
 }
