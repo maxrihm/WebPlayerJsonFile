@@ -231190,6 +231190,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "c4884249-b906-417d-86b1-6ea958630225",
+      "createdAt": "2026-12-22T00:56:22.874822Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "part",
+        "startOffset": 23,
+        "endOffset": 27,
+        "cueIndex": 720,
+        "cueStart": 2789.119,
+        "cueEnd": 2791.704,
+        "cueText": "First, I gotta get the part, then I can worry about that."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2791.202,
+        "bottomCueIndex": 720,
+        "topCueIndex": -1
+      },
+      "selectedText": "part",
+      "context": {
+        "bottom": [
+          {
+            "index": 710,
+            "start": 2763.469,
+            "end": 2764.927,
+            "text": "Aha!"
+          },
+          {
+            "index": 711,
+            "start": 2765.262,
+            "end": 2767.43,
+            "text": "Yes, yes, I'm gonna be an actor."
+          },
+          {
+            "index": 712,
+            "start": 2767.598,
+            "end": 2769.682,
+            "text": "Ever since I can remember, I've wanted to try this."
+          },
+          {
+            "index": 713,
+            "start": 2769.85,
+            "end": 2772.101,
+            "text": "I even tried to go to summer stock auditions last year,"
+          },
+          {
+            "index": 714,
+            "start": 2772.269,
+            "end": 2774.228,
+            "text": "but, of course, my father wouldn't let me."
+          },
+          {
+            "index": 715,
+            "start": 2774.396,
+            "end": 2777.44,
+            "text": "For the first time in my whole life, I know what I want to do."
+          },
+          {
+            "index": 716,
+            "start": 2777.608,
+            "end": 2780.026,
+            "text": "And for the first time, I'm gonna do it!"
+          },
+          {
+            "index": 717,
+            "start": 2780.235,
+            "end": 2783.863,
+            "text": "Whether my father wants me to or not. Carpe diem!"
+          },
+          {
+            "index": 718,
+            "start": 2784.072,
+            "end": 2785.406,
+            "text": "Neil, Neil, hold on."
+          },
+          {
+            "index": 719,
+            "start": 2785.574,
+            "end": 2788.91,
+            "text": "How are you gonna be in a play if your father won't let you?"
+          },
+          {
+            "index": 720,
+            "start": 2789.119,
+            "end": 2791.704,
+            "text": "First, I gotta get the part, then I can worry about that."
+          },
+          {
+            "index": 721,
+            "start": 2791.872,
+            "end": 2795.041,
+            "text": "Won't he kill you if he finds out you went to an audition and didn't tell him?"
+          },
+          {
+            "index": 722,
+            "start": 2795.209,
+            "end": 2798.044,
+            "text": "No. As far as I'm concerned, he won't have to know about any of this."
+          },
+          {
+            "index": 723,
+            "start": 2798.212,
+            "end": 2800.838,
+            "text": "- That's impossible. - Bullshit, nothing's impossible."
+          },
+          {
+            "index": 724,
+            "start": 2801.006,
+            "end": 2803.549,
+            "text": "Why don't you just call him and ask him? Maybe he'll say yes."
+          },
+          {
+            "index": 725,
+            "start": 2803.717,
+            "end": 2805.134,
+            "text": "That's a laugh."
+          },
+          {
+            "index": 726,
+            "start": 2807.721,
+            "end": 2809.972,
+            "text": "If I don't ask him, at least I won't be disobeying him."
+          },
+          {
+            "index": 727,
+            "start": 2810.14,
+            "end": 2813.684,
+            "text": "- Yeah, but if he said no... - Jesus, Todd, whose side are you on?"
+          },
+          {
+            "index": 728,
+            "start": 2823.862,
+            "end": 2826.614,
+            "text": "I mean, I haven't even gotten the part yet."
+          },
+          {
+            "index": 729,
+            "start": 2827.741,
+            "end": 2830.993,
+            "text": "Can't I even enjoy the idea for a little while?"
+          },
+          {
+            "index": 730,
+            "start": 2840.754,
+            "end": 2842.547,
+            "text": "You're coming to the meeting this afternoon?"
+          }
+        ]
+      }
     }
   ]
 }
