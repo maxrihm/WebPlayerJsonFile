@@ -232406,6 +232406,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "84474f07-341b-46e1-a61f-39cea84cf7dd",
+      "createdAt": "2026-12-22T01:00:40.120571Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "cesspool",
+        "startOffset": 34,
+        "endOffset": 42,
+        "cueIndex": 735,
+        "cueStart": 2854.81,
+        "cueEnd": 2856.644,
+        "cueText": "You look about as stirred up as a cesspool."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2856.46,
+        "bottomCueIndex": 735,
+        "topCueIndex": -1
+      },
+      "selectedText": "cesspool",
+      "context": {
+        "bottom": [
+          {
+            "index": 725,
+            "start": 2803.717,
+            "end": 2805.134,
+            "text": "That's a laugh."
+          },
+          {
+            "index": 726,
+            "start": 2807.721,
+            "end": 2809.972,
+            "text": "If I don't ask him, at least I won't be disobeying him."
+          },
+          {
+            "index": 727,
+            "start": 2810.14,
+            "end": 2813.684,
+            "text": "- Yeah, but if he said no... - Jesus, Todd, whose side are you on?"
+          },
+          {
+            "index": 728,
+            "start": 2823.862,
+            "end": 2826.614,
+            "text": "I mean, I haven't even gotten the part yet."
+          },
+          {
+            "index": 729,
+            "start": 2827.741,
+            "end": 2830.993,
+            "text": "Can't I even enjoy the idea for a little while?"
+          },
+          {
+            "index": 730,
+            "start": 2840.754,
+            "end": 2842.547,
+            "text": "You're coming to the meeting this afternoon?"
+          },
+          {
+            "index": 731,
+            "start": 2842.714,
+            "end": 2844.882,
+            "text": "I don't know. Maybe."
+          },
+          {
+            "index": 732,
+            "start": 2845.3,
+            "end": 2849.136,
+            "text": "Nothing Mr. Keating has to say means shit to you, does it, Todd?"
+          },
+          {
+            "index": 733,
+            "start": 2849.972,
+            "end": 2851.764,
+            "text": "- What does that mean? - You're in the club."
+          },
+          {
+            "index": 734,
+            "start": 2851.932,
+            "end": 2854.642,
+            "text": "Being in the club means being stirred up by things."
+          },
+          {
+            "index": 735,
+            "start": 2854.81,
+            "end": 2856.644,
+            "text": "You look about as stirred up as a cesspool."
+          },
+          {
+            "index": 736,
+            "start": 2856.812,
+            "end": 2859.313,
+            "text": "- So you want me out? - No, I want you in."
+          },
+          {
+            "index": 737,
+            "start": 2859.481,
+            "end": 2861.274,
+            "text": "But being in means you gotta do something,"
+          },
+          {
+            "index": 738,
+            "start": 2861.441,
+            "end": 2862.525,
+            "text": "not just say you're in."
+          },
+          {
+            "index": 739,
+            "start": 2863.068,
+            "end": 2864.277,
+            "text": "Well, listen, Neil."
+          },
+          {
+            "index": 740,
+            "start": 2864.444,
+            "end": 2869.615,
+            "text": "I appreciate this concern, but I'm not like you, all right?"
+          },
+          {
+            "index": 741,
+            "start": 2869.825,
+            "end": 2872.41,
+            "text": "You say things and people listen."
+          },
+          {
+            "index": 742,
+            "start": 2872.578,
+            "end": 2875.162,
+            "text": "- I'm not like that. - Don't you think you could be?"
+          },
+          {
+            "index": 743,
+            "start": 2875.33,
+            "end": 2876.956,
+            "text": "No. I..."
+          },
+          {
+            "index": 744,
+            "start": 2877.416,
+            "end": 2879.083,
+            "text": "I don't know, but that's not the point."
+          },
+          {
+            "index": 745,
+            "start": 2879.251,
+            "end": 2881.669,
+            "text": "The point is that there's nothing you can do about it."
+          }
+        ]
+      }
     }
   ]
 }
