@@ -225566,6 +225566,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "f0be15e5-ff89-4eaf-9a2b-2ae43c578a96",
+      "createdAt": "2026-12-22T00:35:50.906190Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "temper",
+        "startOffset": 10,
+        "endOffset": 16,
+        "cueIndex": 603,
+        "cueStart": 2403.984,
+        "cueEnd": 2408.196,
+        "cueText": "One equal temper of heroic hearts"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2409.081,
+        "bottomCueIndex": 603,
+        "topCueIndex": -1
+      },
+      "selectedText": "temper",
+      "context": {
+        "bottom": [
+          {
+            "index": 593,
+            "start": 2373.12,
+            "end": 2375.872,
+            "text": "NEIL: Wow. Did you write that?"
+          },
+          {
+            "index": 594,
+            "start": 2380.086,
+            "end": 2381.961,
+            "text": "CHARLIE: Abraham Cowley."
+          },
+          {
+            "index": 595,
+            "start": 2382.171,
+            "end": 2383.963,
+            "text": "Okay, who's next?"
+          },
+          {
+            "index": 596,
+            "start": 2384.173,
+            "end": 2386.508,
+            "text": "Alfred Lord Tennyson."
+          },
+          {
+            "index": 597,
+            "start": 2386.675,
+            "end": 2388.885,
+            "text": "Come, my friends"
+          },
+          {
+            "index": 598,
+            "start": 2389.053,
+            "end": 2391.93,
+            "text": "'Tis not too late to seek a newer world."
+          },
+          {
+            "index": 599,
+            "start": 2392.098,
+            "end": 2395.433,
+            "text": "For my purpose holds To sail beyond the sunset."
+          },
+          {
+            "index": 600,
+            "start": 2395.601,
+            "end": 2396.935,
+            "text": "And though we are not now"
+          },
+          {
+            "index": 601,
+            "start": 2397.103,
+            "end": 2401.564,
+            "text": "That strength which in old days Moved earth and heaven;"
+          },
+          {
+            "index": 602,
+            "start": 2401.732,
+            "end": 2403.817,
+            "text": "That which we are, we are"
+          },
+          {
+            "index": 603,
+            "start": 2403.984,
+            "end": 2408.196,
+            "text": "One equal temper of heroic hearts"
+          },
+          {
+            "index": 604,
+            "start": 2408.364,
+            "end": 2412.033,
+            "text": "Made weak by time and fate But strong in will"
+          },
+          {
+            "index": 605,
+            "start": 2412.201,
+            "end": 2416.454,
+            "text": "To strive, to seek, to find"
+          },
+          {
+            "index": 606,
+            "start": 2417.456,
+            "end": 2419.707,
+            "text": "And not to yield."
+          },
+          {
+            "index": 607,
+            "start": 2420.876,
+            "end": 2423.336,
+            "text": "Then I had religion And then I had a vision."
+          },
+          {
+            "index": 608,
+            "start": 2423.504,
+            "end": 2425.88,
+            "text": "I could not turn From their revel in derision."
+          },
+          {
+            "index": 609,
+            "start": 2426.048,
+            "end": 2428.633,
+            "text": "Then I saw the Congo Creeping through the black"
+          },
+          {
+            "index": 610,
+            "start": 2428.801,
+            "end": 2431.469,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 611,
+            "start": 2431.679,
+            "end": 2434.097,
+            "text": "Then I saw the Congo Creeping through the black"
+          },
+          {
+            "index": 612,
+            "start": 2434.265,
+            "end": 2436.683,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 613,
+            "start": 2436.851,
+            "end": 2439.31,
+            "text": "[CHANTING] Then I saw the Congo Creeping through the black"
+          }
+        ]
+      }
     }
   ]
 }
