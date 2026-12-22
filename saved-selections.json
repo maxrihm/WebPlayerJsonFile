@@ -239702,6 +239702,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "0d987af8-eaf6-4a2d-af7b-b8cc196f740f",
+      "createdAt": "2026-12-22T01:23:56.654970Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "pounds",
+        "startOffset": 42,
+        "endOffset": 48,
+        "cueIndex": 885,
+        "cueStart": 3436.599,
+        "cueEnd": 3439.56,
+        "cueText": "A sweaty-toothed madman with a stare that pounds my brain."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3439.972,
+        "bottomCueIndex": 885,
+        "topCueIndex": -1
+      },
+      "selectedText": "pounds",
+      "context": {
+        "bottom": [
+          {
+            "index": 875,
+            "start": 3410.615,
+            "end": 3412.157,
+            "text": "- A madman. KEATING: What kind of madman?"
+          },
+          {
+            "index": 876,
+            "start": 3412.325,
+            "end": 3414.576,
+            "text": "- Don't think about it, answer again. - A crazy madman."
+          },
+          {
+            "index": 877,
+            "start": 3414.744,
+            "end": 3417.162,
+            "text": "You can do better. Free up your mind, use your imagination."
+          },
+          {
+            "index": 878,
+            "start": 3417.33,
+            "end": 3420.165,
+            "text": "Say the first thing that pops into your head, even if it's gibberish."
+          },
+          {
+            "index": 879,
+            "start": 3420.333,
+            "end": 3421.917,
+            "text": "A sweaty-toothed madman."
+          },
+          {
+            "index": 880,
+            "start": 3422.085,
+            "end": 3424.67,
+            "text": "Good God, boy, there's a poet in you after all."
+          },
+          {
+            "index": 881,
+            "start": 3424.838,
+            "end": 3427.423,
+            "text": "There, close your eyes. Close your eyes, close them."
+          },
+          {
+            "index": 882,
+            "start": 3427.59,
+            "end": 3430.384,
+            "text": "Now describe what you see."
+          },
+          {
+            "index": 883,
+            "start": 3430.552,
+            "end": 3433.512,
+            "text": "- I close my eyes. KEATING: Yes?"
+          },
+          {
+            "index": 884,
+            "start": 3433.68,
+            "end": 3436.432,
+            "text": "- And this image floats beside me. - A sweaty-toothed madman."
+          },
+          {
+            "index": 885,
+            "start": 3436.599,
+            "end": 3439.56,
+            "text": "A sweaty-toothed madman with a stare that pounds my brain."
+          },
+          {
+            "index": 886,
+            "start": 3439.727,
+            "end": 3442.396,
+            "text": "Oh, that's excellent. Now give him action. Make him do something."
+          },
+          {
+            "index": 887,
+            "start": 3442.564,
+            "end": 3445.482,
+            "text": "- His hands reach out and choke me. KEATING: That's it, wonderful, wonderful."
+          },
+          {
+            "index": 888,
+            "start": 3445.65,
+            "end": 3447.901,
+            "text": "- And all the time he's mumbling. - What's he mumbling?"
+          },
+          {
+            "index": 889,
+            "start": 3448.069,
+            "end": 3451.321,
+            "text": "Mumbling truth. Truth, like a blanket that always leaves your feet cold."
+          },
+          {
+            "index": 890,
+            "start": 3451.489,
+            "end": 3452.656,
+            "text": "[BOYS LAUGHING]"
+          },
+          {
+            "index": 891,
+            "start": 3452.824,
+            "end": 3454.783,
+            "text": "Forget them, forget them. Stay with the blanket."
+          },
+          {
+            "index": 892,
+            "start": 3454.951,
+            "end": 3456.285,
+            "text": "Tell me about that blanket."
+          },
+          {
+            "index": 893,
+            "start": 3456.453,
+            "end": 3459.079,
+            "text": "You can push it, stretch it, it'll never be enough."
+          },
+          {
+            "index": 894,
+            "start": 3459.247,
+            "end": 3461.79,
+            "text": "You kick at it, beat it, it'll never cover any of us."
+          },
+          {
+            "index": 895,
+            "start": 3461.958,
+            "end": 3464.793,
+            "text": "From the moment we enter crying to the moment we leave dying,"
+          }
+        ]
+      }
     }
   ]
 }
