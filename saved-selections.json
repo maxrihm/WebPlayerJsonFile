@@ -238790,6 +238790,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "b25f3453-34bc-490f-82a6-009e62dc4d1b",
+      "createdAt": "2026-12-22T01:21:14.754629Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "yawp",
+        "startOffset": 0,
+        "endOffset": 4,
+        "cueIndex": 858,
+        "cueStart": 3352.557,
+        "cueEnd": 3354.224,
+        "cueText": "yawp"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3353.751,
+        "bottomCueIndex": 858,
+        "topCueIndex": -1
+      },
+      "selectedText": "yawp",
+      "context": {
+        "bottom": [
+          {
+            "index": 848,
+            "start": 3311.474,
+            "end": 3315.144,
+            "text": "Mr. Anderson, I see you sitting there in agony."
+          },
+          {
+            "index": 849,
+            "start": 3315.854,
+            "end": 3318.314,
+            "text": "Come on, Todd, step up. Let's put you out of your misery."
+          },
+          {
+            "index": 850,
+            "start": 3321.276,
+            "end": 3323.235,
+            "text": "I didn't do it. I didn't write a poem."
+          },
+          {
+            "index": 851,
+            "start": 3327.157,
+            "end": 3329.158,
+            "text": "Mr. Anderson thinks that everything inside of him"
+          },
+          {
+            "index": 852,
+            "start": 3329.326,
+            "end": 3331.952,
+            "text": "is worthless and embarrassing."
+          },
+          {
+            "index": 853,
+            "start": 3332.12,
+            "end": 3335.289,
+            "text": "Isn't that right, Todd? Isn't that your worst fear?"
+          },
+          {
+            "index": 854,
+            "start": 3336.875,
+            "end": 3338.125,
+            "text": "Well, I think you're wrong."
+          },
+          {
+            "index": 855,
+            "start": 3338.293,
+            "end": 3342.212,
+            "text": "I think you have something inside of you that is worth a great deal."
+          },
+          {
+            "index": 856,
+            "start": 3342.63,
+            "end": 3345.215,
+            "text": "\"I sound"
+          },
+          {
+            "index": 857,
+            "start": 3346.176,
+            "end": 3351.513,
+            "text": "my barbaric"
+          },
+          {
+            "index": 858,
+            "start": 3352.557,
+            "end": 3354.224,
+            "text": "yawp"
+          },
+          {
+            "index": 859,
+            "start": 3357.354,
+            "end": 3362.024,
+            "text": "over the rooftops of the world. \""
+          },
+          {
+            "index": 860,
+            "start": 3364.319,
+            "end": 3367.946,
+            "text": "W.W., Uncle Walt again."
+          },
+          {
+            "index": 861,
+            "start": 3368.114,
+            "end": 3372.659,
+            "text": "Now, for those of you who don't know, a yawp is a loud cry or yell."
+          },
+          {
+            "index": 862,
+            "start": 3372.827,
+            "end": 3377.081,
+            "text": "Now, Todd, I would like you to give us a demonstration of a barbaric yawp."
+          },
+          {
+            "index": 863,
+            "start": 3378.875,
+            "end": 3382.92,
+            "text": "Come on, you can't yawp sitting down. Let's go. Come on, up."
+          },
+          {
+            "index": 864,
+            "start": 3383.088,
+            "end": 3385.214,
+            "text": "Gotta get in yawping stance."
+          },
+          {
+            "index": 865,
+            "start": 3385.382,
+            "end": 3387.216,
+            "text": "[BOYS LAUGHING]"
+          },
+          {
+            "index": 866,
+            "start": 3387.384,
+            "end": 3390.636,
+            "text": "- A yawp. - No, not just a yawp. A barbaric yawp."
+          },
+          {
+            "index": 867,
+            "start": 3390.804,
+            "end": 3391.929,
+            "text": "Yeah, yeah, right."
+          },
+          {
+            "index": 868,
+            "start": 3392.097,
+            "end": 3395.099,
+            "text": "- Yawp. - Come on, louder."
+          }
+        ]
+      }
     }
   ]
 }
