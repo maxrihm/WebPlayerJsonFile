@@ -231950,6 +231950,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "8aa08bdc-09e3-4968-8572-5c54402b9b04",
+      "createdAt": "2026-12-22T00:58:30.917502Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "enjoy the idea",
+        "startOffset": 13,
+        "endOffset": 27,
+        "cueIndex": 729,
+        "cueStart": 2827.741,
+        "cueEnd": 2830.993,
+        "cueText": "Can't I even enjoy the idea for a little while?"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2830.464,
+        "bottomCueIndex": 729,
+        "topCueIndex": -1
+      },
+      "selectedText": "enjoy the idea",
+      "context": {
+        "bottom": [
+          {
+            "index": 719,
+            "start": 2785.574,
+            "end": 2788.91,
+            "text": "How are you gonna be in a play if your father won't let you?"
+          },
+          {
+            "index": 720,
+            "start": 2789.119,
+            "end": 2791.704,
+            "text": "First, I gotta get the part, then I can worry about that."
+          },
+          {
+            "index": 721,
+            "start": 2791.872,
+            "end": 2795.041,
+            "text": "Won't he kill you if he finds out you went to an audition and didn't tell him?"
+          },
+          {
+            "index": 722,
+            "start": 2795.209,
+            "end": 2798.044,
+            "text": "No. As far as I'm concerned, he won't have to know about any of this."
+          },
+          {
+            "index": 723,
+            "start": 2798.212,
+            "end": 2800.838,
+            "text": "- That's impossible. - Bullshit, nothing's impossible."
+          },
+          {
+            "index": 724,
+            "start": 2801.006,
+            "end": 2803.549,
+            "text": "Why don't you just call him and ask him? Maybe he'll say yes."
+          },
+          {
+            "index": 725,
+            "start": 2803.717,
+            "end": 2805.134,
+            "text": "That's a laugh."
+          },
+          {
+            "index": 726,
+            "start": 2807.721,
+            "end": 2809.972,
+            "text": "If I don't ask him, at least I won't be disobeying him."
+          },
+          {
+            "index": 727,
+            "start": 2810.14,
+            "end": 2813.684,
+            "text": "- Yeah, but if he said no... - Jesus, Todd, whose side are you on?"
+          },
+          {
+            "index": 728,
+            "start": 2823.862,
+            "end": 2826.614,
+            "text": "I mean, I haven't even gotten the part yet."
+          },
+          {
+            "index": 729,
+            "start": 2827.741,
+            "end": 2830.993,
+            "text": "Can't I even enjoy the idea for a little while?"
+          },
+          {
+            "index": 730,
+            "start": 2840.754,
+            "end": 2842.547,
+            "text": "You're coming to the meeting this afternoon?"
+          },
+          {
+            "index": 731,
+            "start": 2842.714,
+            "end": 2844.882,
+            "text": "I don't know. Maybe."
+          },
+          {
+            "index": 732,
+            "start": 2845.3,
+            "end": 2849.136,
+            "text": "Nothing Mr. Keating has to say means shit to you, does it, Todd?"
+          },
+          {
+            "index": 733,
+            "start": 2849.972,
+            "end": 2851.764,
+            "text": "- What does that mean? - You're in the club."
+          },
+          {
+            "index": 734,
+            "start": 2851.932,
+            "end": 2854.642,
+            "text": "Being in the club means being stirred up by things."
+          },
+          {
+            "index": 735,
+            "start": 2854.81,
+            "end": 2856.644,
+            "text": "You look about as stirred up as a cesspool."
+          },
+          {
+            "index": 736,
+            "start": 2856.812,
+            "end": 2859.313,
+            "text": "- So you want me out? - No, I want you in."
+          },
+          {
+            "index": 737,
+            "start": 2859.481,
+            "end": 2861.274,
+            "text": "But being in means you gotta do something,"
+          },
+          {
+            "index": 738,
+            "start": 2861.441,
+            "end": 2862.525,
+            "text": "not just say you're in."
+          },
+          {
+            "index": 739,
+            "start": 2863.068,
+            "end": 2864.277,
+            "text": "Well, listen, Neil."
+          }
+        ]
+      }
     }
   ]
 }
