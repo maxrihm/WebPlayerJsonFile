@@ -239854,6 +239854,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "a16aba97-97d8-4d50-af58-cd184bdce5b3",
+      "createdAt": "2026-12-22T01:25:35.973517Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "it'll never be enough",
+        "startOffset": 29,
+        "endOffset": 50,
+        "cueIndex": 893,
+        "cueStart": 3456.453,
+        "cueEnd": 3459.079,
+        "cueText": "You can push it, stretch it, it'll never be enough."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3459.085,
+        "bottomCueIndex": 893,
+        "topCueIndex": -1
+      },
+      "selectedText": "it'll never be enough",
+      "context": {
+        "bottom": [
+          {
+            "index": 883,
+            "start": 3430.552,
+            "end": 3433.512,
+            "text": "- I close my eyes. KEATING: Yes?"
+          },
+          {
+            "index": 884,
+            "start": 3433.68,
+            "end": 3436.432,
+            "text": "- And this image floats beside me. - A sweaty-toothed madman."
+          },
+          {
+            "index": 885,
+            "start": 3436.599,
+            "end": 3439.56,
+            "text": "A sweaty-toothed madman with a stare that pounds my brain."
+          },
+          {
+            "index": 886,
+            "start": 3439.727,
+            "end": 3442.396,
+            "text": "Oh, that's excellent. Now give him action. Make him do something."
+          },
+          {
+            "index": 887,
+            "start": 3442.564,
+            "end": 3445.482,
+            "text": "- His hands reach out and choke me. KEATING: That's it, wonderful, wonderful."
+          },
+          {
+            "index": 888,
+            "start": 3445.65,
+            "end": 3447.901,
+            "text": "- And all the time he's mumbling. - What's he mumbling?"
+          },
+          {
+            "index": 889,
+            "start": 3448.069,
+            "end": 3451.321,
+            "text": "Mumbling truth. Truth, like a blanket that always leaves your feet cold."
+          },
+          {
+            "index": 890,
+            "start": 3451.489,
+            "end": 3452.656,
+            "text": "[BOYS LAUGHING]"
+          },
+          {
+            "index": 891,
+            "start": 3452.824,
+            "end": 3454.783,
+            "text": "Forget them, forget them. Stay with the blanket."
+          },
+          {
+            "index": 892,
+            "start": 3454.951,
+            "end": 3456.285,
+            "text": "Tell me about that blanket."
+          },
+          {
+            "index": 893,
+            "start": 3456.453,
+            "end": 3459.079,
+            "text": "You can push it, stretch it, it'll never be enough."
+          },
+          {
+            "index": 894,
+            "start": 3459.247,
+            "end": 3461.79,
+            "text": "You kick at it, beat it, it'll never cover any of us."
+          },
+          {
+            "index": 895,
+            "start": 3461.958,
+            "end": 3464.793,
+            "text": "From the moment we enter crying to the moment we leave dying,"
+          },
+          {
+            "index": 896,
+            "start": 3464.961,
+            "end": 3469.756,
+            "text": "it'll just cover your face as you wail and cry and scream."
+          },
+          {
+            "index": 897,
+            "start": 3475.472,
+            "end": 3476.513,
+            "text": "[BOYS CLAPPING]"
+          },
+          {
+            "index": 898,
+            "start": 3476.681,
+            "end": 3478.223,
+            "text": "BOY 1: Yeah. BOY 2: Yeah."
+          },
+          {
+            "index": 899,
+            "start": 3478.85,
+            "end": 3481.143,
+            "text": "KEATING: Don't you forget this."
+          },
+          {
+            "index": 900,
+            "start": 3541.246,
+            "end": 3543.33,
+            "text": "[COUGHING AND LAUGHING]"
+          },
+          {
+            "index": 901,
+            "start": 3543.831,
+            "end": 3547.042,
+            "text": "- Atta boy, Pittsie, inhale deeply. MEEKS: My dad collects a lot of pipes."
+          },
+          {
+            "index": 902,
+            "start": 3547.252,
+            "end": 3550.17,
+            "text": "CHARLIE: Really? Mine's got 30. PITTS: Your parents collect pipes?"
+          },
+          {
+            "index": 903,
+            "start": 3550.338,
+            "end": 3552.172,
+            "text": "Oh, that's really interesting."
+          }
+        ]
+      }
     }
   ]
 }
