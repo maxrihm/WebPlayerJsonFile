@@ -226630,6 +226630,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "5cab2f6a-b508-4725-97c2-14ec233931cc",
+      "createdAt": "2026-12-22T00:38:33.471560Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "track",
+        "startOffset": 41,
+        "endOffset": 46,
+        "cueIndex": 616,
+        "cueStart": 2444.733,
+        "cueEnd": 2447.026,
+        "cueText": "Cutting through the forest With a golden track."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2447.181,
+        "bottomCueIndex": 616,
+        "topCueIndex": -1
+      },
+      "selectedText": "track",
+      "context": {
+        "bottom": [
+          {
+            "index": 606,
+            "start": 2417.456,
+            "end": 2419.707,
+            "text": "And not to yield."
+          },
+          {
+            "index": 607,
+            "start": 2420.876,
+            "end": 2423.336,
+            "text": "Then I had religion And then I had a vision."
+          },
+          {
+            "index": 608,
+            "start": 2423.504,
+            "end": 2425.88,
+            "text": "I could not turn From their revel in derision."
+          },
+          {
+            "index": 609,
+            "start": 2426.048,
+            "end": 2428.633,
+            "text": "Then I saw the Congo Creeping through the black"
+          },
+          {
+            "index": 610,
+            "start": 2428.801,
+            "end": 2431.469,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 611,
+            "start": 2431.679,
+            "end": 2434.097,
+            "text": "Then I saw the Congo Creeping through the black"
+          },
+          {
+            "index": 612,
+            "start": 2434.265,
+            "end": 2436.683,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 613,
+            "start": 2436.851,
+            "end": 2439.31,
+            "text": "[CHANTING] Then I saw the Congo Creeping through the black"
+          },
+          {
+            "index": 614,
+            "start": 2439.478,
+            "end": 2441.98,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 615,
+            "start": 2442.189,
+            "end": 2444.566,
+            "text": "Then I saw the Congo Creeping through the black"
+          },
+          {
+            "index": 616,
+            "start": 2444.733,
+            "end": 2447.026,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 617,
+            "start": 2447.194,
+            "end": 2449.612,
+            "text": "Then I saw the Congo Creeping through the black"
+          },
+          {
+            "index": 618,
+            "start": 2449.78,
+            "end": 2452.365,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 619,
+            "start": 2452.575,
+            "end": 2454.576,
+            "text": "Then I saw the Congo Creeping through the black"
+          },
+          {
+            "index": 620,
+            "start": 2454.743,
+            "end": 2457.036,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 621,
+            "start": 2457.204,
+            "end": 2459.414,
+            "text": "Then I saw the Congo Creeping through the black"
+          },
+          {
+            "index": 622,
+            "start": 2459.582,
+            "end": 2461.916,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 623,
+            "start": 2462.084,
+            "end": 2464.419,
+            "text": "Then I saw the Congo Creeping through the black"
+          },
+          {
+            "index": 624,
+            "start": 2464.587,
+            "end": 2466.921,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 625,
+            "start": 2467.089,
+            "end": 2469.382,
+            "text": "NEIL: Take it, Meeks. Take it away."
+          },
+          {
+            "index": 626,
+            "start": 2469.55,
+            "end": 2471.843,
+            "text": "Cutting through the forest With a golden track."
+          }
+        ]
+      }
     }
   ]
 }
