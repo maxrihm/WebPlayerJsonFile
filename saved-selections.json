@@ -233774,6 +233774,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "7d4dcdc2-b76d-4c59-9023-c35f8848fc96",
+      "createdAt": "2026-12-22T01:06:42.865033Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "line up single file",
+        "startOffset": 4,
+        "endOffset": 23,
+        "cueIndex": 777,
+        "cueStart": 3045.083,
+        "cueEnd": 3047.418,
+        "cueText": "and line up single file."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3046.227,
+        "bottomCueIndex": 777,
+        "topCueIndex": -1
+      },
+      "selectedText": "line up single file",
+      "context": {
+        "bottom": [
+          {
+            "index": 767,
+            "start": 2974.429,
+            "end": 2976.514,
+            "text": "[CHEERING]"
+          },
+          {
+            "index": 768,
+            "start": 2987.567,
+            "end": 2989.652,
+            "text": "[MARCHING BAND PLAYING AND PEOPLE WHOOPING]"
+          },
+          {
+            "index": 769,
+            "start": 3017.222,
+            "end": 3019.39,
+            "text": "COACH: Okay, everybody on the bus."
+          },
+          {
+            "index": 770,
+            "start": 3019.599,
+            "end": 3021.559,
+            "text": "Let's go, boys."
+          },
+          {
+            "index": 771,
+            "start": 3022.519,
+            "end": 3026.897,
+            "text": "Come on, let's go. On the bus, boys, now."
+          },
+          {
+            "index": 772,
+            "start": 3029.443,
+            "end": 3032.445,
+            "text": "Now, devotees may argue that one sport or game"
+          },
+          {
+            "index": 773,
+            "start": 3032.612,
+            "end": 3035.281,
+            "text": "is inherently better than another."
+          },
+          {
+            "index": 774,
+            "start": 3035.449,
+            "end": 3037.95,
+            "text": "For me, sport is actually a chance for us"
+          },
+          {
+            "index": 775,
+            "start": 3038.118,
+            "end": 3041.203,
+            "text": "to have other human beings push us to excel."
+          },
+          {
+            "index": 776,
+            "start": 3041.872,
+            "end": 3044.874,
+            "text": "I want you all to come over here and take a slip of paper"
+          },
+          {
+            "index": 777,
+            "start": 3045.083,
+            "end": 3047.418,
+            "text": "and line up single file."
+          },
+          {
+            "index": 778,
+            "start": 3048.003,
+            "end": 3050.379,
+            "text": "Mr. Meeks, time to inherit the earth."
+          },
+          {
+            "index": 779,
+            "start": 3050.547,
+            "end": 3053.841,
+            "text": "Mr. Pitts, rise above your name."
+          },
+          {
+            "index": 780,
+            "start": 3054.009,
+            "end": 3057.47,
+            "text": "I want you to hand these out to the boys, one apiece."
+          },
+          {
+            "index": 781,
+            "start": 3059.056,
+            "end": 3060.139,
+            "text": "[WHISTLE BLOWS]"
+          },
+          {
+            "index": 782,
+            "start": 3060.307,
+            "end": 3061.974,
+            "text": "You know what to do, Pitts."
+          },
+          {
+            "index": 783,
+            "start": 3062.142,
+            "end": 3065.478,
+            "text": "O to struggle against great odds To meet enemies undaunted."
+          },
+          {
+            "index": 784,
+            "start": 3065.645,
+            "end": 3068.481,
+            "text": "KEATING: Sounds to me like you're daunted. Say it like you're undaunted."
+          },
+          {
+            "index": 785,
+            "start": 3068.648,
+            "end": 3071.692,
+            "text": "O to struggle against great odds To meet enemies undaunted."
+          },
+          {
+            "index": 786,
+            "start": 3071.86,
+            "end": 3073.694,
+            "text": "KEATING: Now, go on."
+          },
+          {
+            "index": 787,
+            "start": 3074.196,
+            "end": 3076.405,
+            "text": "Yes. Next."
+          }
+        ]
+      }
     }
   ]
 }
