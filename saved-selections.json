@@ -230126,6 +230126,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "e61bb0fd-6eb3-4944-b371-27608a2c8955",
+      "createdAt": "2026-12-22T00:52:47.122870Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "CLICKS",
+        "startOffset": 6,
+        "endOffset": 12,
+        "cueIndex": 700,
+        "cueStart": 2735.566,
+        "cueEnd": 2737.024,
+        "cueText": "[DOOR CLICKS]"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2738.56,
+        "bottomCueIndex": 700,
+        "topCueIndex": -1
+      },
+      "selectedText": "CLICKS",
+      "context": {
+        "bottom": [
+          {
+            "index": 690,
+            "start": 2682.221,
+            "end": 2684.305,
+            "text": "[BOYS SNICKERING]"
+          },
+          {
+            "index": 691,
+            "start": 2695.859,
+            "end": 2697.735,
+            "text": "Take a power train in two."
+          },
+          {
+            "index": 692,
+            "start": 2699.53,
+            "end": 2700.78,
+            "text": "Three."
+          },
+          {
+            "index": 693,
+            "start": 2700.948,
+            "end": 2703.783,
+            "text": "- Keep your eyes in the boat. BOY: Stroke."
+          },
+          {
+            "index": 694,
+            "start": 2703.951,
+            "end": 2705.118,
+            "text": "NOLAN: Quick, captain. BOY: Let's go."
+          },
+          {
+            "index": 695,
+            "start": 2705.828,
+            "end": 2707.328,
+            "text": "MEEKS: We got it, Pittsie, we got it."
+          },
+          {
+            "index": 696,
+            "start": 2707.496,
+            "end": 2709.747,
+            "text": "[WANDA JACKSON'S \"LET'S HAVE A PARTY\" PLAYING ON RADIO]"
+          },
+          {
+            "index": 697,
+            "start": 2710.165,
+            "end": 2712.834,
+            "text": "Radio Free America."
+          },
+          {
+            "index": 698,
+            "start": 2713.043,
+            "end": 2715.128,
+            "text": "[GRUNTING]"
+          },
+          {
+            "index": 699,
+            "start": 2726.724,
+            "end": 2728.891,
+            "text": "NOLAN: Let's do it again."
+          },
+          {
+            "index": 700,
+            "start": 2735.566,
+            "end": 2737.024,
+            "text": "[DOOR CLICKS]"
+          },
+          {
+            "index": 701,
+            "start": 2740.946,
+            "end": 2742.488,
+            "text": "- I found it. - You found what?"
+          },
+          {
+            "index": 702,
+            "start": 2742.656,
+            "end": 2745.908,
+            "text": "What I want to do right now. What's really, really inside of me."
+          },
+          {
+            "index": 703,
+            "start": 2746.118,
+            "end": 2748.244,
+            "text": "TODD: \"A Midsummer Night's Dream\"? NEIL: This is it."
+          },
+          {
+            "index": 704,
+            "start": 2748.412,
+            "end": 2750.413,
+            "text": "TODD: What is that? NEIL: It's a play, dummy."
+          },
+          {
+            "index": 705,
+            "start": 2750.581,
+            "end": 2753.791,
+            "text": "I know that. What does it have to do with you?"
+          },
+          {
+            "index": 706,
+            "start": 2754.001,
+            "end": 2755.96,
+            "text": "All right, they're putting it on at Henley Hall."
+          },
+          {
+            "index": 707,
+            "start": 2756.128,
+            "end": 2758.337,
+            "text": "Open tryouts. Open tryouts."
+          },
+          {
+            "index": 708,
+            "start": 2758.547,
+            "end": 2760.339,
+            "text": "- Yes, so? - So..."
+          },
+          {
+            "index": 709,
+            "start": 2761.884,
+            "end": 2762.967,
+            "text": "I'm gonna act."
+          },
+          {
+            "index": 710,
+            "start": 2763.469,
+            "end": 2764.927,
+            "text": "Aha!"
+          }
+        ]
+      }
     }
   ]
 }
