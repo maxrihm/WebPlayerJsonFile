@@ -236814,6 +236814,310 @@
           }
         ]
       }
+    },
+    {
+      "id": "bc5907f8-f982-4809-a54f-e1a0b5c9e0aa",
+      "createdAt": "2026-12-22T01:16:44.073471Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "SNICKERING",
+        "startOffset": 19,
+        "endOffset": 29,
+        "cueIndex": 827,
+        "cueStart": 3242.405,
+        "cueEnd": 3244.49,
+        "cueText": "[BOYS SNORTING AND SNICKERING]"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3244.686,
+        "bottomCueIndex": 827,
+        "topCueIndex": -1
+      },
+      "selectedText": "SNICKERING",
+      "context": {
+        "bottom": [
+          {
+            "index": 817,
+            "start": 3170.041,
+            "end": 3171.542,
+            "text": "[LAUGHING]"
+          },
+          {
+            "index": 818,
+            "start": 3171.71,
+            "end": 3173.127,
+            "text": "This is great."
+          },
+          {
+            "index": 819,
+            "start": 3173.753,
+            "end": 3175.838,
+            "text": "[BAGPIPES PLAYING]"
+          },
+          {
+            "index": 820,
+            "start": 3201.656,
+            "end": 3203.741,
+            "text": "[MOUTHING]"
+          },
+          {
+            "index": 821,
+            "start": 3223.428,
+            "end": 3226.096,
+            "text": "- \"To Chris. \" BOY: Who's Chris?"
+          },
+          {
+            "index": 822,
+            "start": 3226.264,
+            "end": 3228.974,
+            "text": "CHARLIE: Mmm. Chris."
+          },
+          {
+            "index": 823,
+            "start": 3229.559,
+            "end": 3232.353,
+            "text": "I see a sweetness in her smile."
+          },
+          {
+            "index": 824,
+            "start": 3232.771,
+            "end": 3235.648,
+            "text": "Bright light shines from her eyes."
+          },
+          {
+            "index": 825,
+            "start": 3237.067,
+            "end": 3240.778,
+            "text": "But life is complete Contentment is mine"
+          },
+          {
+            "index": 826,
+            "start": 3240.946,
+            "end": 3242.238,
+            "text": "Just knowing that..."
+          },
+          {
+            "index": 827,
+            "start": 3242.405,
+            "end": 3244.49,
+            "text": "[BOYS SNORTING AND SNICKERING]"
+          },
+          {
+            "index": 828,
+            "start": 3244.908,
+            "end": 3246.742,
+            "text": "Just knowing that"
+          },
+          {
+            "index": 829,
+            "start": 3246.91,
+            "end": 3248.077,
+            "text": "[HOPKINS LAUGHING]"
+          },
+          {
+            "index": 830,
+            "start": 3248.245,
+            "end": 3250.079,
+            "text": "She's alive."
+          },
+          {
+            "index": 831,
+            "start": 3250.247,
+            "end": 3252.79,
+            "text": "- Sorry, captain, it's stupid. - No, no, it's not stupid."
+          },
+          {
+            "index": 832,
+            "start": 3252.958,
+            "end": 3254.333,
+            "text": "It's a good effort."
+          },
+          {
+            "index": 833,
+            "start": 3254.501,
+            "end": 3257.002,
+            "text": "It touched on one of the major themes: Love."
+          },
+          {
+            "index": 834,
+            "start": 3257.629,
+            "end": 3260.13,
+            "text": "A major theme not only in poetry, but life."
+          },
+          {
+            "index": 835,
+            "start": 3260.84,
+            "end": 3264.593,
+            "text": "Mr. Hopkins, you were laughing. You're up."
+          },
+          {
+            "index": 836,
+            "start": 3274.187,
+            "end": 3277.94,
+            "text": "The cat sat on the mat."
+          },
+          {
+            "index": 837,
+            "start": 3278.4,
+            "end": 3280.484,
+            "text": "[BOYS LAUGHING]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "54af1aa8-b4e8-46e1-bb12-edd97235b3ec",
+      "createdAt": "2026-12-22T01:16:42.232083Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "SNORTING",
+        "startOffset": 6,
+        "endOffset": 14,
+        "cueIndex": 827,
+        "cueStart": 3242.405,
+        "cueEnd": 3244.49,
+        "cueText": "[BOYS SNORTING AND SNICKERING]"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3244.686,
+        "bottomCueIndex": 827,
+        "topCueIndex": -1
+      },
+      "selectedText": "SNORTING",
+      "context": {
+        "bottom": [
+          {
+            "index": 817,
+            "start": 3170.041,
+            "end": 3171.542,
+            "text": "[LAUGHING]"
+          },
+          {
+            "index": 818,
+            "start": 3171.71,
+            "end": 3173.127,
+            "text": "This is great."
+          },
+          {
+            "index": 819,
+            "start": 3173.753,
+            "end": 3175.838,
+            "text": "[BAGPIPES PLAYING]"
+          },
+          {
+            "index": 820,
+            "start": 3201.656,
+            "end": 3203.741,
+            "text": "[MOUTHING]"
+          },
+          {
+            "index": 821,
+            "start": 3223.428,
+            "end": 3226.096,
+            "text": "- \"To Chris. \" BOY: Who's Chris?"
+          },
+          {
+            "index": 822,
+            "start": 3226.264,
+            "end": 3228.974,
+            "text": "CHARLIE: Mmm. Chris."
+          },
+          {
+            "index": 823,
+            "start": 3229.559,
+            "end": 3232.353,
+            "text": "I see a sweetness in her smile."
+          },
+          {
+            "index": 824,
+            "start": 3232.771,
+            "end": 3235.648,
+            "text": "Bright light shines from her eyes."
+          },
+          {
+            "index": 825,
+            "start": 3237.067,
+            "end": 3240.778,
+            "text": "But life is complete Contentment is mine"
+          },
+          {
+            "index": 826,
+            "start": 3240.946,
+            "end": 3242.238,
+            "text": "Just knowing that..."
+          },
+          {
+            "index": 827,
+            "start": 3242.405,
+            "end": 3244.49,
+            "text": "[BOYS SNORTING AND SNICKERING]"
+          },
+          {
+            "index": 828,
+            "start": 3244.908,
+            "end": 3246.742,
+            "text": "Just knowing that"
+          },
+          {
+            "index": 829,
+            "start": 3246.91,
+            "end": 3248.077,
+            "text": "[HOPKINS LAUGHING]"
+          },
+          {
+            "index": 830,
+            "start": 3248.245,
+            "end": 3250.079,
+            "text": "She's alive."
+          },
+          {
+            "index": 831,
+            "start": 3250.247,
+            "end": 3252.79,
+            "text": "- Sorry, captain, it's stupid. - No, no, it's not stupid."
+          },
+          {
+            "index": 832,
+            "start": 3252.958,
+            "end": 3254.333,
+            "text": "It's a good effort."
+          },
+          {
+            "index": 833,
+            "start": 3254.501,
+            "end": 3257.002,
+            "text": "It touched on one of the major themes: Love."
+          },
+          {
+            "index": 834,
+            "start": 3257.629,
+            "end": 3260.13,
+            "text": "A major theme not only in poetry, but life."
+          },
+          {
+            "index": 835,
+            "start": 3260.84,
+            "end": 3264.593,
+            "text": "Mr. Hopkins, you were laughing. You're up."
+          },
+          {
+            "index": 836,
+            "start": 3274.187,
+            "end": 3277.94,
+            "text": "The cat sat on the mat."
+          },
+          {
+            "index": 837,
+            "start": 3278.4,
+            "end": 3280.484,
+            "text": "[BOYS LAUGHING]"
+          }
+        ]
+      }
     }
   ]
 }
