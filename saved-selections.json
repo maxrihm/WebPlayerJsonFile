@@ -222374,6 +222374,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "9d85cabb-2121-40d9-a217-a69b48de06e9",
+      "createdAt": "2026-12-22T00:21:42.011296Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "keep anything back",
+        "startOffset": 15,
+        "endOffset": 33,
+        "cueIndex": 547,
+        "cueStart": 2241.239,
+        "cueEnd": 2243.031,
+        "cueText": "CHARLIE: Don't keep anything back, either."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2242.575,
+        "bottomCueIndex": 547,
+        "topCueIndex": -1
+      },
+      "selectedText": "keep anything back",
+      "context": {
+        "bottom": [
+          {
+            "index": 537,
+            "start": 2216.38,
+            "end": 2217.839,
+            "text": "I'll second that."
+          },
+          {
+            "index": 538,
+            "start": 2218.466,
+            "end": 2220.425,
+            "text": "\"To put to rout all that was not life,"
+          },
+          {
+            "index": 539,
+            "start": 2220.593,
+            "end": 2224.804,
+            "text": "and not, when I had come to die, discover that I had not lived. \""
+          },
+          {
+            "index": 540,
+            "start": 2225.556,
+            "end": 2227.015,
+            "text": "[WHISTLES]"
+          },
+          {
+            "index": 541,
+            "start": 2227.391,
+            "end": 2230.018,
+            "text": "And Keating's marked a bunch of other pages."
+          },
+          {
+            "index": 542,
+            "start": 2230.186,
+            "end": 2231.436,
+            "text": "CHARLIE: All right, intermission."
+          },
+          {
+            "index": 543,
+            "start": 2231.646,
+            "end": 2233.73,
+            "text": "Dig deep, right here. Right here, lay it down."
+          },
+          {
+            "index": 544,
+            "start": 2233.898,
+            "end": 2235.857,
+            "text": "KNOX: On the mud? We're gonna put our food on the mud?"
+          },
+          {
+            "index": 545,
+            "start": 2236.067,
+            "end": 2238.151,
+            "text": "Meeks, put your coat down. Picnic blanket."
+          },
+          {
+            "index": 546,
+            "start": 2238.361,
+            "end": 2241.071,
+            "text": "PITTS: Use Meeks' coat. MEEKS: \"Use Meeks' coat. \""
+          },
+          {
+            "index": 547,
+            "start": 2241.239,
+            "end": 2243.031,
+            "text": "CHARLIE: Don't keep anything back, either."
+          },
+          {
+            "index": 548,
+            "start": 2243.199,
+            "end": 2245.158,
+            "text": "You guys are always bumming my smokes."
+          },
+          {
+            "index": 549,
+            "start": 2245.326,
+            "end": 2246.91,
+            "text": "MEEKS: Raisins? PITTS: Yeah."
+          },
+          {
+            "index": 550,
+            "start": 2247.078,
+            "end": 2248.119,
+            "text": "CHARLIE: Wait a minute."
+          },
+          {
+            "index": 551,
+            "start": 2248.287,
+            "end": 2251.081,
+            "text": "- Who gave us half a roll? PITTS: I'm eating the other half."
+          },
+          {
+            "index": 552,
+            "start": 2251.249,
+            "end": 2254.084,
+            "text": "CHARLIE: Come on. PITTS: What, you want me to put it back?"
+          },
+          {
+            "index": 553,
+            "start": 2254.293,
+            "end": 2256.002,
+            "text": "It was a dark and rainy night."
+          },
+          {
+            "index": 554,
+            "start": 2256.17,
+            "end": 2259.547,
+            "text": "And this old lady who had a passion for jigsaw puzzles"
+          },
+          {
+            "index": 555,
+            "start": 2259.715,
+            "end": 2264.135,
+            "text": "sat by herself in her house at her table to complete a new jigsaw puzzle."
+          },
+          {
+            "index": 556,
+            "start": 2264.845,
+            "end": 2269.015,
+            "text": "As she pieced the puzzle together, she realized to her astonishment"
+          },
+          {
+            "index": 557,
+            "start": 2269.183,
+            "end": 2272.644,
+            "text": "that the image that was formed was her very own room,"
+          }
+        ]
+      }
     }
   ]
 }
