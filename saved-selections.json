@@ -230734,6 +230734,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "f2f7d5b3-8f14-4fc8-aa17-87b8cdd66255",
+      "createdAt": "2026-12-22T00:55:05.976566Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Ever since I can remember",
+        "startOffset": 0,
+        "endOffset": 25,
+        "cueIndex": 712,
+        "cueStart": 2767.598,
+        "cueEnd": 2769.682,
+        "cueText": "Ever since I can remember, I've wanted to try this."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2769.906,
+        "bottomCueIndex": 712,
+        "topCueIndex": -1
+      },
+      "selectedText": "Ever since I can remember",
+      "context": {
+        "bottom": [
+          {
+            "index": 702,
+            "start": 2742.656,
+            "end": 2745.908,
+            "text": "What I want to do right now. What's really, really inside of me."
+          },
+          {
+            "index": 703,
+            "start": 2746.118,
+            "end": 2748.244,
+            "text": "TODD: \"A Midsummer Night's Dream\"? NEIL: This is it."
+          },
+          {
+            "index": 704,
+            "start": 2748.412,
+            "end": 2750.413,
+            "text": "TODD: What is that? NEIL: It's a play, dummy."
+          },
+          {
+            "index": 705,
+            "start": 2750.581,
+            "end": 2753.791,
+            "text": "I know that. What does it have to do with you?"
+          },
+          {
+            "index": 706,
+            "start": 2754.001,
+            "end": 2755.96,
+            "text": "All right, they're putting it on at Henley Hall."
+          },
+          {
+            "index": 707,
+            "start": 2756.128,
+            "end": 2758.337,
+            "text": "Open tryouts. Open tryouts."
+          },
+          {
+            "index": 708,
+            "start": 2758.547,
+            "end": 2760.339,
+            "text": "- Yes, so? - So..."
+          },
+          {
+            "index": 709,
+            "start": 2761.884,
+            "end": 2762.967,
+            "text": "I'm gonna act."
+          },
+          {
+            "index": 710,
+            "start": 2763.469,
+            "end": 2764.927,
+            "text": "Aha!"
+          },
+          {
+            "index": 711,
+            "start": 2765.262,
+            "end": 2767.43,
+            "text": "Yes, yes, I'm gonna be an actor."
+          },
+          {
+            "index": 712,
+            "start": 2767.598,
+            "end": 2769.682,
+            "text": "Ever since I can remember, I've wanted to try this."
+          },
+          {
+            "index": 713,
+            "start": 2769.85,
+            "end": 2772.101,
+            "text": "I even tried to go to summer stock auditions last year,"
+          },
+          {
+            "index": 714,
+            "start": 2772.269,
+            "end": 2774.228,
+            "text": "but, of course, my father wouldn't let me."
+          },
+          {
+            "index": 715,
+            "start": 2774.396,
+            "end": 2777.44,
+            "text": "For the first time in my whole life, I know what I want to do."
+          },
+          {
+            "index": 716,
+            "start": 2777.608,
+            "end": 2780.026,
+            "text": "And for the first time, I'm gonna do it!"
+          },
+          {
+            "index": 717,
+            "start": 2780.235,
+            "end": 2783.863,
+            "text": "Whether my father wants me to or not. Carpe diem!"
+          },
+          {
+            "index": 718,
+            "start": 2784.072,
+            "end": 2785.406,
+            "text": "Neil, Neil, hold on."
+          },
+          {
+            "index": 719,
+            "start": 2785.574,
+            "end": 2788.91,
+            "text": "How are you gonna be in a play if your father won't let you?"
+          },
+          {
+            "index": 720,
+            "start": 2789.119,
+            "end": 2791.704,
+            "text": "First, I gotta get the part, then I can worry about that."
+          },
+          {
+            "index": 721,
+            "start": 2791.872,
+            "end": 2795.041,
+            "text": "Won't he kill you if he finds out you went to an audition and didn't tell him?"
+          },
+          {
+            "index": 722,
+            "start": 2795.209,
+            "end": 2798.044,
+            "text": "No. As far as I'm concerned, he won't have to know about any of this."
+          }
+        ]
+      }
     }
   ]
 }
