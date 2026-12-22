@@ -222070,6 +222070,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "d53b50ae-e047-4296-8a4a-06a8ca06e276",
+      "createdAt": "2026-12-22T00:20:56.971506Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Dig",
+        "startOffset": 0,
+        "endOffset": 3,
+        "cueIndex": 543,
+        "cueStart": 2231.646,
+        "cueEnd": 2233.73,
+        "cueText": "Dig deep, right here. Right here, lay it down."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2232.662,
+        "bottomCueIndex": 543,
+        "topCueIndex": -1
+      },
+      "selectedText": "Dig",
+      "context": {
+        "bottom": [
+          {
+            "index": 533,
+            "start": 2205.453,
+            "end": 2207.287,
+            "text": "I'll now read the traditional opening message"
+          },
+          {
+            "index": 534,
+            "start": 2207.455,
+            "end": 2210.373,
+            "text": "by society member Henry David Thoreau."
+          },
+          {
+            "index": 535,
+            "start": 2211.042,
+            "end": 2213.543,
+            "text": "\"I went to the woods because I wanted to live deliberately."
+          },
+          {
+            "index": 536,
+            "start": 2213.711,
+            "end": 2216.171,
+            "text": "I wanted to live deep and suck out all the marrow of life. \""
+          },
+          {
+            "index": 537,
+            "start": 2216.38,
+            "end": 2217.839,
+            "text": "I'll second that."
+          },
+          {
+            "index": 538,
+            "start": 2218.466,
+            "end": 2220.425,
+            "text": "\"To put to rout all that was not life,"
+          },
+          {
+            "index": 539,
+            "start": 2220.593,
+            "end": 2224.804,
+            "text": "and not, when I had come to die, discover that I had not lived. \""
+          },
+          {
+            "index": 540,
+            "start": 2225.556,
+            "end": 2227.015,
+            "text": "[WHISTLES]"
+          },
+          {
+            "index": 541,
+            "start": 2227.391,
+            "end": 2230.018,
+            "text": "And Keating's marked a bunch of other pages."
+          },
+          {
+            "index": 542,
+            "start": 2230.186,
+            "end": 2231.436,
+            "text": "CHARLIE: All right, intermission."
+          },
+          {
+            "index": 543,
+            "start": 2231.646,
+            "end": 2233.73,
+            "text": "Dig deep, right here. Right here, lay it down."
+          },
+          {
+            "index": 544,
+            "start": 2233.898,
+            "end": 2235.857,
+            "text": "KNOX: On the mud? We're gonna put our food on the mud?"
+          },
+          {
+            "index": 545,
+            "start": 2236.067,
+            "end": 2238.151,
+            "text": "Meeks, put your coat down. Picnic blanket."
+          },
+          {
+            "index": 546,
+            "start": 2238.361,
+            "end": 2241.071,
+            "text": "PITTS: Use Meeks' coat. MEEKS: \"Use Meeks' coat. \""
+          },
+          {
+            "index": 547,
+            "start": 2241.239,
+            "end": 2243.031,
+            "text": "CHARLIE: Don't keep anything back, either."
+          },
+          {
+            "index": 548,
+            "start": 2243.199,
+            "end": 2245.158,
+            "text": "You guys are always bumming my smokes."
+          },
+          {
+            "index": 549,
+            "start": 2245.326,
+            "end": 2246.91,
+            "text": "MEEKS: Raisins? PITTS: Yeah."
+          },
+          {
+            "index": 550,
+            "start": 2247.078,
+            "end": 2248.119,
+            "text": "CHARLIE: Wait a minute."
+          },
+          {
+            "index": 551,
+            "start": 2248.287,
+            "end": 2251.081,
+            "text": "- Who gave us half a roll? PITTS: I'm eating the other half."
+          },
+          {
+            "index": 552,
+            "start": 2251.249,
+            "end": 2254.084,
+            "text": "CHARLIE: Come on. PITTS: What, you want me to put it back?"
+          },
+          {
+            "index": 553,
+            "start": 2254.293,
+            "end": 2256.002,
+            "text": "It was a dark and rainy night."
+          }
+        ]
+      }
     }
   ]
 }
