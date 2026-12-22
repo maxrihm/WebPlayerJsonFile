@@ -229062,6 +229062,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "5c730137-0855-4fe6-8274-a34a39189ca0",
+      "createdAt": "2026-12-22T00:49:00.152574Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "lead",
+        "startOffset": 24,
+        "endOffset": 28,
+        "cueIndex": 674,
+        "cueStart": 2634.048,
+        "cueEnd": 2637.258,
+        "cueText": "Thoreau said, \"Most men lead lives of quiet desperation. \""
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2636.154,
+        "bottomCueIndex": 674,
+        "topCueIndex": -1
+      },
+      "selectedText": "lead",
+      "context": {
+        "bottom": [
+          {
+            "index": 664,
+            "start": 2604.435,
+            "end": 2605.518,
+            "text": "You don't believe me?"
+          },
+          {
+            "index": 665,
+            "start": 2606.103,
+            "end": 2608.438,
+            "text": "Come see for yourselves. Come on."
+          },
+          {
+            "index": 666,
+            "start": 2609.273,
+            "end": 2610.607,
+            "text": "Come on."
+          },
+          {
+            "index": 667,
+            "start": 2610.774,
+            "end": 2612.692,
+            "text": "Just when you think you know something,"
+          },
+          {
+            "index": 668,
+            "start": 2612.86,
+            "end": 2614.444,
+            "text": "you have to look at it in another way."
+          },
+          {
+            "index": 669,
+            "start": 2614.612,
+            "end": 2619.157,
+            "text": "Even though it may seem silly or wrong, you must try."
+          },
+          {
+            "index": 670,
+            "start": 2619.325,
+            "end": 2621.909,
+            "text": "Now, when you read, don't just consider what the author thinks."
+          },
+          {
+            "index": 671,
+            "start": 2622.077,
+            "end": 2624.245,
+            "text": "Consider what you think."
+          },
+          {
+            "index": 672,
+            "start": 2626.081,
+            "end": 2629.5,
+            "text": "Boys, you must strive to find your own voice."
+          },
+          {
+            "index": 673,
+            "start": 2629.668,
+            "end": 2633.838,
+            "text": "Because the longer you wait to begin, the less likely you are to find it at all."
+          },
+          {
+            "index": 674,
+            "start": 2634.048,
+            "end": 2637.258,
+            "text": "Thoreau said, \"Most men lead lives of quiet desperation. \""
+          },
+          {
+            "index": 675,
+            "start": 2637.426,
+            "end": 2640.845,
+            "text": "Don't be resigned to that. Break out."
+          },
+          {
+            "index": 676,
+            "start": 2641.472,
+            "end": 2644.265,
+            "text": "Don't just walk off the edge like lemmings, look around you."
+          },
+          {
+            "index": 677,
+            "start": 2644.475,
+            "end": 2645.516,
+            "text": "[BELL RINGING]"
+          },
+          {
+            "index": 678,
+            "start": 2645.684,
+            "end": 2648.853,
+            "text": "There. There you go, Mr. Priske. Thank you, yes."
+          },
+          {
+            "index": 679,
+            "start": 2650.105,
+            "end": 2653.691,
+            "text": "Dare to strike out and find new ground."
+          },
+          {
+            "index": 680,
+            "start": 2654.693,
+            "end": 2656.152,
+            "text": "Now, in addition to your essays,"
+          },
+          {
+            "index": 681,
+            "start": 2656.32,
+            "end": 2660.531,
+            "text": "I would like you to compose a poem of your own. An original work."
+          },
+          {
+            "index": 682,
+            "start": 2660.699,
+            "end": 2662.659,
+            "text": "[GROANING]"
+          },
+          {
+            "index": 683,
+            "start": 2662.868,
+            "end": 2664.452,
+            "text": "[HUMMING]"
+          },
+          {
+            "index": 684,
+            "start": 2665.287,
+            "end": 2666.579,
+            "text": "That's right."
+          }
+        ]
+      }
     }
   ]
 }
