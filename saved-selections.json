@@ -224350,6 +224350,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "69927d42-9e7c-41a9-953b-ad352915e374",
+      "createdAt": "2026-12-22T00:27:11.894372Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "slit",
+        "startOffset": 3,
+        "endOffset": 7,
+        "cueIndex": 578,
+        "cueStart": 2325.823,
+        "cueEnd": 2327.866,
+        "cueText": "He slit her bloody throat."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2327.698,
+        "bottomCueIndex": 578,
+        "topCueIndex": -1
+      },
+      "selectedText": "slit",
+      "context": {
+        "bottom": [
+          {
+            "index": 568,
+            "start": 2299.797,
+            "end": 2301.673,
+            "text": "I do. There's a young married couple,"
+          },
+          {
+            "index": 569,
+            "start": 2301.841,
+            "end": 2304.509,
+            "text": "and they're driving through the forest at night from a long trip."
+          },
+          {
+            "index": 570,
+            "start": 2304.677,
+            "end": 2306.428,
+            "text": "They run out of gas, and there's a madman..."
+          },
+          {
+            "index": 571,
+            "start": 2306.595,
+            "end": 2309.264,
+            "text": "- That thing with the hands? - And he cuts her husband's head off?"
+          },
+          {
+            "index": 572,
+            "start": 2309.432,
+            "end": 2311.349,
+            "text": "- I love that story. CHARLIE: I told you that one."
+          },
+          {
+            "index": 573,
+            "start": 2311.559,
+            "end": 2314.06,
+            "text": "You did not. I got that in, uh, camp in sixth grade."
+          },
+          {
+            "index": 574,
+            "start": 2314.228,
+            "end": 2318.69,
+            "text": "In a mean abode in the Shanking road Lived a man named William Bloat;"
+          },
+          {
+            "index": 575,
+            "start": 2318.858,
+            "end": 2321.026,
+            "text": "Now, he had a wife The plague of his life"
+          },
+          {
+            "index": 576,
+            "start": 2321.193,
+            "end": 2323.153,
+            "text": "Who continually got his goat."
+          },
+          {
+            "index": 577,
+            "start": 2323.321,
+            "end": 2325.655,
+            "text": "And one day at dawn With her night shift on"
+          },
+          {
+            "index": 578,
+            "start": 2325.823,
+            "end": 2327.866,
+            "text": "He slit her bloody throat."
+          },
+          {
+            "index": 579,
+            "start": 2329.076,
+            "end": 2332.037,
+            "text": "- Oh, and it gets worse. - You want to hear a real poem?"
+          },
+          {
+            "index": 580,
+            "start": 2332.246,
+            "end": 2334.581,
+            "text": "PITTS: Want this? - No, I don't need it. Get this out of here."
+          },
+          {
+            "index": 581,
+            "start": 2334.749,
+            "end": 2336.499,
+            "text": "CAMERON: Did you bring one? NEIL: You memorized a poem?"
+          },
+          {
+            "index": 582,
+            "start": 2336.667,
+            "end": 2338.96,
+            "text": "CHARLIE: I didn't memorize a poem. Move up."
+          },
+          {
+            "index": 583,
+            "start": 2339.128,
+            "end": 2341.671,
+            "text": "- An original piece by Charlie Dalton. CHARLIE: An original piece."
+          },
+          {
+            "index": 584,
+            "start": 2341.839,
+            "end": 2344.09,
+            "text": "- Take center stage. - You know this is history, right?"
+          },
+          {
+            "index": 585,
+            "start": 2344.258,
+            "end": 2345.467,
+            "text": "This is history."
+          },
+          {
+            "index": 586,
+            "start": 2345.634,
+            "end": 2347.093,
+            "text": "[CLEARING THROAT]"
+          },
+          {
+            "index": 587,
+            "start": 2353.726,
+            "end": 2355.477,
+            "text": "Where did you get that?"
+          },
+          {
+            "index": 588,
+            "start": 2355.644,
+            "end": 2357.729,
+            "text": "[SNICKERING]"
+          }
+        ]
+      }
     }
   ]
 }
