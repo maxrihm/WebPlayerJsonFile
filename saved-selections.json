@@ -229822,6 +229822,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "dfab98d6-1362-48aa-a654-9f11cdfcad10",
+      "createdAt": "2026-12-22T00:51:45.122514Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "train",
+        "startOffset": 13,
+        "endOffset": 18,
+        "cueIndex": 691,
+        "cueStart": 2695.859,
+        "cueEnd": 2697.735,
+        "cueText": "Take a power train in two."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2701.459,
+        "bottomCueIndex": 691,
+        "topCueIndex": -1
+      },
+      "selectedText": "train",
+      "context": {
+        "bottom": [
+          {
+            "index": 681,
+            "start": 2656.32,
+            "end": 2660.531,
+            "text": "I would like you to compose a poem of your own. An original work."
+          },
+          {
+            "index": 682,
+            "start": 2660.699,
+            "end": 2662.659,
+            "text": "[GROANING]"
+          },
+          {
+            "index": 683,
+            "start": 2662.868,
+            "end": 2664.452,
+            "text": "[HUMMING]"
+          },
+          {
+            "index": 684,
+            "start": 2665.287,
+            "end": 2666.579,
+            "text": "That's right."
+          },
+          {
+            "index": 685,
+            "start": 2666.747,
+            "end": 2671.167,
+            "text": "You have to deliver it aloud in front of the class on Monday."
+          },
+          {
+            "index": 686,
+            "start": 2671.335,
+            "end": 2673.503,
+            "text": "Bonne chance, gentlemen."
+          },
+          {
+            "index": 687,
+            "start": 2674.672,
+            "end": 2676.547,
+            "text": "Mr. Anderson?"
+          },
+          {
+            "index": 688,
+            "start": 2677.257,
+            "end": 2678.424,
+            "text": "Don't think that I don't know"
+          },
+          {
+            "index": 689,
+            "start": 2678.592,
+            "end": 2681.719,
+            "text": "that this assignment scares the hell out of you, you mole."
+          },
+          {
+            "index": 690,
+            "start": 2682.221,
+            "end": 2684.305,
+            "text": "[BOYS SNICKERING]"
+          },
+          {
+            "index": 691,
+            "start": 2695.859,
+            "end": 2697.735,
+            "text": "Take a power train in two."
+          },
+          {
+            "index": 692,
+            "start": 2699.53,
+            "end": 2700.78,
+            "text": "Three."
+          },
+          {
+            "index": 693,
+            "start": 2700.948,
+            "end": 2703.783,
+            "text": "- Keep your eyes in the boat. BOY: Stroke."
+          },
+          {
+            "index": 694,
+            "start": 2703.951,
+            "end": 2705.118,
+            "text": "NOLAN: Quick, captain. BOY: Let's go."
+          },
+          {
+            "index": 695,
+            "start": 2705.828,
+            "end": 2707.328,
+            "text": "MEEKS: We got it, Pittsie, we got it."
+          },
+          {
+            "index": 696,
+            "start": 2707.496,
+            "end": 2709.747,
+            "text": "[WANDA JACKSON'S \"LET'S HAVE A PARTY\" PLAYING ON RADIO]"
+          },
+          {
+            "index": 697,
+            "start": 2710.165,
+            "end": 2712.834,
+            "text": "Radio Free America."
+          },
+          {
+            "index": 698,
+            "start": 2713.043,
+            "end": 2715.128,
+            "text": "[GRUNTING]"
+          },
+          {
+            "index": 699,
+            "start": 2726.724,
+            "end": 2728.891,
+            "text": "NOLAN: Let's do it again."
+          },
+          {
+            "index": 700,
+            "start": 2735.566,
+            "end": 2737.024,
+            "text": "[DOOR CLICKS]"
+          },
+          {
+            "index": 701,
+            "start": 2740.946,
+            "end": 2742.488,
+            "text": "- I found it. - You found what?"
+          }
+        ]
+      }
     }
   ]
 }
