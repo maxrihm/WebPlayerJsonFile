@@ -223438,6 +223438,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "8658226a-6aaa-4500-a35f-53d9ee4af103",
+      "createdAt": "2026-12-22T00:24:33.621832Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "stared",
+        "startOffset": 4,
+        "endOffset": 10,
+        "cueIndex": 561,
+        "cueStart": 2282.113,
+        "cueEnd": 2283.905,
+        "cueText": "and stared in horror"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2285.771,
+        "bottomCueIndex": 561,
+        "topCueIndex": -1
+      },
+      "selectedText": "stared",
+      "context": {
+        "bottom": [
+          {
+            "index": 551,
+            "start": 2248.287,
+            "end": 2251.081,
+            "text": "- Who gave us half a roll? PITTS: I'm eating the other half."
+          },
+          {
+            "index": 552,
+            "start": 2251.249,
+            "end": 2254.084,
+            "text": "CHARLIE: Come on. PITTS: What, you want me to put it back?"
+          },
+          {
+            "index": 553,
+            "start": 2254.293,
+            "end": 2256.002,
+            "text": "It was a dark and rainy night."
+          },
+          {
+            "index": 554,
+            "start": 2256.17,
+            "end": 2259.547,
+            "text": "And this old lady who had a passion for jigsaw puzzles"
+          },
+          {
+            "index": 555,
+            "start": 2259.715,
+            "end": 2264.135,
+            "text": "sat by herself in her house at her table to complete a new jigsaw puzzle."
+          },
+          {
+            "index": 556,
+            "start": 2264.845,
+            "end": 2269.015,
+            "text": "As she pieced the puzzle together, she realized to her astonishment"
+          },
+          {
+            "index": 557,
+            "start": 2269.183,
+            "end": 2272.644,
+            "text": "that the image that was formed was her very own room,"
+          },
+          {
+            "index": 558,
+            "start": 2272.812,
+            "end": 2276.356,
+            "text": "and the figure in the center of the puzzle, as she completed it,"
+          },
+          {
+            "index": 559,
+            "start": 2276.524,
+            "end": 2277.607,
+            "text": "was herself."
+          },
+          {
+            "index": 560,
+            "start": 2277.817,
+            "end": 2281.945,
+            "text": "And with trembling hands, she placed the last four pieces"
+          },
+          {
+            "index": 561,
+            "start": 2282.113,
+            "end": 2283.905,
+            "text": "and stared in horror"
+          },
+          {
+            "index": 562,
+            "start": 2284.073,
+            "end": 2288.243,
+            "text": "at the face of a demented madman at the window."
+          },
+          {
+            "index": 563,
+            "start": 2288.411,
+            "end": 2290.662,
+            "text": "The last thing that this old lady ever heard"
+          },
+          {
+            "index": 564,
+            "start": 2290.83,
+            "end": 2293.081,
+            "text": "was the sound of breaking glass."
+          },
+          {
+            "index": 565,
+            "start": 2293.249,
+            "end": 2294.708,
+            "text": "- No shit. - Yes."
+          },
+          {
+            "index": 566,
+            "start": 2294.875,
+            "end": 2297.002,
+            "text": "This is true. This is true."
+          },
+          {
+            "index": 567,
+            "start": 2297.169,
+            "end": 2299.629,
+            "text": "I've got one that's even better than that."
+          },
+          {
+            "index": 568,
+            "start": 2299.797,
+            "end": 2301.673,
+            "text": "I do. There's a young married couple,"
+          },
+          {
+            "index": 569,
+            "start": 2301.841,
+            "end": 2304.509,
+            "text": "and they're driving through the forest at night from a long trip."
+          },
+          {
+            "index": 570,
+            "start": 2304.677,
+            "end": 2306.428,
+            "text": "They run out of gas, and there's a madman..."
+          },
+          {
+            "index": 571,
+            "start": 2306.595,
+            "end": 2309.264,
+            "text": "- That thing with the hands? - And he cuts her husband's head off?"
+          }
+        ]
+      }
     }
   ]
 }
