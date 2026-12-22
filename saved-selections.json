@@ -229518,6 +229518,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "4d6e5c58-f3ce-48ac-b30c-47caf657f32a",
+      "createdAt": "2026-12-22T00:49:48.698071Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Dare",
+        "startOffset": 0,
+        "endOffset": 4,
+        "cueIndex": 679,
+        "cueStart": 2650.105,
+        "cueEnd": 2653.691,
+        "cueText": "Dare to strike out and find new ground."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2652.04,
+        "bottomCueIndex": 679,
+        "topCueIndex": -1
+      },
+      "selectedText": "Dare",
+      "context": {
+        "bottom": [
+          {
+            "index": 669,
+            "start": 2614.612,
+            "end": 2619.157,
+            "text": "Even though it may seem silly or wrong, you must try."
+          },
+          {
+            "index": 670,
+            "start": 2619.325,
+            "end": 2621.909,
+            "text": "Now, when you read, don't just consider what the author thinks."
+          },
+          {
+            "index": 671,
+            "start": 2622.077,
+            "end": 2624.245,
+            "text": "Consider what you think."
+          },
+          {
+            "index": 672,
+            "start": 2626.081,
+            "end": 2629.5,
+            "text": "Boys, you must strive to find your own voice."
+          },
+          {
+            "index": 673,
+            "start": 2629.668,
+            "end": 2633.838,
+            "text": "Because the longer you wait to begin, the less likely you are to find it at all."
+          },
+          {
+            "index": 674,
+            "start": 2634.048,
+            "end": 2637.258,
+            "text": "Thoreau said, \"Most men lead lives of quiet desperation. \""
+          },
+          {
+            "index": 675,
+            "start": 2637.426,
+            "end": 2640.845,
+            "text": "Don't be resigned to that. Break out."
+          },
+          {
+            "index": 676,
+            "start": 2641.472,
+            "end": 2644.265,
+            "text": "Don't just walk off the edge like lemmings, look around you."
+          },
+          {
+            "index": 677,
+            "start": 2644.475,
+            "end": 2645.516,
+            "text": "[BELL RINGING]"
+          },
+          {
+            "index": 678,
+            "start": 2645.684,
+            "end": 2648.853,
+            "text": "There. There you go, Mr. Priske. Thank you, yes."
+          },
+          {
+            "index": 679,
+            "start": 2650.105,
+            "end": 2653.691,
+            "text": "Dare to strike out and find new ground."
+          },
+          {
+            "index": 680,
+            "start": 2654.693,
+            "end": 2656.152,
+            "text": "Now, in addition to your essays,"
+          },
+          {
+            "index": 681,
+            "start": 2656.32,
+            "end": 2660.531,
+            "text": "I would like you to compose a poem of your own. An original work."
+          },
+          {
+            "index": 682,
+            "start": 2660.699,
+            "end": 2662.659,
+            "text": "[GROANING]"
+          },
+          {
+            "index": 683,
+            "start": 2662.868,
+            "end": 2664.452,
+            "text": "[HUMMING]"
+          },
+          {
+            "index": 684,
+            "start": 2665.287,
+            "end": 2666.579,
+            "text": "That's right."
+          },
+          {
+            "index": 685,
+            "start": 2666.747,
+            "end": 2671.167,
+            "text": "You have to deliver it aloud in front of the class on Monday."
+          },
+          {
+            "index": 686,
+            "start": 2671.335,
+            "end": 2673.503,
+            "text": "Bonne chance, gentlemen."
+          },
+          {
+            "index": 687,
+            "start": 2674.672,
+            "end": 2676.547,
+            "text": "Mr. Anderson?"
+          },
+          {
+            "index": 688,
+            "start": 2677.257,
+            "end": 2678.424,
+            "text": "Don't think that I don't know"
+          },
+          {
+            "index": 689,
+            "start": 2678.592,
+            "end": 2681.719,
+            "text": "that this assignment scares the hell out of you, you mole."
+          }
+        ]
+      }
     }
   ]
 }
