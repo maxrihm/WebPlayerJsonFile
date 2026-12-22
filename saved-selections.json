@@ -226934,6 +226934,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "e55b837b-6be3-4232-92ac-1058a0f1f69b",
+      "createdAt": "2026-12-22T00:39:34.935992Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "twerp",
+        "startOffset": 62,
+        "endOffset": 67,
+        "cueIndex": 630,
+        "cueStart": 2486.275,
+        "cueEnd": 2490.445,
+        "cueText": "And don't use \"very sad,\" use... Come on, Mr. Overstreet, you twerp."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2489.63,
+        "bottomCueIndex": 630,
+        "topCueIndex": -1
+      },
+      "selectedText": "twerp",
+      "context": {
+        "bottom": [
+          {
+            "index": 620,
+            "start": 2454.743,
+            "end": 2457.036,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 621,
+            "start": 2457.204,
+            "end": 2459.414,
+            "text": "Then I saw the Congo Creeping through the black"
+          },
+          {
+            "index": 622,
+            "start": 2459.582,
+            "end": 2461.916,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 623,
+            "start": 2462.084,
+            "end": 2464.419,
+            "text": "Then I saw the Congo Creeping through the black"
+          },
+          {
+            "index": 624,
+            "start": 2464.587,
+            "end": 2466.921,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 625,
+            "start": 2467.089,
+            "end": 2469.382,
+            "text": "NEIL: Take it, Meeks. Take it away."
+          },
+          {
+            "index": 626,
+            "start": 2469.55,
+            "end": 2471.843,
+            "text": "Cutting through the forest With a golden track."
+          },
+          {
+            "index": 627,
+            "start": 2472.011,
+            "end": 2474.679,
+            "text": "Then I saw the Congo creeping through the black"
+          },
+          {
+            "index": 628,
+            "start": 2475.139,
+            "end": 2477.223,
+            "text": "[BELL TOLLING]"
+          },
+          {
+            "index": 629,
+            "start": 2483.439,
+            "end": 2486.107,
+            "text": "A man is not very tired, he is exhausted."
+          },
+          {
+            "index": 630,
+            "start": 2486.275,
+            "end": 2490.445,
+            "text": "And don't use \"very sad,\" use... Come on, Mr. Overstreet, you twerp."
+          },
+          {
+            "index": 631,
+            "start": 2490.613,
+            "end": 2494.115,
+            "text": "KNOX: Morose? - Exactly, morose."
+          },
+          {
+            "index": 632,
+            "start": 2494.283,
+            "end": 2497.327,
+            "text": "Now, language was developed for one endeavor, and that is?"
+          },
+          {
+            "index": 633,
+            "start": 2497.495,
+            "end": 2501.08,
+            "text": "Mr. Anderson? Come on, are you a man or an amoeba?"
+          },
+          {
+            "index": 634,
+            "start": 2505.002,
+            "end": 2506.836,
+            "text": "Mr. Perry?"
+          },
+          {
+            "index": 635,
+            "start": 2509.298,
+            "end": 2513.384,
+            "text": "- To communicate. - No. To woo women."
+          },
+          {
+            "index": 636,
+            "start": 2514.803,
+            "end": 2517.055,
+            "text": "Today we're gonna be talking about William Shakespeare."
+          },
+          {
+            "index": 637,
+            "start": 2517.223,
+            "end": 2519.641,
+            "text": "CHARLIE: Oh, God. - I know."
+          },
+          {
+            "index": 638,
+            "start": 2519.808,
+            "end": 2521.142,
+            "text": "A lot of you look forward to this"
+          },
+          {
+            "index": 639,
+            "start": 2521.31,
+            "end": 2523.77,
+            "text": "about as much as you look forward to root canal work."
+          },
+          {
+            "index": 640,
+            "start": 2523.938,
+            "end": 2525.355,
+            "text": "We're gonna talk about Shakespeare"
+          }
+        ]
+      }
     }
   ]
 }
