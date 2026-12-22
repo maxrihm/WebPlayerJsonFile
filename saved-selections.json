@@ -239398,6 +239398,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "78acafdc-4da4-404d-af2c-369862401770",
+      "createdAt": "2026-12-22T01:22:47.765663Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "get away",
+        "startOffset": 15,
+        "endOffset": 23,
+        "cueIndex": 873,
+        "cueStart": 3403.525,
+        "cueEnd": 3406.86,
+        "cueText": "Now, you don't get away that easy. There's a picture of Uncle Walt up there."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3405.881,
+        "bottomCueIndex": 873,
+        "topCueIndex": -1
+      },
+      "selectedText": "get away",
+      "context": {
+        "bottom": [
+          {
+            "index": 863,
+            "start": 3378.875,
+            "end": 3382.92,
+            "text": "Come on, you can't yawp sitting down. Let's go. Come on, up."
+          },
+          {
+            "index": 864,
+            "start": 3383.088,
+            "end": 3385.214,
+            "text": "Gotta get in yawping stance."
+          },
+          {
+            "index": 865,
+            "start": 3385.382,
+            "end": 3387.216,
+            "text": "[BOYS LAUGHING]"
+          },
+          {
+            "index": 866,
+            "start": 3387.384,
+            "end": 3390.636,
+            "text": "- A yawp. - No, not just a yawp. A barbaric yawp."
+          },
+          {
+            "index": 867,
+            "start": 3390.804,
+            "end": 3391.929,
+            "text": "Yeah, yeah, right."
+          },
+          {
+            "index": 868,
+            "start": 3392.097,
+            "end": 3395.099,
+            "text": "- Yawp. - Come on, louder."
+          },
+          {
+            "index": 869,
+            "start": 3395.266,
+            "end": 3396.433,
+            "text": "- Yawp. - Oh, that's a mouse."
+          },
+          {
+            "index": 870,
+            "start": 3396.601,
+            "end": 3398.477,
+            "text": "- Come on, louder. - Yawp."
+          },
+          {
+            "index": 871,
+            "start": 3398.645,
+            "end": 3400.104,
+            "text": "- God, boy, yell like a man. - Yawp!"
+          },
+          {
+            "index": 872,
+            "start": 3400.271,
+            "end": 3403.357,
+            "text": "There it is. You see, you have a barbarian in you after all."
+          },
+          {
+            "index": 873,
+            "start": 3403.525,
+            "end": 3406.86,
+            "text": "Now, you don't get away that easy. There's a picture of Uncle Walt up there."
+          },
+          {
+            "index": 874,
+            "start": 3407.028,
+            "end": 3410.447,
+            "text": "What does he remind you of? Don't think, answer. Go on."
+          },
+          {
+            "index": 875,
+            "start": 3410.615,
+            "end": 3412.157,
+            "text": "- A madman. KEATING: What kind of madman?"
+          },
+          {
+            "index": 876,
+            "start": 3412.325,
+            "end": 3414.576,
+            "text": "- Don't think about it, answer again. - A crazy madman."
+          },
+          {
+            "index": 877,
+            "start": 3414.744,
+            "end": 3417.162,
+            "text": "You can do better. Free up your mind, use your imagination."
+          },
+          {
+            "index": 878,
+            "start": 3417.33,
+            "end": 3420.165,
+            "text": "Say the first thing that pops into your head, even if it's gibberish."
+          },
+          {
+            "index": 879,
+            "start": 3420.333,
+            "end": 3421.917,
+            "text": "A sweaty-toothed madman."
+          },
+          {
+            "index": 880,
+            "start": 3422.085,
+            "end": 3424.67,
+            "text": "Good God, boy, there's a poet in you after all."
+          },
+          {
+            "index": 881,
+            "start": 3424.838,
+            "end": 3427.423,
+            "text": "There, close your eyes. Close your eyes, close them."
+          },
+          {
+            "index": 882,
+            "start": 3427.59,
+            "end": 3430.384,
+            "text": "Now describe what you see."
+          },
+          {
+            "index": 883,
+            "start": 3430.552,
+            "end": 3433.512,
+            "text": "- I close my eyes. KEATING: Yes?"
+          }
+        ]
+      }
     }
   ]
 }
