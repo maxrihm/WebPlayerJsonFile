@@ -236510,6 +236510,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "3557fff0-44aa-4755-a48d-4316e7d7bc1a",
+      "createdAt": "2026-12-22T01:15:46.966850Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "MOUTHING",
+        "startOffset": 1,
+        "endOffset": 9,
+        "cueIndex": 820,
+        "cueStart": 3201.656,
+        "cueEnd": 3203.741,
+        "cueText": "[MOUTHING]"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3203.963,
+        "bottomCueIndex": 820,
+        "topCueIndex": -1
+      },
+      "selectedText": "MOUTHING",
+      "context": {
+        "bottom": [
+          {
+            "index": 810,
+            "start": 3148.27,
+            "end": 3151.063,
+            "text": "- You're not gonna write it. - Oh, yes, I am."
+          },
+          {
+            "index": 811,
+            "start": 3151.231,
+            "end": 3153.107,
+            "text": "Oh, Neil, you're crazy."
+          },
+          {
+            "index": 812,
+            "start": 3153.275,
+            "end": 3154.733,
+            "text": "[SQUAWKS]"
+          },
+          {
+            "index": 813,
+            "start": 3155.318,
+            "end": 3156.36,
+            "text": "Okay."
+          },
+          {
+            "index": 814,
+            "start": 3156.528,
+            "end": 3160.239,
+            "text": "\"I am writing to you"
+          },
+          {
+            "index": 815,
+            "start": 3160.407,
+            "end": 3166.287,
+            "text": "on behalf of my son,"
+          },
+          {
+            "index": 816,
+            "start": 3166.454,
+            "end": 3169.874,
+            "text": "Neil Perry. \""
+          },
+          {
+            "index": 817,
+            "start": 3170.041,
+            "end": 3171.542,
+            "text": "[LAUGHING]"
+          },
+          {
+            "index": 818,
+            "start": 3171.71,
+            "end": 3173.127,
+            "text": "This is great."
+          },
+          {
+            "index": 819,
+            "start": 3173.753,
+            "end": 3175.838,
+            "text": "[BAGPIPES PLAYING]"
+          },
+          {
+            "index": 820,
+            "start": 3201.656,
+            "end": 3203.741,
+            "text": "[MOUTHING]"
+          },
+          {
+            "index": 821,
+            "start": 3223.428,
+            "end": 3226.096,
+            "text": "- \"To Chris. \" BOY: Who's Chris?"
+          },
+          {
+            "index": 822,
+            "start": 3226.264,
+            "end": 3228.974,
+            "text": "CHARLIE: Mmm. Chris."
+          },
+          {
+            "index": 823,
+            "start": 3229.559,
+            "end": 3232.353,
+            "text": "I see a sweetness in her smile."
+          },
+          {
+            "index": 824,
+            "start": 3232.771,
+            "end": 3235.648,
+            "text": "Bright light shines from her eyes."
+          },
+          {
+            "index": 825,
+            "start": 3237.067,
+            "end": 3240.778,
+            "text": "But life is complete Contentment is mine"
+          },
+          {
+            "index": 826,
+            "start": 3240.946,
+            "end": 3242.238,
+            "text": "Just knowing that..."
+          },
+          {
+            "index": 827,
+            "start": 3242.405,
+            "end": 3244.49,
+            "text": "[BOYS SNORTING AND SNICKERING]"
+          },
+          {
+            "index": 828,
+            "start": 3244.908,
+            "end": 3246.742,
+            "text": "Just knowing that"
+          },
+          {
+            "index": 829,
+            "start": 3246.91,
+            "end": 3248.077,
+            "text": "[HOPKINS LAUGHING]"
+          },
+          {
+            "index": 830,
+            "start": 3248.245,
+            "end": 3250.079,
+            "text": "She's alive."
+          }
+        ]
+      }
     }
   ]
 }
