@@ -233014,6 +233014,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "1d4c1df2-6031-480f-8b8c-ba48262964ff",
+      "createdAt": "2026-12-22T01:04:16.656799Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "TRUMPETS",
+        "startOffset": 1,
+        "endOffset": 9,
+        "cueIndex": 766,
+        "cueStart": 2972.177,
+        "cueEnd": 2974.261,
+        "cueText": "[TRUMPETS PLAYING]"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2974.702,
+        "bottomCueIndex": 766,
+        "topCueIndex": -1
+      },
+      "selectedText": "TRUMPETS",
+      "context": {
+        "bottom": [
+          {
+            "index": 756,
+            "start": 2914.286,
+            "end": 2917.413,
+            "text": "Hey, give me... Neil, give me... Don't be immature."
+          },
+          {
+            "index": 757,
+            "start": 2917.581,
+            "end": 2919.498,
+            "text": "Come on, I need my..."
+          },
+          {
+            "index": 758,
+            "start": 2919.666,
+            "end": 2921.167,
+            "text": "Give it to me. Give it to me."
+          },
+          {
+            "index": 759,
+            "start": 2921.335,
+            "end": 2923.586,
+            "text": "NEIL: Charlie, help me."
+          },
+          {
+            "index": 760,
+            "start": 2923.754,
+            "end": 2925.88,
+            "text": "MEEKS: Grab that book. I need..."
+          },
+          {
+            "index": 761,
+            "start": 2926.048,
+            "end": 2928.09,
+            "text": "[YELLING AND WHOOPING]"
+          },
+          {
+            "index": 762,
+            "start": 2929.134,
+            "end": 2930.176,
+            "text": "Whoo."
+          },
+          {
+            "index": 763,
+            "start": 2930.344,
+            "end": 2931.802,
+            "text": "[FLUTE PLAYING]"
+          },
+          {
+            "index": 764,
+            "start": 2955.16,
+            "end": 2957.036,
+            "text": "Whoo!"
+          },
+          {
+            "index": 765,
+            "start": 2959.206,
+            "end": 2961.29,
+            "text": "[WHOOPING]"
+          },
+          {
+            "index": 766,
+            "start": 2972.177,
+            "end": 2974.261,
+            "text": "[TRUMPETS PLAYING]"
+          },
+          {
+            "index": 767,
+            "start": 2974.429,
+            "end": 2976.514,
+            "text": "[CHEERING]"
+          },
+          {
+            "index": 768,
+            "start": 2987.567,
+            "end": 2989.652,
+            "text": "[MARCHING BAND PLAYING AND PEOPLE WHOOPING]"
+          },
+          {
+            "index": 769,
+            "start": 3017.222,
+            "end": 3019.39,
+            "text": "COACH: Okay, everybody on the bus."
+          },
+          {
+            "index": 770,
+            "start": 3019.599,
+            "end": 3021.559,
+            "text": "Let's go, boys."
+          },
+          {
+            "index": 771,
+            "start": 3022.519,
+            "end": 3026.897,
+            "text": "Come on, let's go. On the bus, boys, now."
+          },
+          {
+            "index": 772,
+            "start": 3029.443,
+            "end": 3032.445,
+            "text": "Now, devotees may argue that one sport or game"
+          },
+          {
+            "index": 773,
+            "start": 3032.612,
+            "end": 3035.281,
+            "text": "is inherently better than another."
+          },
+          {
+            "index": 774,
+            "start": 3035.449,
+            "end": 3037.95,
+            "text": "For me, sport is actually a chance for us"
+          },
+          {
+            "index": 775,
+            "start": 3038.118,
+            "end": 3041.203,
+            "text": "to have other human beings push us to excel."
+          },
+          {
+            "index": 776,
+            "start": 3041.872,
+            "end": 3044.874,
+            "text": "I want you all to come over here and take a slip of paper"
+          }
+        ]
+      }
     }
   ]
 }
