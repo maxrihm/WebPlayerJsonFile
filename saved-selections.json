@@ -234990,6 +234990,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "eba9d5c0-f149-4b84-9109-fcabd4518870",
+      "createdAt": "2026-12-22T01:11:49.073287Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "scaffolds",
+        "startOffset": 13,
+        "endOffset": 22,
+        "cueIndex": 791,
+        "cueStart": 3089.127,
+        "cueEnd": 3090.252,
+        "cueText": "To mount the scaffolds"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3093.341,
+        "bottomCueIndex": 791,
+        "topCueIndex": -1
+      },
+      "selectedText": "scaffolds",
+      "context": {
+        "bottom": [
+          {
+            "index": 781,
+            "start": 3059.056,
+            "end": 3060.139,
+            "text": "[WHISTLE BLOWS]"
+          },
+          {
+            "index": 782,
+            "start": 3060.307,
+            "end": 3061.974,
+            "text": "You know what to do, Pitts."
+          },
+          {
+            "index": 783,
+            "start": 3062.142,
+            "end": 3065.478,
+            "text": "O to struggle against great odds To meet enemies undaunted."
+          },
+          {
+            "index": 784,
+            "start": 3065.645,
+            "end": 3068.481,
+            "text": "KEATING: Sounds to me like you're daunted. Say it like you're undaunted."
+          },
+          {
+            "index": 785,
+            "start": 3068.648,
+            "end": 3071.692,
+            "text": "O to struggle against great odds To meet enemies undaunted."
+          },
+          {
+            "index": 786,
+            "start": 3071.86,
+            "end": 3073.694,
+            "text": "KEATING: Now, go on."
+          },
+          {
+            "index": 787,
+            "start": 3074.196,
+            "end": 3076.405,
+            "text": "Yes. Next."
+          },
+          {
+            "index": 788,
+            "start": 3077.199,
+            "end": 3081.243,
+            "text": "To be a sailor of the world Bound for all ports."
+          },
+          {
+            "index": 789,
+            "start": 3081.995,
+            "end": 3083.996,
+            "text": "KEATING: Next. Louder."
+          },
+          {
+            "index": 790,
+            "start": 3084.164,
+            "end": 3087.875,
+            "text": "O while I live to be the ruler of life Not a slave."
+          },
+          {
+            "index": 791,
+            "start": 3089.127,
+            "end": 3090.252,
+            "text": "To mount the scaffolds"
+          },
+          {
+            "index": 792,
+            "start": 3090.42,
+            "end": 3093.506,
+            "text": "To advance to the muzzles of guns With perfect nonchalance!"
+          },
+          {
+            "index": 793,
+            "start": 3093.84,
+            "end": 3095.925,
+            "text": "[CLASSICAL MUSIC PLAYING OVER PHONOGRAPH]"
+          },
+          {
+            "index": 794,
+            "start": 3099.137,
+            "end": 3100.971,
+            "text": "Come on, Meeks. Listen to the music."
+          },
+          {
+            "index": 795,
+            "start": 3101.723,
+            "end": 3107.061,
+            "text": "To dance, clap hands, exult Shout, skip, roll on, float on!"
+          },
+          {
+            "index": 796,
+            "start": 3107.229,
+            "end": 3108.854,
+            "text": "KEATING: Yes."
+          },
+          {
+            "index": 797,
+            "start": 3110.315,
+            "end": 3115.027,
+            "text": "O to have life henceforth A poem of new joys"
+          },
+          {
+            "index": 798,
+            "start": 3115.695,
+            "end": 3117.863,
+            "text": "Aw, pbbt. Boo."
+          },
+          {
+            "index": 799,
+            "start": 3118.031,
+            "end": 3120.241,
+            "text": "Come on, Charlie, let it fill your soul."
+          },
+          {
+            "index": 800,
+            "start": 3120.867,
+            "end": 3123.786,
+            "text": "To indeed be a god."
+          },
+          {
+            "index": 801,
+            "start": 3124.996,
+            "end": 3128.332,
+            "text": "Charlie, I got the part. Rah!"
+          }
+        ]
+      }
     }
   ]
 }
