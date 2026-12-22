@@ -239550,6 +239550,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "69446a47-cd97-42c6-b25a-e20e01825e07",
+      "createdAt": "2026-12-22T01:23:13.705522Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "gibberish",
+        "startOffset": 59,
+        "endOffset": 68,
+        "cueIndex": 878,
+        "cueStart": 3417.33,
+        "cueEnd": 3420.165,
+        "cueText": "Say the first thing that pops into your head, even if it's gibberish."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3419.686,
+        "bottomCueIndex": 878,
+        "topCueIndex": -1
+      },
+      "selectedText": "gibberish",
+      "context": {
+        "bottom": [
+          {
+            "index": 868,
+            "start": 3392.097,
+            "end": 3395.099,
+            "text": "- Yawp. - Come on, louder."
+          },
+          {
+            "index": 869,
+            "start": 3395.266,
+            "end": 3396.433,
+            "text": "- Yawp. - Oh, that's a mouse."
+          },
+          {
+            "index": 870,
+            "start": 3396.601,
+            "end": 3398.477,
+            "text": "- Come on, louder. - Yawp."
+          },
+          {
+            "index": 871,
+            "start": 3398.645,
+            "end": 3400.104,
+            "text": "- God, boy, yell like a man. - Yawp!"
+          },
+          {
+            "index": 872,
+            "start": 3400.271,
+            "end": 3403.357,
+            "text": "There it is. You see, you have a barbarian in you after all."
+          },
+          {
+            "index": 873,
+            "start": 3403.525,
+            "end": 3406.86,
+            "text": "Now, you don't get away that easy. There's a picture of Uncle Walt up there."
+          },
+          {
+            "index": 874,
+            "start": 3407.028,
+            "end": 3410.447,
+            "text": "What does he remind you of? Don't think, answer. Go on."
+          },
+          {
+            "index": 875,
+            "start": 3410.615,
+            "end": 3412.157,
+            "text": "- A madman. KEATING: What kind of madman?"
+          },
+          {
+            "index": 876,
+            "start": 3412.325,
+            "end": 3414.576,
+            "text": "- Don't think about it, answer again. - A crazy madman."
+          },
+          {
+            "index": 877,
+            "start": 3414.744,
+            "end": 3417.162,
+            "text": "You can do better. Free up your mind, use your imagination."
+          },
+          {
+            "index": 878,
+            "start": 3417.33,
+            "end": 3420.165,
+            "text": "Say the first thing that pops into your head, even if it's gibberish."
+          },
+          {
+            "index": 879,
+            "start": 3420.333,
+            "end": 3421.917,
+            "text": "A sweaty-toothed madman."
+          },
+          {
+            "index": 880,
+            "start": 3422.085,
+            "end": 3424.67,
+            "text": "Good God, boy, there's a poet in you after all."
+          },
+          {
+            "index": 881,
+            "start": 3424.838,
+            "end": 3427.423,
+            "text": "There, close your eyes. Close your eyes, close them."
+          },
+          {
+            "index": 882,
+            "start": 3427.59,
+            "end": 3430.384,
+            "text": "Now describe what you see."
+          },
+          {
+            "index": 883,
+            "start": 3430.552,
+            "end": 3433.512,
+            "text": "- I close my eyes. KEATING: Yes?"
+          },
+          {
+            "index": 884,
+            "start": 3433.68,
+            "end": 3436.432,
+            "text": "- And this image floats beside me. - A sweaty-toothed madman."
+          },
+          {
+            "index": 885,
+            "start": 3436.599,
+            "end": 3439.56,
+            "text": "A sweaty-toothed madman with a stare that pounds my brain."
+          },
+          {
+            "index": 886,
+            "start": 3439.727,
+            "end": 3442.396,
+            "text": "Oh, that's excellent. Now give him action. Make him do something."
+          },
+          {
+            "index": 887,
+            "start": 3442.564,
+            "end": 3445.482,
+            "text": "- His hands reach out and choke me. KEATING: That's it, wonderful, wonderful."
+          },
+          {
+            "index": 888,
+            "start": 3445.65,
+            "end": 3447.901,
+            "text": "- And all the time he's mumbling. - What's he mumbling?"
+          }
+        ]
+      }
     }
   ]
 }
