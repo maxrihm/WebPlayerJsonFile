@@ -224806,6 +224806,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "19e443f8-30f3-4473-9465-59e8a2737960",
+      "createdAt": "2026-12-22T00:28:18.585514Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "history",
+        "startOffset": 40,
+        "endOffset": 47,
+        "cueIndex": 584,
+        "cueStart": 2341.839,
+        "cueEnd": 2344.09,
+        "cueText": "- Take center stage. - You know this is history, right?"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2346.465,
+        "bottomCueIndex": 584,
+        "topCueIndex": -1
+      },
+      "selectedText": "history",
+      "context": {
+        "bottom": [
+          {
+            "index": 574,
+            "start": 2314.228,
+            "end": 2318.69,
+            "text": "In a mean abode in the Shanking road Lived a man named William Bloat;"
+          },
+          {
+            "index": 575,
+            "start": 2318.858,
+            "end": 2321.026,
+            "text": "Now, he had a wife The plague of his life"
+          },
+          {
+            "index": 576,
+            "start": 2321.193,
+            "end": 2323.153,
+            "text": "Who continually got his goat."
+          },
+          {
+            "index": 577,
+            "start": 2323.321,
+            "end": 2325.655,
+            "text": "And one day at dawn With her night shift on"
+          },
+          {
+            "index": 578,
+            "start": 2325.823,
+            "end": 2327.866,
+            "text": "He slit her bloody throat."
+          },
+          {
+            "index": 579,
+            "start": 2329.076,
+            "end": 2332.037,
+            "text": "- Oh, and it gets worse. - You want to hear a real poem?"
+          },
+          {
+            "index": 580,
+            "start": 2332.246,
+            "end": 2334.581,
+            "text": "PITTS: Want this? - No, I don't need it. Get this out of here."
+          },
+          {
+            "index": 581,
+            "start": 2334.749,
+            "end": 2336.499,
+            "text": "CAMERON: Did you bring one? NEIL: You memorized a poem?"
+          },
+          {
+            "index": 582,
+            "start": 2336.667,
+            "end": 2338.96,
+            "text": "CHARLIE: I didn't memorize a poem. Move up."
+          },
+          {
+            "index": 583,
+            "start": 2339.128,
+            "end": 2341.671,
+            "text": "- An original piece by Charlie Dalton. CHARLIE: An original piece."
+          },
+          {
+            "index": 584,
+            "start": 2341.839,
+            "end": 2344.09,
+            "text": "- Take center stage. - You know this is history, right?"
+          },
+          {
+            "index": 585,
+            "start": 2344.258,
+            "end": 2345.467,
+            "text": "This is history."
+          },
+          {
+            "index": 586,
+            "start": 2345.634,
+            "end": 2347.093,
+            "text": "[CLEARING THROAT]"
+          },
+          {
+            "index": 587,
+            "start": 2353.726,
+            "end": 2355.477,
+            "text": "Where did you get that?"
+          },
+          {
+            "index": 588,
+            "start": 2355.644,
+            "end": 2357.729,
+            "text": "[SNICKERING]"
+          },
+          {
+            "index": 589,
+            "start": 2359.106,
+            "end": 2364.194,
+            "text": "Teach me to love? Go teach thy self more wit;"
+          },
+          {
+            "index": 590,
+            "start": 2364.362,
+            "end": 2366.446,
+            "text": "I chief Professor am of it."
+          },
+          {
+            "index": 591,
+            "start": 2366.614,
+            "end": 2370.325,
+            "text": "The God of Love If such a thing there be"
+          },
+          {
+            "index": 592,
+            "start": 2370.493,
+            "end": 2372.952,
+            "text": "May learn to love from me."
+          },
+          {
+            "index": 593,
+            "start": 2373.12,
+            "end": 2375.872,
+            "text": "NEIL: Wow. Did you write that?"
+          },
+          {
+            "index": 594,
+            "start": 2380.086,
+            "end": 2381.961,
+            "text": "CHARLIE: Abraham Cowley."
+          }
+        ]
+      }
     }
   ]
 }
