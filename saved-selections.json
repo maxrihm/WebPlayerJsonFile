@@ -238030,6 +238030,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "3c790941-63a7-4bd1-87cb-1f047a099638",
+      "createdAt": "2026-12-22T01:20:06.182995Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "put you out of your misery",
+        "startOffset": 30,
+        "endOffset": 56,
+        "cueIndex": 849,
+        "cueStart": 3315.854,
+        "cueEnd": 3318.314,
+        "cueText": "Come on, Todd, step up. Let's put you out of your misery."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3319.188,
+        "bottomCueIndex": 849,
+        "topCueIndex": -1
+      },
+      "selectedText": "put you out of your misery",
+      "context": {
+        "bottom": [
+          {
+            "index": 839,
+            "start": 3285.532,
+            "end": 3288.784,
+            "text": "You have the first poem to ever have a negative score on the Pritchard scale."
+          },
+          {
+            "index": 840,
+            "start": 3288.952,
+            "end": 3290.16,
+            "text": "[BOYS LAUGHING]"
+          },
+          {
+            "index": 841,
+            "start": 3290.328,
+            "end": 3292.413,
+            "text": "We're not laughing at you, we're laughing near you."
+          },
+          {
+            "index": 842,
+            "start": 3292.664,
+            "end": 3294.581,
+            "text": "I don't mind that your poem had a simple theme."
+          },
+          {
+            "index": 843,
+            "start": 3294.749,
+            "end": 3296.875,
+            "text": "The most beautiful poetry can be about simple things"
+          },
+          {
+            "index": 844,
+            "start": 3297.043,
+            "end": 3299.712,
+            "text": "like a cat, or a flower, or rain."
+          },
+          {
+            "index": 845,
+            "start": 3299.879,
+            "end": 3303.048,
+            "text": "You see, poetry can come from anything with the stuff of revelation in it."
+          },
+          {
+            "index": 846,
+            "start": 3303.216,
+            "end": 3305.384,
+            "text": "Just don't let your poems be ordinary."
+          },
+          {
+            "index": 847,
+            "start": 3308.054,
+            "end": 3310.514,
+            "text": "Now, who's next?"
+          },
+          {
+            "index": 848,
+            "start": 3311.474,
+            "end": 3315.144,
+            "text": "Mr. Anderson, I see you sitting there in agony."
+          },
+          {
+            "index": 849,
+            "start": 3315.854,
+            "end": 3318.314,
+            "text": "Come on, Todd, step up. Let's put you out of your misery."
+          },
+          {
+            "index": 850,
+            "start": 3321.276,
+            "end": 3323.235,
+            "text": "I didn't do it. I didn't write a poem."
+          },
+          {
+            "index": 851,
+            "start": 3327.157,
+            "end": 3329.158,
+            "text": "Mr. Anderson thinks that everything inside of him"
+          },
+          {
+            "index": 852,
+            "start": 3329.326,
+            "end": 3331.952,
+            "text": "is worthless and embarrassing."
+          },
+          {
+            "index": 853,
+            "start": 3332.12,
+            "end": 3335.289,
+            "text": "Isn't that right, Todd? Isn't that your worst fear?"
+          },
+          {
+            "index": 854,
+            "start": 3336.875,
+            "end": 3338.125,
+            "text": "Well, I think you're wrong."
+          },
+          {
+            "index": 855,
+            "start": 3338.293,
+            "end": 3342.212,
+            "text": "I think you have something inside of you that is worth a great deal."
+          },
+          {
+            "index": 856,
+            "start": 3342.63,
+            "end": 3345.215,
+            "text": "\"I sound"
+          },
+          {
+            "index": 857,
+            "start": 3346.176,
+            "end": 3351.513,
+            "text": "my barbaric"
+          },
+          {
+            "index": 858,
+            "start": 3352.557,
+            "end": 3354.224,
+            "text": "yawp"
+          },
+          {
+            "index": 859,
+            "start": 3357.354,
+            "end": 3362.024,
+            "text": "over the rooftops of the world. \""
+          }
+        ]
+      }
     }
   ]
 }
