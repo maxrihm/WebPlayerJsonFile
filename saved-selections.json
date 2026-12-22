@@ -229974,6 +229974,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "6d2e5a67-2633-4849-a419-6d6c82cdf049",
+      "createdAt": "2026-12-22T00:51:55.253955Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Stroke",
+        "startOffset": 35,
+        "endOffset": 41,
+        "cueIndex": 693,
+        "cueStart": 2700.948,
+        "cueEnd": 2703.783,
+        "cueText": "- Keep your eyes in the boat. BOY: Stroke."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2704.443,
+        "bottomCueIndex": 693,
+        "topCueIndex": -1
+      },
+      "selectedText": "Stroke",
+      "context": {
+        "bottom": [
+          {
+            "index": 683,
+            "start": 2662.868,
+            "end": 2664.452,
+            "text": "[HUMMING]"
+          },
+          {
+            "index": 684,
+            "start": 2665.287,
+            "end": 2666.579,
+            "text": "That's right."
+          },
+          {
+            "index": 685,
+            "start": 2666.747,
+            "end": 2671.167,
+            "text": "You have to deliver it aloud in front of the class on Monday."
+          },
+          {
+            "index": 686,
+            "start": 2671.335,
+            "end": 2673.503,
+            "text": "Bonne chance, gentlemen."
+          },
+          {
+            "index": 687,
+            "start": 2674.672,
+            "end": 2676.547,
+            "text": "Mr. Anderson?"
+          },
+          {
+            "index": 688,
+            "start": 2677.257,
+            "end": 2678.424,
+            "text": "Don't think that I don't know"
+          },
+          {
+            "index": 689,
+            "start": 2678.592,
+            "end": 2681.719,
+            "text": "that this assignment scares the hell out of you, you mole."
+          },
+          {
+            "index": 690,
+            "start": 2682.221,
+            "end": 2684.305,
+            "text": "[BOYS SNICKERING]"
+          },
+          {
+            "index": 691,
+            "start": 2695.859,
+            "end": 2697.735,
+            "text": "Take a power train in two."
+          },
+          {
+            "index": 692,
+            "start": 2699.53,
+            "end": 2700.78,
+            "text": "Three."
+          },
+          {
+            "index": 693,
+            "start": 2700.948,
+            "end": 2703.783,
+            "text": "- Keep your eyes in the boat. BOY: Stroke."
+          },
+          {
+            "index": 694,
+            "start": 2703.951,
+            "end": 2705.118,
+            "text": "NOLAN: Quick, captain. BOY: Let's go."
+          },
+          {
+            "index": 695,
+            "start": 2705.828,
+            "end": 2707.328,
+            "text": "MEEKS: We got it, Pittsie, we got it."
+          },
+          {
+            "index": 696,
+            "start": 2707.496,
+            "end": 2709.747,
+            "text": "[WANDA JACKSON'S \"LET'S HAVE A PARTY\" PLAYING ON RADIO]"
+          },
+          {
+            "index": 697,
+            "start": 2710.165,
+            "end": 2712.834,
+            "text": "Radio Free America."
+          },
+          {
+            "index": 698,
+            "start": 2713.043,
+            "end": 2715.128,
+            "text": "[GRUNTING]"
+          },
+          {
+            "index": 699,
+            "start": 2726.724,
+            "end": 2728.891,
+            "text": "NOLAN: Let's do it again."
+          },
+          {
+            "index": 700,
+            "start": 2735.566,
+            "end": 2737.024,
+            "text": "[DOOR CLICKS]"
+          },
+          {
+            "index": 701,
+            "start": 2740.946,
+            "end": 2742.488,
+            "text": "- I found it. - You found what?"
+          },
+          {
+            "index": 702,
+            "start": 2742.656,
+            "end": 2745.908,
+            "text": "What I want to do right now. What's really, really inside of me."
+          },
+          {
+            "index": 703,
+            "start": 2746.118,
+            "end": 2748.244,
+            "text": "TODD: \"A Midsummer Night's Dream\"? NEIL: This is it."
+          }
+        ]
+      }
     }
   ]
 }
