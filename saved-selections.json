@@ -236206,6 +236206,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "1a4ca63c-0966-45ca-b89f-c8a818347eee",
+      "createdAt": "2026-12-22T01:14:46.256788Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "SQUAWKS",
+        "startOffset": 1,
+        "endOffset": 8,
+        "cueIndex": 812,
+        "cueStart": 3153.275,
+        "cueEnd": 3154.733,
+        "cueText": "[SQUAWKS]"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3154.498,
+        "bottomCueIndex": 812,
+        "topCueIndex": -1
+      },
+      "selectedText": "SQUAWKS",
+      "context": {
+        "bottom": [
+          {
+            "index": 802,
+            "start": 3128.5,
+            "end": 3130.501,
+            "text": "I'm gonna play Puck. I'm gonna play Puck."
+          },
+          {
+            "index": 803,
+            "start": 3130.669,
+            "end": 3132.086,
+            "text": "PITTS: What did he say? KNOX: Puck?"
+          },
+          {
+            "index": 804,
+            "start": 3132.254,
+            "end": 3133.546,
+            "text": "- The main part. KNOX: Great, Neil."
+          },
+          {
+            "index": 805,
+            "start": 3133.713,
+            "end": 3134.755,
+            "text": "NEIL: Charlie, I got it."
+          },
+          {
+            "index": 806,
+            "start": 3134.923,
+            "end": 3138.175,
+            "text": "CAMERON: Congratulations. CHARLIE: Good for you, Neil. Good for you."
+          },
+          {
+            "index": 807,
+            "start": 3138.76,
+            "end": 3141.262,
+            "text": "Okay, okay, okay."
+          },
+          {
+            "index": 808,
+            "start": 3141.972,
+            "end": 3144.223,
+            "text": "Neil, how are you gonna do this?"
+          },
+          {
+            "index": 809,
+            "start": 3144.391,
+            "end": 3148.102,
+            "text": "They need a letter of permission from my father and Mr. Nolan."
+          },
+          {
+            "index": 810,
+            "start": 3148.27,
+            "end": 3151.063,
+            "text": "- You're not gonna write it. - Oh, yes, I am."
+          },
+          {
+            "index": 811,
+            "start": 3151.231,
+            "end": 3153.107,
+            "text": "Oh, Neil, you're crazy."
+          },
+          {
+            "index": 812,
+            "start": 3153.275,
+            "end": 3154.733,
+            "text": "[SQUAWKS]"
+          },
+          {
+            "index": 813,
+            "start": 3155.318,
+            "end": 3156.36,
+            "text": "Okay."
+          },
+          {
+            "index": 814,
+            "start": 3156.528,
+            "end": 3160.239,
+            "text": "\"I am writing to you"
+          },
+          {
+            "index": 815,
+            "start": 3160.407,
+            "end": 3166.287,
+            "text": "on behalf of my son,"
+          },
+          {
+            "index": 816,
+            "start": 3166.454,
+            "end": 3169.874,
+            "text": "Neil Perry. \""
+          },
+          {
+            "index": 817,
+            "start": 3170.041,
+            "end": 3171.542,
+            "text": "[LAUGHING]"
+          },
+          {
+            "index": 818,
+            "start": 3171.71,
+            "end": 3173.127,
+            "text": "This is great."
+          },
+          {
+            "index": 819,
+            "start": 3173.753,
+            "end": 3175.838,
+            "text": "[BAGPIPES PLAYING]"
+          },
+          {
+            "index": 820,
+            "start": 3201.656,
+            "end": 3203.741,
+            "text": "[MOUTHING]"
+          },
+          {
+            "index": 821,
+            "start": 3223.428,
+            "end": 3226.096,
+            "text": "- \"To Chris. \" BOY: Who's Chris?"
+          },
+          {
+            "index": 822,
+            "start": 3226.264,
+            "end": 3228.974,
+            "text": "CHARLIE: Mmm. Chris."
+          }
+        ]
+      }
     }
   ]
 }
