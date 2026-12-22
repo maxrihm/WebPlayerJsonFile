@@ -232710,6 +232710,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "7e50fd2d-7d4f-47e4-8285-bd53519dc2b5",
+      "createdAt": "2026-12-22T01:02:02.111943Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "butt out",
+        "startOffset": 16,
+        "endOffset": 24,
+        "cueIndex": 746,
+        "cueStart": 2881.837,
+        "cueEnd": 2885.631,
+        "cueText": "So you can just butt out. I can take care of myself just fine."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 2883.616,
+        "bottomCueIndex": 746,
+        "topCueIndex": -1
+      },
+      "selectedText": "butt out",
+      "context": {
+        "bottom": [
+          {
+            "index": 736,
+            "start": 2856.812,
+            "end": 2859.313,
+            "text": "- So you want me out? - No, I want you in."
+          },
+          {
+            "index": 737,
+            "start": 2859.481,
+            "end": 2861.274,
+            "text": "But being in means you gotta do something,"
+          },
+          {
+            "index": 738,
+            "start": 2861.441,
+            "end": 2862.525,
+            "text": "not just say you're in."
+          },
+          {
+            "index": 739,
+            "start": 2863.068,
+            "end": 2864.277,
+            "text": "Well, listen, Neil."
+          },
+          {
+            "index": 740,
+            "start": 2864.444,
+            "end": 2869.615,
+            "text": "I appreciate this concern, but I'm not like you, all right?"
+          },
+          {
+            "index": 741,
+            "start": 2869.825,
+            "end": 2872.41,
+            "text": "You say things and people listen."
+          },
+          {
+            "index": 742,
+            "start": 2872.578,
+            "end": 2875.162,
+            "text": "- I'm not like that. - Don't you think you could be?"
+          },
+          {
+            "index": 743,
+            "start": 2875.33,
+            "end": 2876.956,
+            "text": "No. I..."
+          },
+          {
+            "index": 744,
+            "start": 2877.416,
+            "end": 2879.083,
+            "text": "I don't know, but that's not the point."
+          },
+          {
+            "index": 745,
+            "start": 2879.251,
+            "end": 2881.669,
+            "text": "The point is that there's nothing you can do about it."
+          },
+          {
+            "index": 746,
+            "start": 2881.837,
+            "end": 2885.631,
+            "text": "So you can just butt out. I can take care of myself just fine."
+          },
+          {
+            "index": 747,
+            "start": 2885.841,
+            "end": 2887.675,
+            "text": "All right?"
+          },
+          {
+            "index": 748,
+            "start": 2890.637,
+            "end": 2891.846,
+            "text": "No."
+          },
+          {
+            "index": 749,
+            "start": 2895.267,
+            "end": 2896.726,
+            "text": "What do you mean, no?"
+          },
+          {
+            "index": 750,
+            "start": 2899.354,
+            "end": 2900.897,
+            "text": "No."
+          },
+          {
+            "index": 751,
+            "start": 2901.44,
+            "end": 2904.442,
+            "text": "- Give me... Neil, give that back. - What is this? \"We are dreaming of a... \""
+          },
+          {
+            "index": 752,
+            "start": 2904.61,
+            "end": 2907.445,
+            "text": "What it this? Poetry. I'm being chased by Walt Whitman."
+          },
+          {
+            "index": 753,
+            "start": 2907.613,
+            "end": 2908.821,
+            "text": "[LAUGHING]"
+          },
+          {
+            "index": 754,
+            "start": 2908.989,
+            "end": 2911.115,
+            "text": "Okay, okay."
+          },
+          {
+            "index": 755,
+            "start": 2911.283,
+            "end": 2914.118,
+            "text": "What are you guys doing? I'm trying... You see this chemistry...?"
+          },
+          {
+            "index": 756,
+            "start": 2914.286,
+            "end": 2917.413,
+            "text": "Hey, give me... Neil, give me... Don't be immature."
+          }
+        ]
+      }
     }
   ]
 }
