@@ -246390,6 +246390,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "98ca54c0-c00a-4010-a430-31ac4ab42d00",
+      "createdAt": "2026-12-24T00:24:08.053949Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "been up to",
+        "startOffset": 31,
+        "endOffset": 41,
+        "cueIndex": 1107,
+        "cueStart": 4214.084,
+        "cueEnd": 4216.002,
+        "cueText": "STEVE: Yeah, what's old Mutter been up to, huh?"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4215.859,
+        "bottomCueIndex": 1107,
+        "topCueIndex": -1
+      },
+      "selectedText": "been up to",
+      "context": {
+        "bottom": [
+          {
+            "index": 1097,
+            "start": 4190.519,
+            "end": 4192.52,
+            "text": "You're his brother?"
+          },
+          {
+            "index": 1098,
+            "start": 4193.48,
+            "end": 4195.857,
+            "text": "No relation. Never heard of him. Sorry, guys."
+          },
+          {
+            "index": 1099,
+            "start": 4196.025,
+            "end": 4197.066,
+            "text": "Where's your manners?"
+          },
+          {
+            "index": 1100,
+            "start": 4197.234,
+            "end": 4199.819,
+            "text": "There's Mutt Sanders' brother, we don't even offer him a drink."
+          },
+          {
+            "index": 1101,
+            "start": 4199.987,
+            "end": 4202.447,
+            "text": "- Have some whisky, pal. - Yeah."
+          },
+          {
+            "index": 1102,
+            "start": 4202.615,
+            "end": 4204.157,
+            "text": "I don't really drink..."
+          },
+          {
+            "index": 1103,
+            "start": 4204.325,
+            "end": 4207.118,
+            "text": "- To Mutt. - To Mutt."
+          },
+          {
+            "index": 1104,
+            "start": 4207.786,
+            "end": 4209.37,
+            "text": "To Mutt."
+          },
+          {
+            "index": 1105,
+            "start": 4211.207,
+            "end": 4212.248,
+            "text": "[GROANS]"
+          },
+          {
+            "index": 1106,
+            "start": 4212.416,
+            "end": 4213.917,
+            "text": "Now, how the hell is old Mutt anyway?"
+          },
+          {
+            "index": 1107,
+            "start": 4214.084,
+            "end": 4216.002,
+            "text": "STEVE: Yeah, what's old Mutter been up to, huh?"
+          },
+          {
+            "index": 1108,
+            "start": 4216.17,
+            "end": 4217.212,
+            "text": "[COUGHING]"
+          },
+          {
+            "index": 1109,
+            "start": 4217.379,
+            "end": 4219.38,
+            "text": "I don't really know Mutt."
+          },
+          {
+            "index": 1110,
+            "start": 4219.882,
+            "end": 4223.343,
+            "text": "- To the Mighty Mutt. - To Mighty Mutt."
+          },
+          {
+            "index": 1111,
+            "start": 4223.51,
+            "end": 4225.553,
+            "text": "To Mighty Mutt."
+          },
+          {
+            "index": 1112,
+            "start": 4227.973,
+            "end": 4229.015,
+            "text": "[GASPS]"
+          },
+          {
+            "index": 1113,
+            "start": 4229.975,
+            "end": 4232.518,
+            "text": "Well, listen, I gotta go find Patsy."
+          },
+          {
+            "index": 1114,
+            "start": 4232.686,
+            "end": 4235.772,
+            "text": "Say hello to Mutt for me, okay?"
+          },
+          {
+            "index": 1115,
+            "start": 4235.94,
+            "end": 4239.359,
+            "text": "- Will do. STEVE: Hell of a guy, your old brother, Mutt."
+          },
+          {
+            "index": 1116,
+            "start": 4240.986,
+            "end": 4243.947,
+            "text": "Are we gonna have a meeting, or what?"
+          },
+          {
+            "index": 1117,
+            "start": 4244.114,
+            "end": 4247.45,
+            "text": "Yeah, if you guys don't have a meeting, how do we know if we want to join?"
+          }
+        ]
+      }
     }
   ]
 }
