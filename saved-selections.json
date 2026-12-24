@@ -261134,6 +261134,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "cbbc597b-ffe6-4a71-b9f4-61bf54491b5b",
+      "createdAt": "2026-12-24T01:37:11.809151Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "if it just so happens",
+        "startOffset": 12,
+        "endOffset": 33,
+        "cueIndex": 1434,
+        "cueStart": 5503.623,
+        "cueEnd": 5510.378,
+        "cueText": "Knox. Knox, if it just so happens that I could care less about you..."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 5515.228,
+        "bottomCueIndex": 1434,
+        "topCueIndex": -1
+      },
+      "selectedText": "if it just so happens",
+      "context": {
+        "bottom": [
+          {
+            "index": 1424,
+            "start": 5476.888,
+            "end": 5480.765,
+            "text": "It's fine for you to come into my school and make a complete fool out of me?"
+          },
+          {
+            "index": 1425,
+            "start": 5480.933,
+            "end": 5484.394,
+            "text": "- I didn't mean to make a fool out of you. - Well, you did."
+          },
+          {
+            "index": 1426,
+            "start": 5484.562,
+            "end": 5486.563,
+            "text": "Chet found out, and it took everything I could do"
+          },
+          {
+            "index": 1427,
+            "start": 5486.731,
+            "end": 5489.274,
+            "text": "to keep him from coming here and killing you."
+          },
+          {
+            "index": 1428,
+            "start": 5489.442,
+            "end": 5491.651,
+            "text": "Knox, you have got to stop this stuff."
+          },
+          {
+            "index": 1429,
+            "start": 5491.819,
+            "end": 5493.904,
+            "text": "I can't, Chris. I love you."
+          },
+          {
+            "index": 1430,
+            "start": 5494.071,
+            "end": 5497.199,
+            "text": "Knox, you say that over and over."
+          },
+          {
+            "index": 1431,
+            "start": 5497.366,
+            "end": 5499.743,
+            "text": "You don't even know me."
+          },
+          {
+            "index": 1432,
+            "start": 5499.911,
+            "end": 5501.87,
+            "text": "KEATING: Will you be joining us, Mr. Overstreet?"
+          },
+          {
+            "index": 1433,
+            "start": 5502.038,
+            "end": 5503.455,
+            "text": "KNOX: Go ahead, captain. I'll walk."
+          },
+          {
+            "index": 1434,
+            "start": 5503.623,
+            "end": 5510.378,
+            "text": "Knox. Knox, if it just so happens that I could care less about you..."
+          },
+          {
+            "index": 1435,
+            "start": 5513.508,
+            "end": 5516.134,
+            "text": "Then you wouldn't be here warning me about Chet."
+          },
+          {
+            "index": 1436,
+            "start": 5520.64,
+            "end": 5523.35,
+            "text": "I have to go. I'm gonna be late for the play."
+          },
+          {
+            "index": 1437,
+            "start": 5523.518,
+            "end": 5527.646,
+            "text": "- Are you going with him? - Chet, to a play? Are you kidding?"
+          },
+          {
+            "index": 1438,
+            "start": 5527.813,
+            "end": 5530.315,
+            "text": "- Then come with me. - Knox, you are so infuriating."
+          },
+          {
+            "index": 1439,
+            "start": 5530.483,
+            "end": 5533.068,
+            "text": "Come on, Chris, just give me one chance."
+          },
+          {
+            "index": 1440,
+            "start": 5533.236,
+            "end": 5535.862,
+            "text": "If you don't like me after tonight, I'll stay away forever."
+          },
+          {
+            "index": 1441,
+            "start": 5536.03,
+            "end": 5539.407,
+            "text": "- Uh-huh. - I promise. Dead Poets' honor."
+          },
+          {
+            "index": 1442,
+            "start": 5539.575,
+            "end": 5540.659,
+            "text": "You come with me tonight,"
+          },
+          {
+            "index": 1443,
+            "start": 5540.826,
+            "end": 5543.286,
+            "text": "then if you don't want to see me again, I swear, I'll bow out."
+          },
+          {
+            "index": 1444,
+            "start": 5543.496,
+            "end": 5545.997,
+            "text": "You know what would happen if Chet found out?"
+          }
+        ]
+      }
     }
   ]
 }
