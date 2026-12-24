@@ -255966,6 +255966,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "e249fc76-025f-49fe-8c0f-0ac0f0fc5f24",
+      "createdAt": "2026-12-24T01:16:41.415778Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "You are through",
+        "startOffset": 52,
+        "endOffset": 67,
+        "cueIndex": 1299,
+        "cueStart": 4992.654,
+        "cueEnd": 4996.907,
+        "cueText": "I don't care if the world comes to an end tomorrow. You are through with that play."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4995.759,
+        "bottomCueIndex": 1299,
+        "topCueIndex": -1
+      },
+      "selectedText": "You are through",
+      "context": {
+        "bottom": [
+          {
+            "index": 1289,
+            "start": 4958.036,
+            "end": 4961.58,
+            "text": "Who put you up to it? Was it this new man, this, uh, Mr. Keating?"
+          },
+          {
+            "index": 1290,
+            "start": 4961.748,
+            "end": 4964.5,
+            "text": "No, nobody..."
+          },
+          {
+            "index": 1291,
+            "start": 4964.668,
+            "end": 4966.377,
+            "text": "I thought I'd surprise you."
+          },
+          {
+            "index": 1292,
+            "start": 4966.586,
+            "end": 4969.922,
+            "text": "- I've gotten all A's in every class. - So did you think I wasn't gonna find out?"
+          },
+          {
+            "index": 1293,
+            "start": 4970.632,
+            "end": 4973.759,
+            "text": "\"Oh, my niece is in a play with your son,\" says Mrs. Marks."
+          },
+          {
+            "index": 1294,
+            "start": 4973.927,
+            "end": 4975.094,
+            "text": "\"No, no, no,\" I say."
+          },
+          {
+            "index": 1295,
+            "start": 4975.261,
+            "end": 4978.222,
+            "text": "\"You must be mistaken. My son's not in a play. \""
+          },
+          {
+            "index": 1296,
+            "start": 4978.39,
+            "end": 4979.723,
+            "text": "You made a liar out of me, Neil."
+          },
+          {
+            "index": 1297,
+            "start": 4983.728,
+            "end": 4988.649,
+            "text": "Now, tomorrow, you go to them and you tell them that you're quitting."
+          },
+          {
+            "index": 1298,
+            "start": 4989.15,
+            "end": 4992.444,
+            "text": "No, I can't. I have the main part. The performance is tomorrow night."
+          },
+          {
+            "index": 1299,
+            "start": 4992.654,
+            "end": 4996.907,
+            "text": "I don't care if the world comes to an end tomorrow. You are through with that play."
+          },
+          {
+            "index": 1300,
+            "start": 4997.951,
+            "end": 5002.454,
+            "text": "Is that clear?"
+          },
+          {
+            "index": 1301,
+            "start": 5003.289,
+            "end": 5005.04,
+            "text": "Yes, sir."
+          },
+          {
+            "index": 1302,
+            "start": 5013.341,
+            "end": 5016.885,
+            "text": "I made a great many sacrifices to get you here, Neil."
+          },
+          {
+            "index": 1303,
+            "start": 5017.554,
+            "end": 5019.93,
+            "text": "And you will not let me down."
+          },
+          {
+            "index": 1304,
+            "start": 5021.349,
+            "end": 5023.1,
+            "text": "No, sir."
+          },
+          {
+            "index": 1305,
+            "start": 5044.372,
+            "end": 5045.456,
+            "text": "[KNOCKING ON DOOR]"
+          },
+          {
+            "index": 1306,
+            "start": 5045.623,
+            "end": 5047.416,
+            "text": "It's open."
+          },
+          {
+            "index": 1307,
+            "start": 5057.552,
+            "end": 5059.261,
+            "text": "Neil, what's up?"
+          },
+          {
+            "index": 1308,
+            "start": 5059.429,
+            "end": 5062.598,
+            "text": "- Can I speak to you a minute? - Certainly. Sit down."
+          },
+          {
+            "index": 1309,
+            "start": 5065.31,
+            "end": 5068.353,
+            "text": "- I'm sorry, here. - Excuse me."
+          }
+        ]
+      }
     }
   ]
 }
