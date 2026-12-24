@@ -254294,6 +254294,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "d5aca5a5-1b50-427c-96db-2e2b7d70a60b",
+      "createdAt": "2026-12-24T01:10:10.274662Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Like if nothing else",
+        "startOffset": 0,
+        "endOffset": 20,
+        "cueIndex": 1262,
+        "cueStart": 4852.848,
+        "cueEnd": 4855.933,
+        "cueText": "Like if nothing else, the opportunity to attend my classes."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4855.265,
+        "bottomCueIndex": 1262,
+        "topCueIndex": -1
+      },
+      "selectedText": "Like if nothing else",
+      "context": {
+        "bottom": [
+          {
+            "index": 1252,
+            "start": 4822.442,
+            "end": 4824.735,
+            "text": "That was a pretty lame stunt you pulled today."
+          },
+          {
+            "index": 1253,
+            "start": 4824.903,
+            "end": 4826.612,
+            "text": "You're siding with Mr. Nolan?"
+          },
+          {
+            "index": 1254,
+            "start": 4826.78,
+            "end": 4829.24,
+            "text": "What about carpe diem, sucking all the marrow out of life...?"
+          },
+          {
+            "index": 1255,
+            "start": 4829.407,
+            "end": 4833.16,
+            "text": "Sucking the marrow out of life doesn't mean choking on the bone."
+          },
+          {
+            "index": 1256,
+            "start": 4834.538,
+            "end": 4838.249,
+            "text": "Sure, there's a time for daring, and there's a time for caution."
+          },
+          {
+            "index": 1257,
+            "start": 4838.416,
+            "end": 4840.334,
+            "text": "And a wise man understands which is called for."
+          },
+          {
+            "index": 1258,
+            "start": 4841.461,
+            "end": 4844.713,
+            "text": "- But I thought you'd like that. - No."
+          },
+          {
+            "index": 1259,
+            "start": 4844.881,
+            "end": 4847.675,
+            "text": "You being expelled from school is not daring to me, it's stupid."
+          },
+          {
+            "index": 1260,
+            "start": 4848.885,
+            "end": 4850.719,
+            "text": "Because you'll miss some golden opportunities."
+          },
+          {
+            "index": 1261,
+            "start": 4850.887,
+            "end": 4852.68,
+            "text": "Yeah, like what?"
+          },
+          {
+            "index": 1262,
+            "start": 4852.848,
+            "end": 4855.933,
+            "text": "Like if nothing else, the opportunity to attend my classes."
+          },
+          {
+            "index": 1263,
+            "start": 4859.521,
+            "end": 4861.313,
+            "text": "Got it, Ace?"
+          },
+          {
+            "index": 1264,
+            "start": 4861.898,
+            "end": 4863.023,
+            "text": "Aye, aye, captain."
+          },
+          {
+            "index": 1265,
+            "start": 4863.942,
+            "end": 4865.568,
+            "text": "Keep your head about you."
+          },
+          {
+            "index": 1266,
+            "start": 4867.195,
+            "end": 4868.612,
+            "text": "That goes for the lot of you."
+          },
+          {
+            "index": 1267,
+            "start": 4868.78,
+            "end": 4871.657,
+            "text": "- Yes, captain. - Yes, captain."
+          },
+          {
+            "index": 1268,
+            "start": 4872.284,
+            "end": 4873.534,
+            "text": "Phone call from God."
+          },
+          {
+            "index": 1269,
+            "start": 4875.62,
+            "end": 4878.163,
+            "text": "If it had been collect, it would have been daring."
+          },
+          {
+            "index": 1270,
+            "start": 4878.331,
+            "end": 4879.915,
+            "text": "[BOYS LAUGHING]"
+          },
+          {
+            "index": 1271,
+            "start": 4880.125,
+            "end": 4881.208,
+            "text": "[DOOR CLICKS]"
+          },
+          {
+            "index": 1272,
+            "start": 4881.376,
+            "end": 4884.044,
+            "text": "All right. Go on, play."
+          }
+        ]
+      }
     }
   ]
 }
