@@ -248214,6 +248214,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "3f60d909-31ce-472f-acec-b50079cc36ab",
+      "createdAt": "2026-12-24T00:30:42.228050Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "feeling",
+        "startOffset": 23,
+        "endOffset": 30,
+        "cueIndex": 1141,
+        "cueStart": 4395.766,
+        "cueEnd": 4397.266,
+        "cueText": "- Knox...? BUBBA: He's feeling up your girl."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4398.222,
+        "bottomCueIndex": 1141,
+        "topCueIndex": -1
+      },
+      "selectedText": "feeling",
+      "context": {
+        "bottom": [
+          {
+            "index": 1131,
+            "start": 4298.877,
+            "end": 4300.336,
+            "text": "[BELCHES]"
+          },
+          {
+            "index": 1132,
+            "start": 4302.673,
+            "end": 4304.549,
+            "text": "[GROWLING]"
+          },
+          {
+            "index": 1133,
+            "start": 4305.259,
+            "end": 4307.343,
+            "text": "[MOANING]"
+          },
+          {
+            "index": 1134,
+            "start": 4334.705,
+            "end": 4336.831,
+            "text": "God help me."
+          },
+          {
+            "index": 1135,
+            "start": 4350.804,
+            "end": 4353.222,
+            "text": "Carpe diem."
+          },
+          {
+            "index": 1136,
+            "start": 4383.67,
+            "end": 4386.047,
+            "text": "STEVE: What, you don't remember?"
+          },
+          {
+            "index": 1137,
+            "start": 4386.215,
+            "end": 4387.465,
+            "text": "What, are you kidding?"
+          },
+          {
+            "index": 1138,
+            "start": 4387.674,
+            "end": 4391.677,
+            "text": "BUBBA: Chet, Chet, look. CHET: What?"
+          },
+          {
+            "index": 1139,
+            "start": 4392.513,
+            "end": 4394.222,
+            "text": "It's Mutt Sanders' brother."
+          },
+          {
+            "index": 1140,
+            "start": 4394.431,
+            "end": 4395.598,
+            "text": "CHET: Huh?"
+          },
+          {
+            "index": 1141,
+            "start": 4395.766,
+            "end": 4397.266,
+            "text": "- Knox...? BUBBA: He's feeling up your girl."
+          },
+          {
+            "index": 1142,
+            "start": 4397.434,
+            "end": 4399.56,
+            "text": "CHRIS: What are you doing?"
+          },
+          {
+            "index": 1143,
+            "start": 4400.104,
+            "end": 4401.646,
+            "text": "CHET: What the hell are you doing? CHRIS: Chet."
+          },
+          {
+            "index": 1144,
+            "start": 4401.814,
+            "end": 4404.607,
+            "text": "- Chet, don't. KNOX: Chet, I know this looks bad, but..."
+          },
+          {
+            "index": 1145,
+            "start": 4404.775,
+            "end": 4406.317,
+            "text": "GIRL: Ahh! CHRIS: Chet, no, you'll hurt him."
+          },
+          {
+            "index": 1146,
+            "start": 4406.527,
+            "end": 4408.361,
+            "text": "No, Chet, stop it."
+          },
+          {
+            "index": 1147,
+            "start": 4408.529,
+            "end": 4410.321,
+            "text": "CHET: Jesus. CHRIS: Leave him alone."
+          },
+          {
+            "index": 1148,
+            "start": 4410.489,
+            "end": 4412.448,
+            "text": "CHET: Goddamn. - Chet, stop it."
+          },
+          {
+            "index": 1149,
+            "start": 4412.616,
+            "end": 4414.325,
+            "text": "Bastard."
+          },
+          {
+            "index": 1150,
+            "start": 4414.535,
+            "end": 4417.495,
+            "text": "- Knox, are you all right? CHET: Chris, get the hell away from him."
+          },
+          {
+            "index": 1151,
+            "start": 4417.663,
+            "end": 4418.871,
+            "text": "- Chet, you hurt him. CHET: Good."
+          }
+        ]
+      }
     }
   ]
 }
