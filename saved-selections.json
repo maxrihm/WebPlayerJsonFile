@@ -261590,6 +261590,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "d95827d4-557a-4a8c-8220-e9a95b9ada8d",
+      "createdAt": "2026-12-24T01:38:32.185474Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "bow out",
+        "startOffset": 54,
+        "endOffset": 61,
+        "cueIndex": 1443,
+        "cueStart": 5540.826,
+        "cueEnd": 5543.286,
+        "cueText": "then if you don't want to see me again, I swear, I'll bow out."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 5543.05,
+        "bottomCueIndex": 1443,
+        "topCueIndex": -1
+      },
+      "selectedText": "bow out",
+      "context": {
+        "bottom": [
+          {
+            "index": 1433,
+            "start": 5502.038,
+            "end": 5503.455,
+            "text": "KNOX: Go ahead, captain. I'll walk."
+          },
+          {
+            "index": 1434,
+            "start": 5503.623,
+            "end": 5510.378,
+            "text": "Knox. Knox, if it just so happens that I could care less about you..."
+          },
+          {
+            "index": 1435,
+            "start": 5513.508,
+            "end": 5516.134,
+            "text": "Then you wouldn't be here warning me about Chet."
+          },
+          {
+            "index": 1436,
+            "start": 5520.64,
+            "end": 5523.35,
+            "text": "I have to go. I'm gonna be late for the play."
+          },
+          {
+            "index": 1437,
+            "start": 5523.518,
+            "end": 5527.646,
+            "text": "- Are you going with him? - Chet, to a play? Are you kidding?"
+          },
+          {
+            "index": 1438,
+            "start": 5527.813,
+            "end": 5530.315,
+            "text": "- Then come with me. - Knox, you are so infuriating."
+          },
+          {
+            "index": 1439,
+            "start": 5530.483,
+            "end": 5533.068,
+            "text": "Come on, Chris, just give me one chance."
+          },
+          {
+            "index": 1440,
+            "start": 5533.236,
+            "end": 5535.862,
+            "text": "If you don't like me after tonight, I'll stay away forever."
+          },
+          {
+            "index": 1441,
+            "start": 5536.03,
+            "end": 5539.407,
+            "text": "- Uh-huh. - I promise. Dead Poets' honor."
+          },
+          {
+            "index": 1442,
+            "start": 5539.575,
+            "end": 5540.659,
+            "text": "You come with me tonight,"
+          },
+          {
+            "index": 1443,
+            "start": 5540.826,
+            "end": 5543.286,
+            "text": "then if you don't want to see me again, I swear, I'll bow out."
+          },
+          {
+            "index": 1444,
+            "start": 5543.496,
+            "end": 5545.997,
+            "text": "You know what would happen if Chet found out?"
+          },
+          {
+            "index": 1445,
+            "start": 5546.165,
+            "end": 5547.791,
+            "text": "He won't know anything."
+          },
+          {
+            "index": 1446,
+            "start": 5547.959,
+            "end": 5550.961,
+            "text": "We'll sit in the back and sneak away as soon as it's over."
+          },
+          {
+            "index": 1447,
+            "start": 5551.128,
+            "end": 5554.798,
+            "text": "And I suppose you would promise that this would be the end of it."
+          },
+          {
+            "index": 1448,
+            "start": 5554.966,
+            "end": 5556.216,
+            "text": "Dead Poets' honor."
+          },
+          {
+            "index": 1449,
+            "start": 5556.759,
+            "end": 5557.968,
+            "text": "What is that?"
+          },
+          {
+            "index": 1450,
+            "start": 5560.388,
+            "end": 5561.513,
+            "text": "My word."
+          },
+          {
+            "index": 1451,
+            "start": 5574.068,
+            "end": 5577.028,
+            "text": "You are so infuriating."
+          },
+          {
+            "index": 1452,
+            "start": 5599.093,
+            "end": 5600.844,
+            "text": "- Hey, there he is. - Hey, hey, hey."
+          },
+          {
+            "index": 1453,
+            "start": 5601.637,
+            "end": 5603.471,
+            "text": "KEATING: Shh. Boys."
+          }
+        ]
+      }
     }
   ]
 }
