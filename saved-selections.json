@@ -257790,6 +257790,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "bffaabf9-6c3b-4fd7-8772-734515d59ea0",
+      "createdAt": "2026-12-24T01:23:12.619969Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "for my own good",
+        "startOffset": 44,
+        "endOffset": 59,
+        "cueIndex": 1340,
+        "cueStart": 5162.866,
+        "cueEnd": 5165.617,
+        "cueText": "He'll just tell me to put it out of my mind for my own good."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 5164.808,
+        "bottomCueIndex": 1340,
+        "topCueIndex": -1
+      },
+      "selectedText": "for my own good",
+      "context": {
+        "bottom": [
+          {
+            "index": 1330,
+            "start": 5133.294,
+            "end": 5135.546,
+            "text": "Have you ever told your father what you just told me?"
+          },
+          {
+            "index": 1331,
+            "start": 5135.755,
+            "end": 5138.257,
+            "text": "About your passion for acting. You ever show him that?"
+          },
+          {
+            "index": 1332,
+            "start": 5138.424,
+            "end": 5140.843,
+            "text": "- I can't. - Why not?"
+          },
+          {
+            "index": 1333,
+            "start": 5141.761,
+            "end": 5146.39,
+            "text": "- I can't talk to him this way. - Then you're acting for him too."
+          },
+          {
+            "index": 1334,
+            "start": 5146.558,
+            "end": 5148.475,
+            "text": "You're playing the part of the dutiful son."
+          },
+          {
+            "index": 1335,
+            "start": 5149.811,
+            "end": 5152.229,
+            "text": "I know this sounds impossible, but you have to talk to him."
+          },
+          {
+            "index": 1336,
+            "start": 5152.397,
+            "end": 5154.356,
+            "text": "Show him who you are, what your heart is."
+          },
+          {
+            "index": 1337,
+            "start": 5154.566,
+            "end": 5156.859,
+            "text": "I know what he'll say."
+          },
+          {
+            "index": 1338,
+            "start": 5157.193,
+            "end": 5160.237,
+            "text": "He'll tell me that acting's a whim and I should forget it."
+          },
+          {
+            "index": 1339,
+            "start": 5160.864,
+            "end": 5162.698,
+            "text": "That they're counting on me."
+          },
+          {
+            "index": 1340,
+            "start": 5162.866,
+            "end": 5165.617,
+            "text": "He'll just tell me to put it out of my mind for my own good."
+          },
+          {
+            "index": 1341,
+            "start": 5165.785,
+            "end": 5169.454,
+            "text": "You are not an indentured servant. If it's not a whim for you,"
+          },
+          {
+            "index": 1342,
+            "start": 5169.622,
+            "end": 5172.207,
+            "text": "you prove it to him by your conviction and your passion."
+          },
+          {
+            "index": 1343,
+            "start": 5172.375,
+            "end": 5174.793,
+            "text": "You show him that, and if he still doesn't believe you,"
+          },
+          {
+            "index": 1344,
+            "start": 5174.961,
+            "end": 5177.921,
+            "text": "well, by then, you'll be out of school and you can do anything you want."
+          },
+          {
+            "index": 1345,
+            "start": 5180.091,
+            "end": 5181.55,
+            "text": "No."
+          },
+          {
+            "index": 1346,
+            "start": 5182.677,
+            "end": 5184.136,
+            "text": "[SNIFFLES]"
+          },
+          {
+            "index": 1347,
+            "start": 5184.554,
+            "end": 5186.471,
+            "text": "What about the play? The show's tomorrow night."
+          },
+          {
+            "index": 1348,
+            "start": 5186.639,
+            "end": 5189.641,
+            "text": "Then you have to talk to him before tomorrow night."
+          },
+          {
+            "index": 1349,
+            "start": 5192.145,
+            "end": 5193.77,
+            "text": "I..."
+          },
+          {
+            "index": 1350,
+            "start": 5194.272,
+            "end": 5196.398,
+            "text": "- Isn't there an easier way? - No."
+          }
+        ]
+      }
     }
   ]
 }
