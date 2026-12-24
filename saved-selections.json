@@ -248062,6 +248062,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "506a0980-f429-4fed-8cad-ba2022e434f2",
+      "createdAt": "2026-12-24T00:28:42.096419Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "MOANING",
+        "startOffset": 1,
+        "endOffset": 8,
+        "cueIndex": 1133,
+        "cueStart": 4305.259,
+        "cueEnd": 4307.343,
+        "cueText": "[MOANING]"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4322.198,
+        "bottomCueIndex": 1133,
+        "topCueIndex": -1
+      },
+      "selectedText": "MOANING",
+      "context": {
+        "bottom": [
+          {
+            "index": 1123,
+            "start": 4262.675,
+            "end": 4265.009,
+            "text": "I'll write one for you too, Gloria."
+          },
+          {
+            "index": 1124,
+            "start": 4268.055,
+            "end": 4275.728,
+            "text": "She walks in beauty like the night"
+          },
+          {
+            "index": 1125,
+            "start": 4275.938,
+            "end": 4279.607,
+            "text": "Of cloudless climes and starry skies"
+          },
+          {
+            "index": 1126,
+            "start": 4279.775,
+            "end": 4282.902,
+            "text": "All that's best of dark and bright"
+          },
+          {
+            "index": 1127,
+            "start": 4283.07,
+            "end": 4285.78,
+            "text": "Meet in her aspect and her eyes;"
+          },
+          {
+            "index": 1128,
+            "start": 4285.948,
+            "end": 4287.323,
+            "text": "GLORIA: That's beautiful."
+          },
+          {
+            "index": 1129,
+            "start": 4288.659,
+            "end": 4291.452,
+            "text": "There's plenty more where that came from."
+          },
+          {
+            "index": 1130,
+            "start": 4293.539,
+            "end": 4295.623,
+            "text": "[PROFESSOR LONGHAIR'S \"HEY, LITTLE GIRL\" PLAYING OVER SPEAKERS]"
+          },
+          {
+            "index": 1131,
+            "start": 4298.877,
+            "end": 4300.336,
+            "text": "[BELCHES]"
+          },
+          {
+            "index": 1132,
+            "start": 4302.673,
+            "end": 4304.549,
+            "text": "[GROWLING]"
+          },
+          {
+            "index": 1133,
+            "start": 4305.259,
+            "end": 4307.343,
+            "text": "[MOANING]"
+          },
+          {
+            "index": 1134,
+            "start": 4334.705,
+            "end": 4336.831,
+            "text": "God help me."
+          },
+          {
+            "index": 1135,
+            "start": 4350.804,
+            "end": 4353.222,
+            "text": "Carpe diem."
+          },
+          {
+            "index": 1136,
+            "start": 4383.67,
+            "end": 4386.047,
+            "text": "STEVE: What, you don't remember?"
+          },
+          {
+            "index": 1137,
+            "start": 4386.215,
+            "end": 4387.465,
+            "text": "What, are you kidding?"
+          },
+          {
+            "index": 1138,
+            "start": 4387.674,
+            "end": 4391.677,
+            "text": "BUBBA: Chet, Chet, look. CHET: What?"
+          },
+          {
+            "index": 1139,
+            "start": 4392.513,
+            "end": 4394.222,
+            "text": "It's Mutt Sanders' brother."
+          },
+          {
+            "index": 1140,
+            "start": 4394.431,
+            "end": 4395.598,
+            "text": "CHET: Huh?"
+          },
+          {
+            "index": 1141,
+            "start": 4395.766,
+            "end": 4397.266,
+            "text": "- Knox...? BUBBA: He's feeling up your girl."
+          },
+          {
+            "index": 1142,
+            "start": 4397.434,
+            "end": 4399.56,
+            "text": "CHRIS: What are you doing?"
+          },
+          {
+            "index": 1143,
+            "start": 4400.104,
+            "end": 4401.646,
+            "text": "CHET: What the hell are you doing? CHRIS: Chet."
+          }
+        ]
+      }
     }
   ]
 }
