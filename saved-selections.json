@@ -251710,6 +251710,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "f67bffa1-08d2-4803-a944-582920686123",
+      "createdAt": "2026-12-24T01:03:53.857033Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Long before",
+        "startOffset": 0,
+        "endOffset": 11,
+        "cueIndex": 1227,
+        "cueStart": 4740.152,
+        "cueEnd": 4742.653,
+        "cueText": "Long before your time."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4741.837,
+        "bottomCueIndex": 1227,
+        "topCueIndex": -1
+      },
+      "selectedText": "Long before",
+      "context": {
+        "bottom": [
+          {
+            "index": 1217,
+            "start": 4701.697,
+            "end": 4703.739,
+            "text": "and all will be forgiven."
+          },
+          {
+            "index": 1218,
+            "start": 4703.907,
+            "end": 4705.95,
+            "text": "NEIL: So, what are you gonna do?"
+          },
+          {
+            "index": 1219,
+            "start": 4706.159,
+            "end": 4709.412,
+            "text": "- Charlie. - Damn it, Neil."
+          },
+          {
+            "index": 1220,
+            "start": 4709.579,
+            "end": 4712.081,
+            "text": "The name is Nuwanda."
+          },
+          {
+            "index": 1221,
+            "start": 4715.669,
+            "end": 4717.753,
+            "text": "[CHUCKLING]"
+          },
+          {
+            "index": 1222,
+            "start": 4718.088,
+            "end": 4719.672,
+            "text": "NOLAN: Excuse me."
+          },
+          {
+            "index": 1223,
+            "start": 4719.84,
+            "end": 4723.05,
+            "text": "- May we have a word, Mr. Keating? - Certainly."
+          },
+          {
+            "index": 1224,
+            "start": 4729.599,
+            "end": 4733.06,
+            "text": "This was my first classroom, John. Did you know that?"
+          },
+          {
+            "index": 1225,
+            "start": 4734.146,
+            "end": 4737.982,
+            "text": "- My first desk. - I didn't know you taught, Mr. Nolan."
+          },
+          {
+            "index": 1226,
+            "start": 4738.15,
+            "end": 4739.984,
+            "text": "English."
+          },
+          {
+            "index": 1227,
+            "start": 4740.152,
+            "end": 4742.653,
+            "text": "Long before your time."
+          },
+          {
+            "index": 1228,
+            "start": 4742.821,
+            "end": 4745.448,
+            "text": "It was hard giving it up, I can tell you."
+          },
+          {
+            "index": 1229,
+            "start": 4749.453,
+            "end": 4751.162,
+            "text": "I'm hearing rumors, John,"
+          },
+          {
+            "index": 1230,
+            "start": 4751.329,
+            "end": 4754.165,
+            "text": "about some unorthodox teaching methods in your classroom."
+          },
+          {
+            "index": 1231,
+            "start": 4754.332,
+            "end": 4758.794,
+            "text": "I'm not saying they've had anything to do with the Dalton boy's outburst,"
+          },
+          {
+            "index": 1232,
+            "start": 4758.962,
+            "end": 4763.591,
+            "text": "but I don't think I have to warn you, boys his age are very impressionable."
+          },
+          {
+            "index": 1233,
+            "start": 4763.759,
+            "end": 4767.094,
+            "text": "Well, your reprimand made quite an impression, I'm sure."
+          },
+          {
+            "index": 1234,
+            "start": 4770.015,
+            "end": 4772.683,
+            "text": "What was going on in the courtyard the other day?"
+          },
+          {
+            "index": 1235,
+            "start": 4772.851,
+            "end": 4773.893,
+            "text": "Courtyard?"
+          },
+          {
+            "index": 1236,
+            "start": 4774.06,
+            "end": 4775.853,
+            "text": "Yeah, boys marching, clapping in unison."
+          },
+          {
+            "index": 1237,
+            "start": 4776.021,
+            "end": 4778.481,
+            "text": "Oh, that. That was an exercise to prove a point."
+          }
+        ]
+      }
     }
   ]
 }
