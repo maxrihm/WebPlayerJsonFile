@@ -249734,6 +249734,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "28131d5c-3136-4966-8ff8-7464f5ff387b",
+      "createdAt": "2026-12-24T00:55:43.539531Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "I made it up",
+        "startOffset": 33,
+        "endOffset": 45,
+        "cueIndex": 1180,
+        "cueStart": 4506.877,
+        "cueEnd": 4510.129,
+        "cueText": "If they catch me, I'll tell them I made it up."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4512.682,
+        "bottomCueIndex": 1180,
+        "topCueIndex": -1
+      },
+      "selectedText": "I made it up",
+      "context": {
+        "bottom": [
+          {
+            "index": 1170,
+            "start": 4479.85,
+            "end": 4483.352,
+            "text": "They're gonna come to you and ask to know what the Dead Poets Society is."
+          },
+          {
+            "index": 1171,
+            "start": 4483.52,
+            "end": 4485.897,
+            "text": "Charlie, you had no right to do something like that."
+          },
+          {
+            "index": 1172,
+            "start": 4486.064,
+            "end": 4488.357,
+            "text": "It's Nuwanda, Cameron."
+          },
+          {
+            "index": 1173,
+            "start": 4488.567,
+            "end": 4491.277,
+            "text": "GLORIA: That's right, it's Nuwanda."
+          },
+          {
+            "index": 1174,
+            "start": 4491.487,
+            "end": 4494.447,
+            "text": "And are we just playing around out here, or do we mean what we say?"
+          },
+          {
+            "index": 1175,
+            "start": 4494.615,
+            "end": 4497.575,
+            "text": "If all we do is come together and read a bunch of poems to each other,"
+          },
+          {
+            "index": 1176,
+            "start": 4497.743,
+            "end": 4498.868,
+            "text": "what the hell are we doing?"
+          },
+          {
+            "index": 1177,
+            "start": 4499.036,
+            "end": 4501.496,
+            "text": "All right, but you still shouldn't have done it, Charlie."
+          },
+          {
+            "index": 1178,
+            "start": 4501.663,
+            "end": 4504.04,
+            "text": "This could mean trouble. You don't speak for the club."
+          },
+          {
+            "index": 1179,
+            "start": 4504.208,
+            "end": 4506.709,
+            "text": "Hey, would you not worry about your precious little neck?"
+          },
+          {
+            "index": 1180,
+            "start": 4506.877,
+            "end": 4510.129,
+            "text": "If they catch me, I'll tell them I made it up."
+          },
+          {
+            "index": 1181,
+            "start": 4523.602,
+            "end": 4524.727,
+            "text": "[WHISPERING]"
+          },
+          {
+            "index": 1182,
+            "start": 4524.895,
+            "end": 4526.646,
+            "text": "Fine."
+          },
+          {
+            "index": 1183,
+            "start": 4537.157,
+            "end": 4538.783,
+            "text": "Sit."
+          },
+          {
+            "index": 1184,
+            "start": 4544.54,
+            "end": 4545.998,
+            "text": "This week's issue of Welton Honor,"
+          },
+          {
+            "index": 1185,
+            "start": 4546.166,
+            "end": 4549.669,
+            "text": "there appeared a profane and unauthorized article."
+          },
+          {
+            "index": 1186,
+            "start": 4550.17,
+            "end": 4554.966,
+            "text": "Rather than spend my valuable time ferreting out the guilty persons..."
+          },
+          {
+            "index": 1187,
+            "start": 4555.759,
+            "end": 4557.718,
+            "text": "And let me assure you, I will find them."
+          },
+          {
+            "index": 1188,
+            "start": 4558.512,
+            "end": 4561.847,
+            "text": "- I'm asking any and all students who know anything about this article"
+          },
+          {
+            "index": 1189,
+            "start": 4562.015,
+            "end": 4565.184,
+            "text": "to make themselves known here and now."
+          },
+          {
+            "index": 1190,
+            "start": 4567.145,
+            "end": 4569.438,
+            "text": "Whoever the guilty persons are,"
+          }
+        ]
+      }
     }
   ]
 }
