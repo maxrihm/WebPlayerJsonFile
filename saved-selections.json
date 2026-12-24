@@ -254750,6 +254750,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "63f1336f-0c8b-4cd6-8d59-031718415fd6",
+      "createdAt": "2026-12-24T01:12:47.390507Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "collect",
+        "startOffset": 15,
+        "endOffset": 22,
+        "cueIndex": 1269,
+        "cueStart": 4875.62,
+        "cueEnd": 4878.163,
+        "cueText": "If it had been collect, it would have been daring."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4877.746,
+        "bottomCueIndex": 1269,
+        "topCueIndex": -1
+      },
+      "selectedText": "collect",
+      "context": {
+        "bottom": [
+          {
+            "index": 1259,
+            "start": 4844.881,
+            "end": 4847.675,
+            "text": "You being expelled from school is not daring to me, it's stupid."
+          },
+          {
+            "index": 1260,
+            "start": 4848.885,
+            "end": 4850.719,
+            "text": "Because you'll miss some golden opportunities."
+          },
+          {
+            "index": 1261,
+            "start": 4850.887,
+            "end": 4852.68,
+            "text": "Yeah, like what?"
+          },
+          {
+            "index": 1262,
+            "start": 4852.848,
+            "end": 4855.933,
+            "text": "Like if nothing else, the opportunity to attend my classes."
+          },
+          {
+            "index": 1263,
+            "start": 4859.521,
+            "end": 4861.313,
+            "text": "Got it, Ace?"
+          },
+          {
+            "index": 1264,
+            "start": 4861.898,
+            "end": 4863.023,
+            "text": "Aye, aye, captain."
+          },
+          {
+            "index": 1265,
+            "start": 4863.942,
+            "end": 4865.568,
+            "text": "Keep your head about you."
+          },
+          {
+            "index": 1266,
+            "start": 4867.195,
+            "end": 4868.612,
+            "text": "That goes for the lot of you."
+          },
+          {
+            "index": 1267,
+            "start": 4868.78,
+            "end": 4871.657,
+            "text": "- Yes, captain. - Yes, captain."
+          },
+          {
+            "index": 1268,
+            "start": 4872.284,
+            "end": 4873.534,
+            "text": "Phone call from God."
+          },
+          {
+            "index": 1269,
+            "start": 4875.62,
+            "end": 4878.163,
+            "text": "If it had been collect, it would have been daring."
+          },
+          {
+            "index": 1270,
+            "start": 4878.331,
+            "end": 4879.915,
+            "text": "[BOYS LAUGHING]"
+          },
+          {
+            "index": 1271,
+            "start": 4880.125,
+            "end": 4881.208,
+            "text": "[DOOR CLICKS]"
+          },
+          {
+            "index": 1272,
+            "start": 4881.376,
+            "end": 4884.044,
+            "text": "All right. Go on, play."
+          },
+          {
+            "index": 1273,
+            "start": 4894.431,
+            "end": 4896.891,
+            "text": "WOMAN: We're trying to rehearse, okay?"
+          },
+          {
+            "index": 1274,
+            "start": 4897.225,
+            "end": 4899.226,
+            "text": "MAN: A good persuasion. Therefore, hear me, Hermia."
+          },
+          {
+            "index": 1275,
+            "start": 4899.394,
+            "end": 4903.147,
+            "text": "WOMAN: Wait, please. Excitement. I don't hear any excitement about this play."
+          },
+          {
+            "index": 1276,
+            "start": 4903.315,
+            "end": 4905.774,
+            "text": "And take her hand."
+          },
+          {
+            "index": 1277,
+            "start": 4905.942,
+            "end": 4911.906,
+            "text": "Bring her down the stage and stop, and, \"There, gentle Hermia. \" Try again."
+          },
+          {
+            "index": 1278,
+            "start": 4912.073,
+            "end": 4913.115,
+            "text": "[BELL RINGING]"
+          },
+          {
+            "index": 1279,
+            "start": 4913.283,
+            "end": 4915.743,
+            "text": "PITTS: What's for dinner? - Spaghetti and meatballs."
+          }
+        ]
+      }
     }
   ]
 }
