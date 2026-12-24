@@ -250494,6 +250494,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "42a3dfcf-cc0c-4a62-9b1d-9575d53aac39",
+      "createdAt": "2026-12-24T00:59:02.496590Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "expulsion",
+        "startOffset": 34,
+        "endOffset": 43,
+        "cueIndex": 1191,
+        "cueStart": 4569.606,
+        "cueEnd": 4573.067,
+        "cueText": "this is your only chance to avoid expulsion from this school."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4571.957,
+        "bottomCueIndex": 1191,
+        "topCueIndex": -1
+      },
+      "selectedText": "expulsion",
+      "context": {
+        "bottom": [
+          {
+            "index": 1181,
+            "start": 4523.602,
+            "end": 4524.727,
+            "text": "[WHISPERING]"
+          },
+          {
+            "index": 1182,
+            "start": 4524.895,
+            "end": 4526.646,
+            "text": "Fine."
+          },
+          {
+            "index": 1183,
+            "start": 4537.157,
+            "end": 4538.783,
+            "text": "Sit."
+          },
+          {
+            "index": 1184,
+            "start": 4544.54,
+            "end": 4545.998,
+            "text": "This week's issue of Welton Honor,"
+          },
+          {
+            "index": 1185,
+            "start": 4546.166,
+            "end": 4549.669,
+            "text": "there appeared a profane and unauthorized article."
+          },
+          {
+            "index": 1186,
+            "start": 4550.17,
+            "end": 4554.966,
+            "text": "Rather than spend my valuable time ferreting out the guilty persons..."
+          },
+          {
+            "index": 1187,
+            "start": 4555.759,
+            "end": 4557.718,
+            "text": "And let me assure you, I will find them."
+          },
+          {
+            "index": 1188,
+            "start": 4558.512,
+            "end": 4561.847,
+            "text": "- I'm asking any and all students who know anything about this article"
+          },
+          {
+            "index": 1189,
+            "start": 4562.015,
+            "end": 4565.184,
+            "text": "to make themselves known here and now."
+          },
+          {
+            "index": 1190,
+            "start": 4567.145,
+            "end": 4569.438,
+            "text": "Whoever the guilty persons are,"
+          },
+          {
+            "index": 1191,
+            "start": 4569.606,
+            "end": 4573.067,
+            "text": "this is your only chance to avoid expulsion from this school."
+          },
+          {
+            "index": 1192,
+            "start": 4573.235,
+            "end": 4575.319,
+            "text": "[PHONE RINGING]"
+          },
+          {
+            "index": 1193,
+            "start": 4575.988,
+            "end": 4577.446,
+            "text": "[MURMURING]"
+          },
+          {
+            "index": 1194,
+            "start": 4579.491,
+            "end": 4580.908,
+            "text": "Welton Academy, hello?"
+          },
+          {
+            "index": 1195,
+            "start": 4582.119,
+            "end": 4583.536,
+            "text": "Yes, he is. Just a moment."
+          },
+          {
+            "index": 1196,
+            "start": 4584.538,
+            "end": 4586.664,
+            "text": "Mr. Nolan, it's for you."
+          },
+          {
+            "index": 1197,
+            "start": 4587.499,
+            "end": 4590.751,
+            "text": "It's God. He says we should have girls at Welton."
+          },
+          {
+            "index": 1198,
+            "start": 4590.961,
+            "end": 4592.42,
+            "text": "[BOYS LAUGHING]"
+          },
+          {
+            "index": 1199,
+            "start": 4607.019,
+            "end": 4608.686,
+            "text": "Wipe that smirk off your face."
+          },
+          {
+            "index": 1200,
+            "start": 4610.522,
+            "end": 4612.565,
+            "text": "If you think, Mr. Dalton, that you're the first"
+          },
+          {
+            "index": 1201,
+            "start": 4612.733,
+            "end": 4615.026,
+            "text": "to try to get thrown out of this school, think again."
+          }
+        ]
+      }
     }
   ]
 }
