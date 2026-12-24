@@ -253686,6 +253686,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "1db68540-9166-4e2b-a894-fa21ccfa0a04",
+      "createdAt": "2026-12-24T01:08:58.698674Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "choking on the bone",
+        "startOffset": 44,
+        "endOffset": 63,
+        "cueIndex": 1255,
+        "cueStart": 4829.407,
+        "cueEnd": 4833.16,
+        "cueText": "Sucking the marrow out of life doesn't mean choking on the bone."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4831.903,
+        "bottomCueIndex": 1255,
+        "topCueIndex": -1
+      },
+      "selectedText": "choking on the bone",
+      "context": {
+        "bottom": [
+          {
+            "index": 1245,
+            "start": 4804.049,
+            "end": 4805.508,
+            "text": "Creak."
+          },
+          {
+            "index": 1246,
+            "start": 4805.675,
+            "end": 4806.926,
+            "text": "[CHUCKLING]"
+          },
+          {
+            "index": 1247,
+            "start": 4807.093,
+            "end": 4810.763,
+            "text": "He starts walking around towards my left. Creak."
+          },
+          {
+            "index": 1248,
+            "start": 4811.89,
+            "end": 4813.098,
+            "text": "Creak."
+          },
+          {
+            "index": 1249,
+            "start": 4813.266,
+            "end": 4816.769,
+            "text": "\"Assume the position, Mr. Dalton. \""
+          },
+          {
+            "index": 1250,
+            "start": 4817.646,
+            "end": 4819.313,
+            "text": "KEATING: It's all right, gentlemen."
+          },
+          {
+            "index": 1251,
+            "start": 4819.481,
+            "end": 4822.274,
+            "text": "- Mr. Keating. KEATING: Mr. Dalton."
+          },
+          {
+            "index": 1252,
+            "start": 4822.442,
+            "end": 4824.735,
+            "text": "That was a pretty lame stunt you pulled today."
+          },
+          {
+            "index": 1253,
+            "start": 4824.903,
+            "end": 4826.612,
+            "text": "You're siding with Mr. Nolan?"
+          },
+          {
+            "index": 1254,
+            "start": 4826.78,
+            "end": 4829.24,
+            "text": "What about carpe diem, sucking all the marrow out of life...?"
+          },
+          {
+            "index": 1255,
+            "start": 4829.407,
+            "end": 4833.16,
+            "text": "Sucking the marrow out of life doesn't mean choking on the bone."
+          },
+          {
+            "index": 1256,
+            "start": 4834.538,
+            "end": 4838.249,
+            "text": "Sure, there's a time for daring, and there's a time for caution."
+          },
+          {
+            "index": 1257,
+            "start": 4838.416,
+            "end": 4840.334,
+            "text": "And a wise man understands which is called for."
+          },
+          {
+            "index": 1258,
+            "start": 4841.461,
+            "end": 4844.713,
+            "text": "- But I thought you'd like that. - No."
+          },
+          {
+            "index": 1259,
+            "start": 4844.881,
+            "end": 4847.675,
+            "text": "You being expelled from school is not daring to me, it's stupid."
+          },
+          {
+            "index": 1260,
+            "start": 4848.885,
+            "end": 4850.719,
+            "text": "Because you'll miss some golden opportunities."
+          },
+          {
+            "index": 1261,
+            "start": 4850.887,
+            "end": 4852.68,
+            "text": "Yeah, like what?"
+          },
+          {
+            "index": 1262,
+            "start": 4852.848,
+            "end": 4855.933,
+            "text": "Like if nothing else, the opportunity to attend my classes."
+          },
+          {
+            "index": 1263,
+            "start": 4859.521,
+            "end": 4861.313,
+            "text": "Got it, Ace?"
+          },
+          {
+            "index": 1264,
+            "start": 4861.898,
+            "end": 4863.023,
+            "text": "Aye, aye, captain."
+          },
+          {
+            "index": 1265,
+            "start": 4863.942,
+            "end": 4865.568,
+            "text": "Keep your head about you."
+          }
+        ]
+      }
     }
   ]
 }
