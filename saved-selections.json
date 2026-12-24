@@ -241374,6 +241374,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "8763edcc-1687-461a-9889-6b71f477d5db",
+      "createdAt": "2026-12-24T00:06:22.381181Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "INDISTINCTLY",
+        "startOffset": 10,
+        "endOffset": 22,
+        "cueIndex": 945,
+        "cueStart": 3687.809,
+        "cueEnd": 3689.893,
+        "cueText": "[SHOUTING INDISTINCTLY]"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3689.94,
+        "bottomCueIndex": 945,
+        "topCueIndex": -1
+      },
+      "selectedText": "INDISTINCTLY",
+      "context": {
+        "bottom": [
+          {
+            "index": 935,
+            "start": 3659.906,
+            "end": 3661.281,
+            "text": "The saxophone."
+          },
+          {
+            "index": 936,
+            "start": 3661.449,
+            "end": 3665.202,
+            "text": "The saxophone is more sonorous."
+          },
+          {
+            "index": 937,
+            "start": 3665.411,
+            "end": 3666.662,
+            "text": "Ooh."
+          },
+          {
+            "index": 938,
+            "start": 3666.829,
+            "end": 3668.622,
+            "text": "- Vocabulary. - Look at him."
+          },
+          {
+            "index": 939,
+            "start": 3668.79,
+            "end": 3672.918,
+            "text": "I can't take it anymore. If I don't have Chris, I'm gonna kill myself."
+          },
+          {
+            "index": 940,
+            "start": 3673.086,
+            "end": 3674.878,
+            "text": "CHARLIE: Knoxious, you've gotta calm down."
+          },
+          {
+            "index": 941,
+            "start": 3675.046,
+            "end": 3676.963,
+            "text": "No, Charlie."
+          },
+          {
+            "index": 942,
+            "start": 3677.298,
+            "end": 3681.301,
+            "text": "That's just my problem. I've been calm all my life."
+          },
+          {
+            "index": 943,
+            "start": 3681.469,
+            "end": 3683.762,
+            "text": "- I'm gonna do something about that. - Where you going?"
+          },
+          {
+            "index": 944,
+            "start": 3684.389,
+            "end": 3687.599,
+            "text": "- What are you gonna do? - I'm gonna call her. Yeah."
+          },
+          {
+            "index": 945,
+            "start": 3687.809,
+            "end": 3689.893,
+            "text": "[SHOUTING INDISTINCTLY]"
+          },
+          {
+            "index": 946,
+            "start": 3692.146,
+            "end": 3693.605,
+            "text": "[LINE RINGING]"
+          },
+          {
+            "index": 947,
+            "start": 3693.773,
+            "end": 3695.482,
+            "text": "CHRIS [ON PHONE]: Hello?"
+          },
+          {
+            "index": 948,
+            "start": 3697.527,
+            "end": 3698.61,
+            "text": "She's gonna hate me."
+          },
+          {
+            "index": 949,
+            "start": 3700.78,
+            "end": 3702.656,
+            "text": "The Danburrys will hate me."
+          },
+          {
+            "index": 950,
+            "start": 3702.865,
+            "end": 3705.575,
+            "text": "My parents will kill me."
+          },
+          {
+            "index": 951,
+            "start": 3710.164,
+            "end": 3712.416,
+            "text": "All right, goddamn it."
+          },
+          {
+            "index": 952,
+            "start": 3712.583,
+            "end": 3716.169,
+            "text": "You're right. Carpe diem."
+          },
+          {
+            "index": 953,
+            "start": 3716.379,
+            "end": 3718.63,
+            "text": "Even if it kills me."
+          },
+          {
+            "index": 954,
+            "start": 3724.637,
+            "end": 3726.722,
+            "text": "[LINE RINGING]"
+          },
+          {
+            "index": 955,
+            "start": 3727.14,
+            "end": 3728.849,
+            "text": "CHRIS [ON PHONE]: Hello? - Hello, Chris?"
+          }
+        ]
+      }
     }
   ]
 }
