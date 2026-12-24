@@ -244718,6 +244718,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "cc8d5ad6-d393-4a1e-b175-0041d753c889",
+      "createdAt": "2026-12-24T00:17:38.001121Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "desk set",
+        "startOffset": 55,
+        "endOffset": 63,
+        "cueIndex": 1036,
+        "cueStart": 4007.086,
+        "cueEnd": 4010.672,
+        "cueText": "Todd, I think you're underestimating the value of this desk set."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4010.149,
+        "bottomCueIndex": 1036,
+        "topCueIndex": -1
+      },
+      "selectedText": "desk set",
+      "context": {
+        "bottom": [
+          {
+            "index": 1026,
+            "start": 3966.921,
+            "end": 3969.839,
+            "text": "- What's going on? - Nothing."
+          },
+          {
+            "index": 1027,
+            "start": 3972.134,
+            "end": 3975.095,
+            "text": "- Today's my birthday. - Is today your birthday?"
+          },
+          {
+            "index": 1028,
+            "start": 3975.304,
+            "end": 3977.18,
+            "text": "- Happy birthday. - Thanks."
+          },
+          {
+            "index": 1029,
+            "start": 3977.348,
+            "end": 3980.058,
+            "text": "- What'd you get? - My parents gave me this."
+          },
+          {
+            "index": 1030,
+            "start": 3981.143,
+            "end": 3982.352,
+            "text": "Isn't this the same desk...?"
+          },
+          {
+            "index": 1031,
+            "start": 3982.52,
+            "end": 3985.563,
+            "text": "Yeah, they gave me the same thing as last year."
+          },
+          {
+            "index": 1032,
+            "start": 3987.942,
+            "end": 3990.235,
+            "text": "- Oh. - Oh."
+          },
+          {
+            "index": 1033,
+            "start": 3991.612,
+            "end": 3993.446,
+            "text": "Maybe they thought you needed another one."
+          },
+          {
+            "index": 1034,
+            "start": 3995.032,
+            "end": 3997.033,
+            "text": "Maybe they weren't thinking about anything at all."
+          },
+          {
+            "index": 1035,
+            "start": 4000.83,
+            "end": 4004.541,
+            "text": "The funny thing is about this is, I didn't even like it the first time."
+          },
+          {
+            "index": 1036,
+            "start": 4007.086,
+            "end": 4010.672,
+            "text": "Todd, I think you're underestimating the value of this desk set."
+          },
+          {
+            "index": 1037,
+            "start": 4012.425,
+            "end": 4017.971,
+            "text": "I mean, who would want a football, or a baseball, or...?"
+          },
+          {
+            "index": 1038,
+            "start": 4018.18,
+            "end": 4019.305,
+            "text": "Or a car?"
+          },
+          {
+            "index": 1039,
+            "start": 4019.473,
+            "end": 4022.684,
+            "text": "Or a car, if they could have a desk set as wonderful as this one?"
+          },
+          {
+            "index": 1040,
+            "start": 4022.852,
+            "end": 4026.813,
+            "text": "I mean, if I were ever going to buy a desk set twice,"
+          },
+          {
+            "index": 1041,
+            "start": 4026.981,
+            "end": 4030.692,
+            "text": "I would probably buy this one both times."
+          },
+          {
+            "index": 1042,
+            "start": 4030.86,
+            "end": 4032.277,
+            "text": "[LAUGHING]"
+          },
+          {
+            "index": 1043,
+            "start": 4032.445,
+            "end": 4036.239,
+            "text": "In fact, its shape is..."
+          },
+          {
+            "index": 1044,
+            "start": 4037.867,
+            "end": 4040.076,
+            "text": "It's rather aerodynamic, isn't it?"
+          },
+          {
+            "index": 1045,
+            "start": 4042.038,
+            "end": 4043.496,
+            "text": "I can feel it."
+          },
+          {
+            "index": 1046,
+            "start": 4043.831,
+            "end": 4045.29,
+            "text": "Phew."
+          }
+        ]
+      }
     }
   ]
 }
