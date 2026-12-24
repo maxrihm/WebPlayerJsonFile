@@ -252622,6 +252622,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "c969821a-b976-4687-8c58-86507a1a93eb",
+      "createdAt": "2026-12-24T01:05:58.542668Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "made quite an impression",
+        "startOffset": 21,
+        "endOffset": 45,
+        "cueIndex": 1233,
+        "cueStart": 4763.759,
+        "cueEnd": 4767.094,
+        "cueText": "Well, your reprimand made quite an impression, I'm sure."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4765.083,
+        "bottomCueIndex": 1233,
+        "topCueIndex": -1
+      },
+      "selectedText": "made quite an impression",
+      "context": {
+        "bottom": [
+          {
+            "index": 1223,
+            "start": 4719.84,
+            "end": 4723.05,
+            "text": "- May we have a word, Mr. Keating? - Certainly."
+          },
+          {
+            "index": 1224,
+            "start": 4729.599,
+            "end": 4733.06,
+            "text": "This was my first classroom, John. Did you know that?"
+          },
+          {
+            "index": 1225,
+            "start": 4734.146,
+            "end": 4737.982,
+            "text": "- My first desk. - I didn't know you taught, Mr. Nolan."
+          },
+          {
+            "index": 1226,
+            "start": 4738.15,
+            "end": 4739.984,
+            "text": "English."
+          },
+          {
+            "index": 1227,
+            "start": 4740.152,
+            "end": 4742.653,
+            "text": "Long before your time."
+          },
+          {
+            "index": 1228,
+            "start": 4742.821,
+            "end": 4745.448,
+            "text": "It was hard giving it up, I can tell you."
+          },
+          {
+            "index": 1229,
+            "start": 4749.453,
+            "end": 4751.162,
+            "text": "I'm hearing rumors, John,"
+          },
+          {
+            "index": 1230,
+            "start": 4751.329,
+            "end": 4754.165,
+            "text": "about some unorthodox teaching methods in your classroom."
+          },
+          {
+            "index": 1231,
+            "start": 4754.332,
+            "end": 4758.794,
+            "text": "I'm not saying they've had anything to do with the Dalton boy's outburst,"
+          },
+          {
+            "index": 1232,
+            "start": 4758.962,
+            "end": 4763.591,
+            "text": "but I don't think I have to warn you, boys his age are very impressionable."
+          },
+          {
+            "index": 1233,
+            "start": 4763.759,
+            "end": 4767.094,
+            "text": "Well, your reprimand made quite an impression, I'm sure."
+          },
+          {
+            "index": 1234,
+            "start": 4770.015,
+            "end": 4772.683,
+            "text": "What was going on in the courtyard the other day?"
+          },
+          {
+            "index": 1235,
+            "start": 4772.851,
+            "end": 4773.893,
+            "text": "Courtyard?"
+          },
+          {
+            "index": 1236,
+            "start": 4774.06,
+            "end": 4775.853,
+            "text": "Yeah, boys marching, clapping in unison."
+          },
+          {
+            "index": 1237,
+            "start": 4776.021,
+            "end": 4778.481,
+            "text": "Oh, that. That was an exercise to prove a point."
+          },
+          {
+            "index": 1238,
+            "start": 4778.648,
+            "end": 4779.899,
+            "text": "Dangers of conformity."
+          },
+          {
+            "index": 1239,
+            "start": 4780.066,
+            "end": 4782.777,
+            "text": "Well, John, the curriculum here is set. It's proven, it works."
+          },
+          {
+            "index": 1240,
+            "start": 4782.944,
+            "end": 4785.529,
+            "text": "If you question it, what's to prevent them from doing the same?"
+          },
+          {
+            "index": 1241,
+            "start": 4785.697,
+            "end": 4788.449,
+            "text": "I thought the idea of education was to learn to think for yourself."
+          },
+          {
+            "index": 1242,
+            "start": 4788.617,
+            "end": 4790.659,
+            "text": "At these boys' age? Not on your life."
+          },
+          {
+            "index": 1243,
+            "start": 4791.369,
+            "end": 4795.122,
+            "text": "Tradition, John. Discipline."
+          }
+        ]
+      }
     }
   ]
 }
