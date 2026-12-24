@@ -244262,6 +244262,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "8eb22625-67d6-445d-9e65-9157439b387e",
+      "createdAt": "2026-12-24T00:15:34.093789Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "perform",
+        "startOffset": 18,
+        "endOffset": 25,
+        "cueIndex": 1019,
+        "cueStart": 3933.012,
+        "cueEnd": 3936.932,
+        "cueText": "You don't have to perform, just make it for yourself."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3935.695,
+        "bottomCueIndex": 1019,
+        "topCueIndex": -1
+      },
+      "selectedText": "perform",
+      "context": {
+        "bottom": [
+          {
+            "index": 1009,
+            "start": 3897.393,
+            "end": 3899.603,
+            "text": "Now, we all have a great need for acceptance."
+          },
+          {
+            "index": 1010,
+            "start": 3899.77,
+            "end": 3902.564,
+            "text": "But you must trust that your beliefs are unique, your own."
+          },
+          {
+            "index": 1011,
+            "start": 3902.732,
+            "end": 3905.15,
+            "text": "Even though others may think them odd or unpopular."
+          },
+          {
+            "index": 1012,
+            "start": 3905.318,
+            "end": 3908.737,
+            "text": "Even though the herd may go, \"That's baa-d. \""
+          },
+          {
+            "index": 1013,
+            "start": 3909.906,
+            "end": 3913.742,
+            "text": "Robert Frost said, \"Two roads diverged in a wood, and I,"
+          },
+          {
+            "index": 1014,
+            "start": 3913.91,
+            "end": 3917.787,
+            "text": "I took the one less travelled by, and that has made all the difference. \""
+          },
+          {
+            "index": 1015,
+            "start": 3917.955,
+            "end": 3920.415,
+            "text": "Now, I want you to find your own walk right now."
+          },
+          {
+            "index": 1016,
+            "start": 3920.583,
+            "end": 3924.252,
+            "text": "Your own way of striding, pacing. Any direction, anything you want."
+          },
+          {
+            "index": 1017,
+            "start": 3924.42,
+            "end": 3927.005,
+            "text": "Whether it's proud, whether it's silly, anything."
+          },
+          {
+            "index": 1018,
+            "start": 3927.214,
+            "end": 3930.759,
+            "text": "Gentlemen, the courtyard is yours."
+          },
+          {
+            "index": 1019,
+            "start": 3933.012,
+            "end": 3936.932,
+            "text": "You don't have to perform, just make it for yourself."
+          },
+          {
+            "index": 1020,
+            "start": 3937.85,
+            "end": 3940.81,
+            "text": "Mr. Dalton, you be joining us?"
+          },
+          {
+            "index": 1021,
+            "start": 3940.978,
+            "end": 3943.146,
+            "text": "Exercising the right not to walk."
+          },
+          {
+            "index": 1022,
+            "start": 3944.231,
+            "end": 3947.567,
+            "text": "Thank you, Mr. Dalton. You just illustrated the point."
+          },
+          {
+            "index": 1023,
+            "start": 3947.735,
+            "end": 3950.111,
+            "text": "Swim against the stream."
+          },
+          {
+            "index": 1024,
+            "start": 3961.082,
+            "end": 3962.832,
+            "text": "Todd?"
+          },
+          {
+            "index": 1025,
+            "start": 3965.002,
+            "end": 3966.753,
+            "text": "- Hey. TODD: Hey."
+          },
+          {
+            "index": 1026,
+            "start": 3966.921,
+            "end": 3969.839,
+            "text": "- What's going on? - Nothing."
+          },
+          {
+            "index": 1027,
+            "start": 3972.134,
+            "end": 3975.095,
+            "text": "- Today's my birthday. - Is today your birthday?"
+          },
+          {
+            "index": 1028,
+            "start": 3975.304,
+            "end": 3977.18,
+            "text": "- Happy birthday. - Thanks."
+          },
+          {
+            "index": 1029,
+            "start": 3977.348,
+            "end": 3980.058,
+            "text": "- What'd you get? - My parents gave me this."
+          }
+        ]
+      }
     }
   ]
 }
