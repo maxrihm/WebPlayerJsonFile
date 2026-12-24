@@ -261894,6 +261894,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "0ba8876d-a132-4e0f-b53e-8cdd77ce319a",
+      "createdAt": "2026-12-24T01:41:21.445764Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "making",
+        "startOffset": 31,
+        "endOffset": 37,
+        "cueIndex": 1454,
+        "cueStart": 5610.563,
+        "cueEnd": 5614.816,
+        "cueText": "Either I mistake your shape or making quite,"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 5613.86,
+        "bottomCueIndex": 1454,
+        "topCueIndex": -1
+      },
+      "selectedText": "making",
+      "context": {
+        "bottom": [
+          {
+            "index": 1444,
+            "start": 5543.496,
+            "end": 5545.997,
+            "text": "You know what would happen if Chet found out?"
+          },
+          {
+            "index": 1445,
+            "start": 5546.165,
+            "end": 5547.791,
+            "text": "He won't know anything."
+          },
+          {
+            "index": 1446,
+            "start": 5547.959,
+            "end": 5550.961,
+            "text": "We'll sit in the back and sneak away as soon as it's over."
+          },
+          {
+            "index": 1447,
+            "start": 5551.128,
+            "end": 5554.798,
+            "text": "And I suppose you would promise that this would be the end of it."
+          },
+          {
+            "index": 1448,
+            "start": 5554.966,
+            "end": 5556.216,
+            "text": "Dead Poets' honor."
+          },
+          {
+            "index": 1449,
+            "start": 5556.759,
+            "end": 5557.968,
+            "text": "What is that?"
+          },
+          {
+            "index": 1450,
+            "start": 5560.388,
+            "end": 5561.513,
+            "text": "My word."
+          },
+          {
+            "index": 1451,
+            "start": 5574.068,
+            "end": 5577.028,
+            "text": "You are so infuriating."
+          },
+          {
+            "index": 1452,
+            "start": 5599.093,
+            "end": 5600.844,
+            "text": "- Hey, there he is. - Hey, hey, hey."
+          },
+          {
+            "index": 1453,
+            "start": 5601.637,
+            "end": 5603.471,
+            "text": "KEATING: Shh. Boys."
+          },
+          {
+            "index": 1454,
+            "start": 5610.563,
+            "end": 5614.816,
+            "text": "Either I mistake your shape or making quite,"
+          },
+          {
+            "index": 1455,
+            "start": 5614.984,
+            "end": 5619.07,
+            "text": "Or else you are that shrewd and knavish sprite"
+          },
+          {
+            "index": 1456,
+            "start": 5619.238,
+            "end": 5620.488,
+            "text": "Called Robin Goodfellow."
+          },
+          {
+            "index": 1457,
+            "start": 5620.656,
+            "end": 5624.451,
+            "text": "Thou speak'st aright; I am that merry wanderer of the night."
+          },
+          {
+            "index": 1458,
+            "start": 5624.619,
+            "end": 5627.37,
+            "text": "I jest to Oberon and make him smile"
+          },
+          {
+            "index": 1459,
+            "start": 5627.538,
+            "end": 5631.207,
+            "text": "When I a fat and bean-fed horse, pbbt, beguile,"
+          },
+          {
+            "index": 1460,
+            "start": 5631.417,
+            "end": 5634.377,
+            "text": "Neighing in likeness of a filly foal."
+          },
+          {
+            "index": 1461,
+            "start": 5634.587,
+            "end": 5639.883,
+            "text": "Sometime lurk I in a gossip's bowl, In very likeness of a roasted crab,"
+          },
+          {
+            "index": 1462,
+            "start": 5640.051,
+            "end": 5642.844,
+            "text": "And when she drink, against her lips I bob"
+          },
+          {
+            "index": 1463,
+            "start": 5643.012,
+            "end": 5645.597,
+            "text": "And on her wither'd dewlap pour the ale."
+          },
+          {
+            "index": 1464,
+            "start": 5645.806,
+            "end": 5647.766,
+            "text": "He's good. He's really good."
+          }
+        ]
+      }
     }
   ]
 }
