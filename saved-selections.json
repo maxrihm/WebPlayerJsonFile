@@ -240462,6 +240462,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "0b4ad284-77e8-4166-9687-2da8e5cc5631",
+      "createdAt": "2026-12-24T00:02:03.633302Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Duh",
+        "startOffset": 29,
+        "endOffset": 32,
+        "cueIndex": 912,
+        "cueStart": 3573.111,
+        "cueEnd": 3575.696,
+        "cueText": "MEEKS: What is that, Neil? - Duh. It's a lamp, Meeks."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3575.3,
+        "bottomCueIndex": 912,
+        "topCueIndex": -1
+      },
+      "selectedText": "Duh",
+      "context": {
+        "bottom": [
+          {
+            "index": 902,
+            "start": 3547.252,
+            "end": 3550.17,
+            "text": "CHARLIE: Really? Mine's got 30. PITTS: Your parents collect pipes?"
+          },
+          {
+            "index": 903,
+            "start": 3550.338,
+            "end": 3552.172,
+            "text": "Oh, that's really interesting."
+          },
+          {
+            "index": 904,
+            "start": 3552.674,
+            "end": 3555.342,
+            "text": "Come on, Knox. Join in."
+          },
+          {
+            "index": 905,
+            "start": 3555.51,
+            "end": 3557.344,
+            "text": "We're from the government. We're here to help."
+          },
+          {
+            "index": 906,
+            "start": 3557.512,
+            "end": 3559.763,
+            "text": "- What's wrong? - It's Chris."
+          },
+          {
+            "index": 907,
+            "start": 3559.931,
+            "end": 3563.642,
+            "text": "- Here's a picture of Chris for you. - Put that in your pipe and smoke it."
+          },
+          {
+            "index": 908,
+            "start": 3563.81,
+            "end": 3565.602,
+            "text": "- That's not funny. CHARLIE: Knock it off."
+          },
+          {
+            "index": 909,
+            "start": 3565.77,
+            "end": 3567.354,
+            "text": "- Smoke your pipes. - Okay."
+          },
+          {
+            "index": 910,
+            "start": 3567.522,
+            "end": 3568.897,
+            "text": "MEEKS: Neil."
+          },
+          {
+            "index": 911,
+            "start": 3569.065,
+            "end": 3572.234,
+            "text": "Friends, scholars, Welton men."
+          },
+          {
+            "index": 912,
+            "start": 3573.111,
+            "end": 3575.696,
+            "text": "MEEKS: What is that, Neil? - Duh. It's a lamp, Meeks."
+          },
+          {
+            "index": 913,
+            "start": 3575.863,
+            "end": 3578.949,
+            "text": "No, this is the god of the cave."
+          },
+          {
+            "index": 914,
+            "start": 3579.117,
+            "end": 3580.2,
+            "text": "MEEKS: The god of the cave?"
+          },
+          {
+            "index": 915,
+            "start": 3580.368,
+            "end": 3581.868,
+            "text": "[SAXOPHONE PLAYING LOW NOTE]"
+          },
+          {
+            "index": 916,
+            "start": 3583.663,
+            "end": 3584.83,
+            "text": "Charlie, what are you doing?"
+          },
+          {
+            "index": 917,
+            "start": 3584.998,
+            "end": 3586.623,
+            "text": "What do you say we start this meeting?"
+          },
+          {
+            "index": 918,
+            "start": 3586.791,
+            "end": 3588.208,
+            "text": "Yeah, just... I need a light."
+          },
+          {
+            "index": 919,
+            "start": 3588.376,
+            "end": 3590.794,
+            "text": "- Who's got a light? - Did you bring the earplugs?"
+          },
+          {
+            "index": 920,
+            "start": 3591.921,
+            "end": 3595.799,
+            "text": "Gentlemen, \"Poetrusic,\" by Charles Dalton."
+          },
+          {
+            "index": 921,
+            "start": 3595.967,
+            "end": 3597.759,
+            "text": "- Oh, boy. - He's gonna play."
+          },
+          {
+            "index": 922,
+            "start": 3598.011,
+            "end": 3599.803,
+            "text": "[SAXOPHONE PLAYING]"
+          }
+        ]
+      }
     }
   ]
 }
