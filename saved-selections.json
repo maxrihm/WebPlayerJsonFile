@@ -241982,6 +241982,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "12e7a7f3-04b4-45b5-b99c-788ff9f8c647",
+      "createdAt": "2026-12-24T00:10:03.917822Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "at stake",
+        "startOffset": 10,
+        "endOffset": 18,
+        "cueIndex": 986,
+        "cueStart": 3819.19,
+        "cueEnd": 3823.026,
+        "cueText": "No grades at stake, gentlemen. Just take a stroll."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3820.419,
+        "bottomCueIndex": 986,
+        "topCueIndex": -1
+      },
+      "selectedText": "at stake",
+      "context": {
+        "bottom": [
+          {
+            "index": 976,
+            "start": 3780.61,
+            "end": 3784.321,
+            "text": "- That's not the point at all. - What is the point?"
+          },
+          {
+            "index": 977,
+            "start": 3785.531,
+            "end": 3789.242,
+            "text": "The point, Charlie,"
+          },
+          {
+            "index": 978,
+            "start": 3790.495,
+            "end": 3792.412,
+            "text": "is, uh..."
+          },
+          {
+            "index": 979,
+            "start": 3793.498,
+            "end": 3796.833,
+            "text": "- Yeah? ... that she was thinking about me."
+          },
+          {
+            "index": 980,
+            "start": 3797.71,
+            "end": 3802.464,
+            "text": "I've only met her once, and already, she's thinking about me."
+          },
+          {
+            "index": 981,
+            "start": 3802.632,
+            "end": 3805.3,
+            "text": "Damn it. It's gonna happen, guys."
+          },
+          {
+            "index": 982,
+            "start": 3805.468,
+            "end": 3807.427,
+            "text": "I feel it."
+          },
+          {
+            "index": 983,
+            "start": 3808.095,
+            "end": 3812.265,
+            "text": "She is going to be mine."
+          },
+          {
+            "index": 984,
+            "start": 3812.558,
+            "end": 3814.017,
+            "text": "[KNOX HUMMING]"
+          },
+          {
+            "index": 985,
+            "start": 3814.185,
+            "end": 3817.062,
+            "text": "Carpe. Carpe."
+          },
+          {
+            "index": 986,
+            "start": 3819.19,
+            "end": 3823.026,
+            "text": "No grades at stake, gentlemen. Just take a stroll."
+          },
+          {
+            "index": 987,
+            "start": 3829.534,
+            "end": 3831.409,
+            "text": "There it is."
+          },
+          {
+            "index": 988,
+            "start": 3831.577,
+            "end": 3833.662,
+            "text": "[BOYS CLAPPING]"
+          },
+          {
+            "index": 989,
+            "start": 3840.67,
+            "end": 3842.337,
+            "text": "KEATING [SINGING]: I don't know, but I've been told"
+          },
+          {
+            "index": 990,
+            "start": 3842.505,
+            "end": 3844.256,
+            "text": "BOYS: I don't know, but I've been told"
+          },
+          {
+            "index": 991,
+            "start": 3844.423,
+            "end": 3846.174,
+            "text": "KEATING: Doing poetry is old"
+          },
+          {
+            "index": 992,
+            "start": 3846.342,
+            "end": 3847.634,
+            "text": "BOYS: Doing poetry is old"
+          },
+          {
+            "index": 993,
+            "start": 3847.802,
+            "end": 3854.766,
+            "text": "Left, left, left, right, left."
+          },
+          {
+            "index": 994,
+            "start": 3854.934,
+            "end": 3856.434,
+            "text": "Left, halt."
+          },
+          {
+            "index": 995,
+            "start": 3857.228,
+            "end": 3859.145,
+            "text": "Thank you, gentlemen."
+          },
+          {
+            "index": 996,
+            "start": 3860.273,
+            "end": 3864.067,
+            "text": "If you noticed, everyone started off with their own stride, their own pace."
+          }
+        ]
+      }
     }
   ]
 }
