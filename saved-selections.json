@@ -246238,6 +246238,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "677bc074-f925-4eda-9eb4-74d8c624f2d7",
+      "createdAt": "2026-12-24T00:21:53.364132Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "In keeping with",
+        "startOffset": 0,
+        "endOffset": 15,
+        "cueIndex": 1076,
+        "cueStart": 4115.069,
+        "cueEnd": 4118.863,
+        "cueText": "In keeping with the spirit of passionate experimentation of the Dead Poets,"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4117.984,
+        "bottomCueIndex": 1076,
+        "topCueIndex": -1
+      },
+      "selectedText": "In keeping with",
+      "context": {
+        "bottom": [
+          {
+            "index": 1066,
+            "start": 4093.923,
+            "end": 4095.924,
+            "text": "- Hello. - Hi, guys."
+          },
+          {
+            "index": 1067,
+            "start": 4096.092,
+            "end": 4099.01,
+            "text": "Meet, uh, Gloria and..."
+          },
+          {
+            "index": 1068,
+            "start": 4099.178,
+            "end": 4100.762,
+            "text": "- Tina. - Tina."
+          },
+          {
+            "index": 1069,
+            "start": 4100.971,
+            "end": 4103.848,
+            "text": "This is the pledge class of the Dead Poets Society."
+          },
+          {
+            "index": 1070,
+            "start": 4104.016,
+            "end": 4105.391,
+            "text": "- Hello. - Hey, how do you do?"
+          },
+          {
+            "index": 1071,
+            "start": 4105.559,
+            "end": 4106.81,
+            "text": "- Hello. - Hi."
+          },
+          {
+            "index": 1072,
+            "start": 4107.019,
+            "end": 4108.728,
+            "text": "CHARLIE: Guys, move, move."
+          },
+          {
+            "index": 1073,
+            "start": 4108.896,
+            "end": 4111.689,
+            "text": "Come on, folks, it's Friday night. Let's get on with the meeting."
+          },
+          {
+            "index": 1074,
+            "start": 4111.857,
+            "end": 4112.899,
+            "text": "MEEKS: Excuse me."
+          },
+          {
+            "index": 1075,
+            "start": 4113.067,
+            "end": 4114.901,
+            "text": "CHARLIE: Guys, I have an announcement to make."
+          },
+          {
+            "index": 1076,
+            "start": 4115.069,
+            "end": 4118.863,
+            "text": "In keeping with the spirit of passionate experimentation of the Dead Poets,"
+          },
+          {
+            "index": 1077,
+            "start": 4119.031,
+            "end": 4121.157,
+            "text": "I'm giving up the name Charles Dalton."
+          },
+          {
+            "index": 1078,
+            "start": 4121.325,
+            "end": 4123.868,
+            "text": "From now on, call me Nuwanda."
+          },
+          {
+            "index": 1079,
+            "start": 4124.078,
+            "end": 4126.454,
+            "text": "- Nuwanda? - Nuwanda?"
+          },
+          {
+            "index": 1080,
+            "start": 4126.622,
+            "end": 4128.456,
+            "text": "[BOYS SNICKERING]"
+          },
+          {
+            "index": 1081,
+            "start": 4128.624,
+            "end": 4130.5,
+            "text": "PITTS: Okay."
+          },
+          {
+            "index": 1082,
+            "start": 4130.668,
+            "end": 4132.752,
+            "text": "[BOYS WHOOPING AND CHATTERING]"
+          },
+          {
+            "index": 1083,
+            "start": 4138.884,
+            "end": 4142.095,
+            "text": "Hello? Hello, Chris?"
+          },
+          {
+            "index": 1084,
+            "start": 4142.304,
+            "end": 4144.389,
+            "text": "[PEOPLE CHATTERING AND LAUGHING]"
+          },
+          {
+            "index": 1085,
+            "start": 4148.06,
+            "end": 4149.185,
+            "text": "CHRIS: Knox. KNOX: Hi."
+          },
+          {
+            "index": 1086,
+            "start": 4149.353,
+            "end": 4151.271,
+            "text": "You made it, great."
+          }
+        ]
+      }
     }
   ]
 }
