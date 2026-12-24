@@ -242742,6 +242742,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "d3c489e2-a3ea-4691-80de-0591ad1a6089",
+      "createdAt": "2026-12-24T00:12:30.302710Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "ridicule",
+        "startOffset": 47,
+        "endOffset": 55,
+        "cueIndex": 1003,
+        "cueStart": 3880.084,
+        "cueEnd": 3882.627,
+        "cueText": "All right, now, I didn't bring them up here to ridicule them."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3882.599,
+        "bottomCueIndex": 1003,
+        "topCueIndex": -1
+      },
+      "selectedText": "ridicule",
+      "context": {
+        "bottom": [
+          {
+            "index": 993,
+            "start": 3847.802,
+            "end": 3854.766,
+            "text": "Left, left, left, right, left."
+          },
+          {
+            "index": 994,
+            "start": 3854.934,
+            "end": 3856.434,
+            "text": "Left, halt."
+          },
+          {
+            "index": 995,
+            "start": 3857.228,
+            "end": 3859.145,
+            "text": "Thank you, gentlemen."
+          },
+          {
+            "index": 996,
+            "start": 3860.273,
+            "end": 3864.067,
+            "text": "If you noticed, everyone started off with their own stride, their own pace."
+          },
+          {
+            "index": 997,
+            "start": 3864.235,
+            "end": 3866.528,
+            "text": "Mr. Pitts, taking his time."
+          },
+          {
+            "index": 998,
+            "start": 3866.696,
+            "end": 3868.488,
+            "text": "He knew he'll get there one day."
+          },
+          {
+            "index": 999,
+            "start": 3868.656,
+            "end": 3870.282,
+            "text": "Mr. Cameron, you could see him thinking,"
+          },
+          {
+            "index": 1000,
+            "start": 3870.449,
+            "end": 3874.035,
+            "text": "\"Is this right? It might be right. I know that... Maybe not. I don't know. \""
+          },
+          {
+            "index": 1001,
+            "start": 3874.203,
+            "end": 3877.622,
+            "text": "Mr. Overstreet's, driven by deeper force."
+          },
+          {
+            "index": 1002,
+            "start": 3877.79,
+            "end": 3879.916,
+            "text": "Yes, we know that."
+          },
+          {
+            "index": 1003,
+            "start": 3880.084,
+            "end": 3882.627,
+            "text": "All right, now, I didn't bring them up here to ridicule them."
+          },
+          {
+            "index": 1004,
+            "start": 3882.795,
+            "end": 3885.297,
+            "text": "I brought them up here to illustrate the point of conformity."
+          },
+          {
+            "index": 1005,
+            "start": 3885.464,
+            "end": 3888.925,
+            "text": "The difficulty in maintaining your own beliefs in the face of others."
+          },
+          {
+            "index": 1006,
+            "start": 3889.093,
+            "end": 3891.219,
+            "text": "Now, those of you, I see the look in your eyes like,"
+          },
+          {
+            "index": 1007,
+            "start": 3891.387,
+            "end": 3893.471,
+            "text": "\"I would have walked differently. \""
+          },
+          {
+            "index": 1008,
+            "start": 3893.639,
+            "end": 3896.308,
+            "text": "Well, ask yourselves why you were clapping."
+          },
+          {
+            "index": 1009,
+            "start": 3897.393,
+            "end": 3899.603,
+            "text": "Now, we all have a great need for acceptance."
+          },
+          {
+            "index": 1010,
+            "start": 3899.77,
+            "end": 3902.564,
+            "text": "But you must trust that your beliefs are unique, your own."
+          },
+          {
+            "index": 1011,
+            "start": 3902.732,
+            "end": 3905.15,
+            "text": "Even though others may think them odd or unpopular."
+          },
+          {
+            "index": 1012,
+            "start": 3905.318,
+            "end": 3908.737,
+            "text": "Even though the herd may go, \"That's baa-d. \""
+          },
+          {
+            "index": 1013,
+            "start": 3909.906,
+            "end": 3913.742,
+            "text": "Robert Frost said, \"Two roads diverged in a wood, and I,"
+          }
+        ]
+      }
     }
   ]
 }
