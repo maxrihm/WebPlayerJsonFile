@@ -257334,6 +257334,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "f4ddeedc-2228-4b83-8aa6-4040245cd668",
+      "createdAt": "2026-12-24T01:22:29.833697Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "dutiful",
+        "startOffset": 31,
+        "endOffset": 38,
+        "cueIndex": 1334,
+        "cueStart": 5146.558,
+        "cueEnd": 5148.475,
+        "cueText": "You're playing the part of the dutiful son."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 5148.155,
+        "bottomCueIndex": 1334,
+        "topCueIndex": -1
+      },
+      "selectedText": "dutiful",
+      "context": {
+        "bottom": [
+          {
+            "index": 1324,
+            "start": 5116.152,
+            "end": 5120.114,
+            "text": "Acting's everything to me. I..."
+          },
+          {
+            "index": 1325,
+            "start": 5120.907,
+            "end": 5122.574,
+            "text": "But he doesn't know, he..."
+          },
+          {
+            "index": 1326,
+            "start": 5122.742,
+            "end": 5125.661,
+            "text": "I can see his point. We're not a rich family like Charlie's."
+          },
+          {
+            "index": 1327,
+            "start": 5125.829,
+            "end": 5126.912,
+            "text": "And we..."
+          },
+          {
+            "index": 1328,
+            "start": 5127.997,
+            "end": 5130.124,
+            "text": "But he's planning the rest of my life for me,"
+          },
+          {
+            "index": 1329,
+            "start": 5130.291,
+            "end": 5132.584,
+            "text": "and he's never asked me what I want."
+          },
+          {
+            "index": 1330,
+            "start": 5133.294,
+            "end": 5135.546,
+            "text": "Have you ever told your father what you just told me?"
+          },
+          {
+            "index": 1331,
+            "start": 5135.755,
+            "end": 5138.257,
+            "text": "About your passion for acting. You ever show him that?"
+          },
+          {
+            "index": 1332,
+            "start": 5138.424,
+            "end": 5140.843,
+            "text": "- I can't. - Why not?"
+          },
+          {
+            "index": 1333,
+            "start": 5141.761,
+            "end": 5146.39,
+            "text": "- I can't talk to him this way. - Then you're acting for him too."
+          },
+          {
+            "index": 1334,
+            "start": 5146.558,
+            "end": 5148.475,
+            "text": "You're playing the part of the dutiful son."
+          },
+          {
+            "index": 1335,
+            "start": 5149.811,
+            "end": 5152.229,
+            "text": "I know this sounds impossible, but you have to talk to him."
+          },
+          {
+            "index": 1336,
+            "start": 5152.397,
+            "end": 5154.356,
+            "text": "Show him who you are, what your heart is."
+          },
+          {
+            "index": 1337,
+            "start": 5154.566,
+            "end": 5156.859,
+            "text": "I know what he'll say."
+          },
+          {
+            "index": 1338,
+            "start": 5157.193,
+            "end": 5160.237,
+            "text": "He'll tell me that acting's a whim and I should forget it."
+          },
+          {
+            "index": 1339,
+            "start": 5160.864,
+            "end": 5162.698,
+            "text": "That they're counting on me."
+          },
+          {
+            "index": 1340,
+            "start": 5162.866,
+            "end": 5165.617,
+            "text": "He'll just tell me to put it out of my mind for my own good."
+          },
+          {
+            "index": 1341,
+            "start": 5165.785,
+            "end": 5169.454,
+            "text": "You are not an indentured servant. If it's not a whim for you,"
+          },
+          {
+            "index": 1342,
+            "start": 5169.622,
+            "end": 5172.207,
+            "text": "you prove it to him by your conviction and your passion."
+          },
+          {
+            "index": 1343,
+            "start": 5172.375,
+            "end": 5174.793,
+            "text": "You show him that, and if he still doesn't believe you,"
+          },
+          {
+            "index": 1344,
+            "start": 5174.961,
+            "end": 5177.921,
+            "text": "well, by then, you'll be out of school and you can do anything you want."
+          }
+        ]
+      }
     }
   ]
 }
