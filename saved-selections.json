@@ -246086,6 +246086,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "1a4081ff-ab84-4c9e-9c7b-75db6e6e03b9",
+      "createdAt": "2026-12-24T00:21:09.377216Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "get on",
+        "startOffset": 41,
+        "endOffset": 47,
+        "cueIndex": 1073,
+        "cueStart": 4108.896,
+        "cueEnd": 4111.689,
+        "cueText": "Come on, folks, it's Friday night. Let's get on with the meeting."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4112.205,
+        "bottomCueIndex": 1073,
+        "topCueIndex": -1
+      },
+      "selectedText": "get on",
+      "context": {
+        "bottom": [
+          {
+            "index": 1063,
+            "start": 4088.834,
+            "end": 4090.21,
+            "text": "GLORIA: Uh-oh."
+          },
+          {
+            "index": 1064,
+            "start": 4091.087,
+            "end": 4092.128,
+            "text": "Hi."
+          },
+          {
+            "index": 1065,
+            "start": 4092.588,
+            "end": 4093.713,
+            "text": "- Unh. MEEKS: Hello."
+          },
+          {
+            "index": 1066,
+            "start": 4093.923,
+            "end": 4095.924,
+            "text": "- Hello. - Hi, guys."
+          },
+          {
+            "index": 1067,
+            "start": 4096.092,
+            "end": 4099.01,
+            "text": "Meet, uh, Gloria and..."
+          },
+          {
+            "index": 1068,
+            "start": 4099.178,
+            "end": 4100.762,
+            "text": "- Tina. - Tina."
+          },
+          {
+            "index": 1069,
+            "start": 4100.971,
+            "end": 4103.848,
+            "text": "This is the pledge class of the Dead Poets Society."
+          },
+          {
+            "index": 1070,
+            "start": 4104.016,
+            "end": 4105.391,
+            "text": "- Hello. - Hey, how do you do?"
+          },
+          {
+            "index": 1071,
+            "start": 4105.559,
+            "end": 4106.81,
+            "text": "- Hello. - Hi."
+          },
+          {
+            "index": 1072,
+            "start": 4107.019,
+            "end": 4108.728,
+            "text": "CHARLIE: Guys, move, move."
+          },
+          {
+            "index": 1073,
+            "start": 4108.896,
+            "end": 4111.689,
+            "text": "Come on, folks, it's Friday night. Let's get on with the meeting."
+          },
+          {
+            "index": 1074,
+            "start": 4111.857,
+            "end": 4112.899,
+            "text": "MEEKS: Excuse me."
+          },
+          {
+            "index": 1075,
+            "start": 4113.067,
+            "end": 4114.901,
+            "text": "CHARLIE: Guys, I have an announcement to make."
+          },
+          {
+            "index": 1076,
+            "start": 4115.069,
+            "end": 4118.863,
+            "text": "In keeping with the spirit of passionate experimentation of the Dead Poets,"
+          },
+          {
+            "index": 1077,
+            "start": 4119.031,
+            "end": 4121.157,
+            "text": "I'm giving up the name Charles Dalton."
+          },
+          {
+            "index": 1078,
+            "start": 4121.325,
+            "end": 4123.868,
+            "text": "From now on, call me Nuwanda."
+          },
+          {
+            "index": 1079,
+            "start": 4124.078,
+            "end": 4126.454,
+            "text": "- Nuwanda? - Nuwanda?"
+          },
+          {
+            "index": 1080,
+            "start": 4126.622,
+            "end": 4128.456,
+            "text": "[BOYS SNICKERING]"
+          },
+          {
+            "index": 1081,
+            "start": 4128.624,
+            "end": 4130.5,
+            "text": "PITTS: Okay."
+          },
+          {
+            "index": 1082,
+            "start": 4130.668,
+            "end": 4132.752,
+            "text": "[BOYS WHOOPING AND CHATTERING]"
+          },
+          {
+            "index": 1083,
+            "start": 4138.884,
+            "end": 4142.095,
+            "text": "Hello? Hello, Chris?"
+          }
+        ]
+      }
     }
   ]
 }
