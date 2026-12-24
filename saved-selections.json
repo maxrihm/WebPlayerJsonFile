@@ -241070,6 +241070,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "10e024fa-c9d1-4d9b-8e04-dc72c59571b7",
+      "createdAt": "2026-12-24T00:04:59.951043Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "take the clarinet",
+        "startOffset": 19,
+        "endOffset": 36,
+        "cueIndex": 932,
+        "cueStart": 3652.857,
+        "cueEnd": 3655.776,
+        "cueText": "My parents made me take the clarinet for years."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3654.662,
+        "bottomCueIndex": 932,
+        "topCueIndex": -1
+      },
+      "selectedText": "take the clarinet",
+      "context": {
+        "bottom": [
+          {
+            "index": 922,
+            "start": 3598.011,
+            "end": 3599.803,
+            "text": "[SAXOPHONE PLAYING]"
+          },
+          {
+            "index": 923,
+            "start": 3599.971,
+            "end": 3601.513,
+            "text": "Oh, no."
+          },
+          {
+            "index": 924,
+            "start": 3601.681,
+            "end": 3604.308,
+            "text": "CHARLIE: Laughing, crying, tumbling, mumbling."
+          },
+          {
+            "index": 925,
+            "start": 3604.475,
+            "end": 3607.311,
+            "text": "Gotta do more. Gotta be more."
+          },
+          {
+            "index": 926,
+            "start": 3608.73,
+            "end": 3610.188,
+            "text": "[GRUNTS]"
+          },
+          {
+            "index": 927,
+            "start": 3611.816,
+            "end": 3615.36,
+            "text": "Chaos screaming, chaos dreaming Gotta do more, gotta be more."
+          },
+          {
+            "index": 928,
+            "start": 3616.404,
+            "end": 3618.488,
+            "text": "[PLAYING]"
+          },
+          {
+            "index": 929,
+            "start": 3648.311,
+            "end": 3649.353,
+            "text": "Wow."
+          },
+          {
+            "index": 930,
+            "start": 3649.52,
+            "end": 3650.896,
+            "text": "- That was nice. - That was great."
+          },
+          {
+            "index": 931,
+            "start": 3651.064,
+            "end": 3652.689,
+            "text": "Where did you learn to play like that?"
+          },
+          {
+            "index": 932,
+            "start": 3652.857,
+            "end": 3655.776,
+            "text": "My parents made me take the clarinet for years."
+          },
+          {
+            "index": 933,
+            "start": 3655.943,
+            "end": 3658.028,
+            "text": "- I love the clarinet. - I hated it."
+          },
+          {
+            "index": 934,
+            "start": 3658.321,
+            "end": 3659.738,
+            "text": "[LAUGHING]"
+          },
+          {
+            "index": 935,
+            "start": 3659.906,
+            "end": 3661.281,
+            "text": "The saxophone."
+          },
+          {
+            "index": 936,
+            "start": 3661.449,
+            "end": 3665.202,
+            "text": "The saxophone is more sonorous."
+          },
+          {
+            "index": 937,
+            "start": 3665.411,
+            "end": 3666.662,
+            "text": "Ooh."
+          },
+          {
+            "index": 938,
+            "start": 3666.829,
+            "end": 3668.622,
+            "text": "- Vocabulary. - Look at him."
+          },
+          {
+            "index": 939,
+            "start": 3668.79,
+            "end": 3672.918,
+            "text": "I can't take it anymore. If I don't have Chris, I'm gonna kill myself."
+          },
+          {
+            "index": 940,
+            "start": 3673.086,
+            "end": 3674.878,
+            "text": "CHARLIE: Knoxious, you've gotta calm down."
+          },
+          {
+            "index": 941,
+            "start": 3675.046,
+            "end": 3676.963,
+            "text": "No, Charlie."
+          },
+          {
+            "index": 942,
+            "start": 3677.298,
+            "end": 3681.301,
+            "text": "That's just my problem. I've been calm all my life."
+          }
+        ]
+      }
     }
   ]
 }
