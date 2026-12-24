@@ -251406,6 +251406,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "332c48d7-3830-4791-af8d-7932295d5cf3",
+      "createdAt": "2026-12-24T01:02:56.579844Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "I'm to",
+        "startOffset": 0,
+        "endOffset": 6,
+        "cueIndex": 1216,
+        "cueStart": 4698.527,
+        "cueEnd": 4701.529,
+        "cueText": "I'm to turn everybody in, apologize to the school,"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4703.018,
+        "bottomCueIndex": 1216,
+        "topCueIndex": -1
+      },
+      "selectedText": "I'm to",
+      "context": {
+        "bottom": [
+          {
+            "index": 1206,
+            "start": 4638.759,
+            "end": 4640.217,
+            "text": "[THUD]"
+          },
+          {
+            "index": 1207,
+            "start": 4640.677,
+            "end": 4642.345,
+            "text": "One."
+          },
+          {
+            "index": 1208,
+            "start": 4644.348,
+            "end": 4645.89,
+            "text": "Two."
+          },
+          {
+            "index": 1209,
+            "start": 4651.938,
+            "end": 4653.648,
+            "text": "Three."
+          },
+          {
+            "index": 1210,
+            "start": 4654.858,
+            "end": 4656.233,
+            "text": "Four."
+          },
+          {
+            "index": 1211,
+            "start": 4657.944,
+            "end": 4658.986,
+            "text": "Five."
+          },
+          {
+            "index": 1212,
+            "start": 4659.154,
+            "end": 4661.489,
+            "text": "What is this Dead Poets Society? I want names."
+          },
+          {
+            "index": 1213,
+            "start": 4662.699,
+            "end": 4664.784,
+            "text": "[WHISPERING]"
+          },
+          {
+            "index": 1214,
+            "start": 4691.353,
+            "end": 4692.978,
+            "text": "NEIL: You kicked out? CHARLIE: No."
+          },
+          {
+            "index": 1215,
+            "start": 4693.146,
+            "end": 4695.147,
+            "text": "NEIL: So, what happened?"
+          },
+          {
+            "index": 1216,
+            "start": 4698.527,
+            "end": 4701.529,
+            "text": "I'm to turn everybody in, apologize to the school,"
+          },
+          {
+            "index": 1217,
+            "start": 4701.697,
+            "end": 4703.739,
+            "text": "and all will be forgiven."
+          },
+          {
+            "index": 1218,
+            "start": 4703.907,
+            "end": 4705.95,
+            "text": "NEIL: So, what are you gonna do?"
+          },
+          {
+            "index": 1219,
+            "start": 4706.159,
+            "end": 4709.412,
+            "text": "- Charlie. - Damn it, Neil."
+          },
+          {
+            "index": 1220,
+            "start": 4709.579,
+            "end": 4712.081,
+            "text": "The name is Nuwanda."
+          },
+          {
+            "index": 1221,
+            "start": 4715.669,
+            "end": 4717.753,
+            "text": "[CHUCKLING]"
+          },
+          {
+            "index": 1222,
+            "start": 4718.088,
+            "end": 4719.672,
+            "text": "NOLAN: Excuse me."
+          },
+          {
+            "index": 1223,
+            "start": 4719.84,
+            "end": 4723.05,
+            "text": "- May we have a word, Mr. Keating? - Certainly."
+          },
+          {
+            "index": 1224,
+            "start": 4729.599,
+            "end": 4733.06,
+            "text": "This was my first classroom, John. Did you know that?"
+          },
+          {
+            "index": 1225,
+            "start": 4734.146,
+            "end": 4737.982,
+            "text": "- My first desk. - I didn't know you taught, Mr. Nolan."
+          },
+          {
+            "index": 1226,
+            "start": 4738.15,
+            "end": 4739.984,
+            "text": "English."
+          }
+        ]
+      }
     }
   ]
 }
