@@ -240766,6 +240766,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "d8336ef4-ec3d-4239-b80a-f6b01509a867",
+      "createdAt": "2026-12-24T00:03:14.106636Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "tumbling",
+        "startOffset": 27,
+        "endOffset": 35,
+        "cueIndex": 924,
+        "cueStart": 3601.681,
+        "cueEnd": 3604.308,
+        "cueText": "CHARLIE: Laughing, crying, tumbling, mumbling."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3603.904,
+        "bottomCueIndex": 924,
+        "topCueIndex": -1
+      },
+      "selectedText": "tumbling",
+      "context": {
+        "bottom": [
+          {
+            "index": 914,
+            "start": 3579.117,
+            "end": 3580.2,
+            "text": "MEEKS: The god of the cave?"
+          },
+          {
+            "index": 915,
+            "start": 3580.368,
+            "end": 3581.868,
+            "text": "[SAXOPHONE PLAYING LOW NOTE]"
+          },
+          {
+            "index": 916,
+            "start": 3583.663,
+            "end": 3584.83,
+            "text": "Charlie, what are you doing?"
+          },
+          {
+            "index": 917,
+            "start": 3584.998,
+            "end": 3586.623,
+            "text": "What do you say we start this meeting?"
+          },
+          {
+            "index": 918,
+            "start": 3586.791,
+            "end": 3588.208,
+            "text": "Yeah, just... I need a light."
+          },
+          {
+            "index": 919,
+            "start": 3588.376,
+            "end": 3590.794,
+            "text": "- Who's got a light? - Did you bring the earplugs?"
+          },
+          {
+            "index": 920,
+            "start": 3591.921,
+            "end": 3595.799,
+            "text": "Gentlemen, \"Poetrusic,\" by Charles Dalton."
+          },
+          {
+            "index": 921,
+            "start": 3595.967,
+            "end": 3597.759,
+            "text": "- Oh, boy. - He's gonna play."
+          },
+          {
+            "index": 922,
+            "start": 3598.011,
+            "end": 3599.803,
+            "text": "[SAXOPHONE PLAYING]"
+          },
+          {
+            "index": 923,
+            "start": 3599.971,
+            "end": 3601.513,
+            "text": "Oh, no."
+          },
+          {
+            "index": 924,
+            "start": 3601.681,
+            "end": 3604.308,
+            "text": "CHARLIE: Laughing, crying, tumbling, mumbling."
+          },
+          {
+            "index": 925,
+            "start": 3604.475,
+            "end": 3607.311,
+            "text": "Gotta do more. Gotta be more."
+          },
+          {
+            "index": 926,
+            "start": 3608.73,
+            "end": 3610.188,
+            "text": "[GRUNTS]"
+          },
+          {
+            "index": 927,
+            "start": 3611.816,
+            "end": 3615.36,
+            "text": "Chaos screaming, chaos dreaming Gotta do more, gotta be more."
+          },
+          {
+            "index": 928,
+            "start": 3616.404,
+            "end": 3618.488,
+            "text": "[PLAYING]"
+          },
+          {
+            "index": 929,
+            "start": 3648.311,
+            "end": 3649.353,
+            "text": "Wow."
+          },
+          {
+            "index": 930,
+            "start": 3649.52,
+            "end": 3650.896,
+            "text": "- That was nice. - That was great."
+          },
+          {
+            "index": 931,
+            "start": 3651.064,
+            "end": 3652.689,
+            "text": "Where did you learn to play like that?"
+          },
+          {
+            "index": 932,
+            "start": 3652.857,
+            "end": 3655.776,
+            "text": "My parents made me take the clarinet for years."
+          },
+          {
+            "index": 933,
+            "start": 3655.943,
+            "end": 3658.028,
+            "text": "- I love the clarinet. - I hated it."
+          },
+          {
+            "index": 934,
+            "start": 3658.321,
+            "end": 3659.738,
+            "text": "[LAUGHING]"
+          }
+        ]
+      }
     }
   ]
 }
