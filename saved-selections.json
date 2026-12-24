@@ -259158,6 +259158,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "4b7aed20-5526-4ee3-8112-7a4dc5be8026",
+      "createdAt": "2026-12-24T01:29:05.433690Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "didn't like it one bit",
+        "startOffset": 3,
+        "endOffset": 25,
+        "cueIndex": 1388,
+        "cueStart": 5361.898,
+        "cueEnd": 5363.732,
+        "cueText": "He didn't like it one bit,"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 5363.545,
+        "bottomCueIndex": 1388,
+        "topCueIndex": -1
+      },
+      "selectedText": "didn't like it one bit",
+      "context": {
+        "bottom": [
+          {
+            "index": 1378,
+            "start": 5324.444,
+            "end": 5326.987,
+            "text": "- Uhh. CHARLIE: Get out of here."
+          },
+          {
+            "index": 1379,
+            "start": 5327.155,
+            "end": 5329.573,
+            "text": "Cameron, you fool."
+          },
+          {
+            "index": 1380,
+            "start": 5329.741,
+            "end": 5332.451,
+            "text": "- Hey, how'd it go? Did you read it to her? - Yeah."
+          },
+          {
+            "index": 1381,
+            "start": 5332.618,
+            "end": 5334.161,
+            "text": "[LAUGHING]"
+          },
+          {
+            "index": 1382,
+            "start": 5334.329,
+            "end": 5337.372,
+            "text": "- What'd she say? - Nothing."
+          },
+          {
+            "index": 1383,
+            "start": 5337.54,
+            "end": 5339.541,
+            "text": "Nothing? What do you mean, nothing?"
+          },
+          {
+            "index": 1384,
+            "start": 5339.709,
+            "end": 5342.878,
+            "text": "Nothing. But I did it."
+          },
+          {
+            "index": 1385,
+            "start": 5343.046,
+            "end": 5346.548,
+            "text": "CHARLIE: What did she say? She had to say something."
+          },
+          {
+            "index": 1386,
+            "start": 5346.716,
+            "end": 5349.634,
+            "text": "PITTS: Come here, Knox. KNOX: Seize the day. Whoo-hoo-hoo."
+          },
+          {
+            "index": 1387,
+            "start": 5359.354,
+            "end": 5361.73,
+            "text": "- Did you talk to your father? - Uh, yeah."
+          },
+          {
+            "index": 1388,
+            "start": 5361.898,
+            "end": 5363.732,
+            "text": "He didn't like it one bit,"
+          },
+          {
+            "index": 1389,
+            "start": 5363.9,
+            "end": 5366.443,
+            "text": "but at least he's letting me stay in the play."
+          },
+          {
+            "index": 1390,
+            "start": 5366.611,
+            "end": 5369.696,
+            "text": "He won't be able make it. He's in Chicago."
+          },
+          {
+            "index": 1391,
+            "start": 5370.156,
+            "end": 5373.033,
+            "text": "But I think he's gonna let me stay with acting."
+          },
+          {
+            "index": 1392,
+            "start": 5373.993,
+            "end": 5377.371,
+            "text": "Really? You told him what you told me?"
+          },
+          {
+            "index": 1393,
+            "start": 5377.58,
+            "end": 5379.539,
+            "text": "Yeah."
+          },
+          {
+            "index": 1394,
+            "start": 5380.333,
+            "end": 5382.209,
+            "text": "He wasn't happy."
+          },
+          {
+            "index": 1395,
+            "start": 5382.377,
+            "end": 5386.463,
+            "text": "But he'll be gone at least four days."
+          },
+          {
+            "index": 1396,
+            "start": 5386.631,
+            "end": 5388.757,
+            "text": "I don't think he'll make the show,"
+          },
+          {
+            "index": 1397,
+            "start": 5391.26,
+            "end": 5393.845,
+            "text": "but I think he'll let me stay with it."
+          },
+          {
+            "index": 1398,
+            "start": 5394.013,
+            "end": 5395.347,
+            "text": "Keep up the school work."
+          }
+        ]
+      }
     }
   ]
 }
