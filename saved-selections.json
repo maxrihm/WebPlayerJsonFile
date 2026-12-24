@@ -245174,6 +245174,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "ae68f720-3359-42f7-aec9-cc7c2f28197b",
+      "createdAt": "2026-12-24T00:19:04.664451Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "unmanned",
+        "startOffset": 18,
+        "endOffset": 26,
+        "cueIndex": 1049,
+        "cueStart": 4053.632,
+        "cueEnd": 4057.552,
+        "cueText": "The world's first unmanned flying desk set."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4056.818,
+        "bottomCueIndex": 1049,
+        "topCueIndex": -1
+      },
+      "selectedText": "unmanned",
+      "context": {
+        "bottom": [
+          {
+            "index": 1039,
+            "start": 4019.473,
+            "end": 4022.684,
+            "text": "Or a car, if they could have a desk set as wonderful as this one?"
+          },
+          {
+            "index": 1040,
+            "start": 4022.852,
+            "end": 4026.813,
+            "text": "I mean, if I were ever going to buy a desk set twice,"
+          },
+          {
+            "index": 1041,
+            "start": 4026.981,
+            "end": 4030.692,
+            "text": "I would probably buy this one both times."
+          },
+          {
+            "index": 1042,
+            "start": 4030.86,
+            "end": 4032.277,
+            "text": "[LAUGHING]"
+          },
+          {
+            "index": 1043,
+            "start": 4032.445,
+            "end": 4036.239,
+            "text": "In fact, its shape is..."
+          },
+          {
+            "index": 1044,
+            "start": 4037.867,
+            "end": 4040.076,
+            "text": "It's rather aerodynamic, isn't it?"
+          },
+          {
+            "index": 1045,
+            "start": 4042.038,
+            "end": 4043.496,
+            "text": "I can feel it."
+          },
+          {
+            "index": 1046,
+            "start": 4043.831,
+            "end": 4045.29,
+            "text": "Phew."
+          },
+          {
+            "index": 1047,
+            "start": 4045.541,
+            "end": 4048.626,
+            "text": "This desk set wants to fly."
+          },
+          {
+            "index": 1048,
+            "start": 4051.297,
+            "end": 4052.881,
+            "text": "Todd?"
+          },
+          {
+            "index": 1049,
+            "start": 4053.632,
+            "end": 4057.552,
+            "text": "The world's first unmanned flying desk set."
+          },
+          {
+            "index": 1050,
+            "start": 4057.72,
+            "end": 4059.179,
+            "text": "[GRUNTS]"
+          },
+          {
+            "index": 1051,
+            "start": 4060.431,
+            "end": 4061.89,
+            "text": "Whew. Ha, ha."
+          },
+          {
+            "index": 1052,
+            "start": 4062.475,
+            "end": 4064.517,
+            "text": "Oh, my."
+          },
+          {
+            "index": 1053,
+            "start": 4064.685,
+            "end": 4067.187,
+            "text": "Well, I wouldn't worry."
+          },
+          {
+            "index": 1054,
+            "start": 4067.354,
+            "end": 4068.688,
+            "text": "You'll get another one next year."
+          },
+          {
+            "index": 1055,
+            "start": 4068.856,
+            "end": 4070.648,
+            "text": "[LAUGHING]"
+          },
+          {
+            "index": 1056,
+            "start": 4070.816,
+            "end": 4074.027,
+            "text": "To live deep And suck out all the marrow of life."
+          },
+          {
+            "index": 1057,
+            "start": 4074.195,
+            "end": 4075.904,
+            "text": "To put to rout all that was not life."
+          },
+          {
+            "index": 1058,
+            "start": 4076.072,
+            "end": 4077.53,
+            "text": "[WOMEN LAUGHING]"
+          },
+          {
+            "index": 1059,
+            "start": 4078.699,
+            "end": 4080.2,
+            "text": "Oh, my God."
+          }
+        ]
+      }
     }
   ]
 }
