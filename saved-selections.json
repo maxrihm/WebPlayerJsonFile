@@ -246846,6 +246846,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "d97ce4d2-136f-47cf-837a-0c3bc27a8d81",
+      "createdAt": "2026-12-24T00:26:45.333123Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "climes",
+        "startOffset": 13,
+        "endOffset": 19,
+        "cueIndex": 1125,
+        "cueStart": 4275.938,
+        "cueEnd": 4279.607,
+        "cueText": "Of cloudless climes and starry skies"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4279.256,
+        "bottomCueIndex": 1125,
+        "topCueIndex": -1
+      },
+      "selectedText": "climes",
+      "context": {
+        "bottom": [
+          {
+            "index": 1115,
+            "start": 4235.94,
+            "end": 4239.359,
+            "text": "- Will do. STEVE: Hell of a guy, your old brother, Mutt."
+          },
+          {
+            "index": 1116,
+            "start": 4240.986,
+            "end": 4243.947,
+            "text": "Are we gonna have a meeting, or what?"
+          },
+          {
+            "index": 1117,
+            "start": 4244.114,
+            "end": 4247.45,
+            "text": "Yeah, if you guys don't have a meeting, how do we know if we want to join?"
+          },
+          {
+            "index": 1118,
+            "start": 4248.369,
+            "end": 4250.078,
+            "text": "Join?"
+          },
+          {
+            "index": 1119,
+            "start": 4250.746,
+            "end": 4253.331,
+            "text": "Shall I compare thee To a summer's day?"
+          },
+          {
+            "index": 1120,
+            "start": 4253.499,
+            "end": 4256,
+            "text": "Thou art more lovely And more temperate."
+          },
+          {
+            "index": 1121,
+            "start": 4256.168,
+            "end": 4259.837,
+            "text": "- That's so sweet. - I made that up just for you."
+          },
+          {
+            "index": 1122,
+            "start": 4260.005,
+            "end": 4261.798,
+            "text": "You did?"
+          },
+          {
+            "index": 1123,
+            "start": 4262.675,
+            "end": 4265.009,
+            "text": "I'll write one for you too, Gloria."
+          },
+          {
+            "index": 1124,
+            "start": 4268.055,
+            "end": 4275.728,
+            "text": "She walks in beauty like the night"
+          },
+          {
+            "index": 1125,
+            "start": 4275.938,
+            "end": 4279.607,
+            "text": "Of cloudless climes and starry skies"
+          },
+          {
+            "index": 1126,
+            "start": 4279.775,
+            "end": 4282.902,
+            "text": "All that's best of dark and bright"
+          },
+          {
+            "index": 1127,
+            "start": 4283.07,
+            "end": 4285.78,
+            "text": "Meet in her aspect and her eyes;"
+          },
+          {
+            "index": 1128,
+            "start": 4285.948,
+            "end": 4287.323,
+            "text": "GLORIA: That's beautiful."
+          },
+          {
+            "index": 1129,
+            "start": 4288.659,
+            "end": 4291.452,
+            "text": "There's plenty more where that came from."
+          },
+          {
+            "index": 1130,
+            "start": 4293.539,
+            "end": 4295.623,
+            "text": "[PROFESSOR LONGHAIR'S \"HEY, LITTLE GIRL\" PLAYING OVER SPEAKERS]"
+          },
+          {
+            "index": 1131,
+            "start": 4298.877,
+            "end": 4300.336,
+            "text": "[BELCHES]"
+          },
+          {
+            "index": 1132,
+            "start": 4302.673,
+            "end": 4304.549,
+            "text": "[GROWLING]"
+          },
+          {
+            "index": 1133,
+            "start": 4305.259,
+            "end": 4307.343,
+            "text": "[MOANING]"
+          },
+          {
+            "index": 1134,
+            "start": 4334.705,
+            "end": 4336.831,
+            "text": "God help me."
+          },
+          {
+            "index": 1135,
+            "start": 4350.804,
+            "end": 4353.222,
+            "text": "Carpe diem."
+          }
+        ]
+      }
     }
   ]
 }
