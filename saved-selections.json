@@ -241678,6 +241678,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "792b2fe1-25a1-4c3b-8599-68a2a584dc41",
+      "createdAt": "2026-12-24T00:08:51.551942Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "means",
+        "startOffset": 30,
+        "endOffset": 35,
+        "cueIndex": 974,
+        "cueStart": 3772.393,
+        "cueEnd": 3775.937,
+        "cueText": "So you don't really think she means you're going with her?"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3782.151,
+        "bottomCueIndex": 974,
+        "topCueIndex": -1
+      },
+      "selectedText": "means",
+      "context": {
+        "bottom": [
+          {
+            "index": 964,
+            "start": 3748.286,
+            "end": 3750.12,
+            "text": "- Okay, great. I'll be there, Chris. - Okay."
+          },
+          {
+            "index": 965,
+            "start": 3750.288,
+            "end": 3751.83,
+            "text": "Friday night at the Danburrys."
+          },
+          {
+            "index": 966,
+            "start": 3751.998,
+            "end": 3753.457,
+            "text": "- Okay, thank you. - Okay, bye."
+          },
+          {
+            "index": 967,
+            "start": 3753.624,
+            "end": 3755.751,
+            "text": "Thank you. I'll see you. Bye."
+          },
+          {
+            "index": 968,
+            "start": 3756.461,
+            "end": 3759.296,
+            "text": "Yawp!"
+          },
+          {
+            "index": 969,
+            "start": 3759.922,
+            "end": 3761.423,
+            "text": "Can you believe it?"
+          },
+          {
+            "index": 970,
+            "start": 3761.591,
+            "end": 3764.259,
+            "text": "She was gonna call me."
+          },
+          {
+            "index": 971,
+            "start": 3764.427,
+            "end": 3766.762,
+            "text": "She invited me to a party with her."
+          },
+          {
+            "index": 972,
+            "start": 3766.929,
+            "end": 3769.639,
+            "text": "- At Chet Danburry's house? - Yeah."
+          },
+          {
+            "index": 973,
+            "start": 3769.807,
+            "end": 3772.225,
+            "text": "- Well? - So?"
+          },
+          {
+            "index": 974,
+            "start": 3772.393,
+            "end": 3775.937,
+            "text": "So you don't really think she means you're going with her?"
+          },
+          {
+            "index": 975,
+            "start": 3777.148,
+            "end": 3780.442,
+            "text": "Well, of course not, Charlie, but that's not the point."
+          },
+          {
+            "index": 976,
+            "start": 3780.61,
+            "end": 3784.321,
+            "text": "- That's not the point at all. - What is the point?"
+          },
+          {
+            "index": 977,
+            "start": 3785.531,
+            "end": 3789.242,
+            "text": "The point, Charlie,"
+          },
+          {
+            "index": 978,
+            "start": 3790.495,
+            "end": 3792.412,
+            "text": "is, uh..."
+          },
+          {
+            "index": 979,
+            "start": 3793.498,
+            "end": 3796.833,
+            "text": "- Yeah? ... that she was thinking about me."
+          },
+          {
+            "index": 980,
+            "start": 3797.71,
+            "end": 3802.464,
+            "text": "I've only met her once, and already, she's thinking about me."
+          },
+          {
+            "index": 981,
+            "start": 3802.632,
+            "end": 3805.3,
+            "text": "Damn it. It's gonna happen, guys."
+          },
+          {
+            "index": 982,
+            "start": 3805.468,
+            "end": 3807.427,
+            "text": "I feel it."
+          },
+          {
+            "index": 983,
+            "start": 3808.095,
+            "end": 3812.265,
+            "text": "She is going to be mine."
+          },
+          {
+            "index": 984,
+            "start": 3812.558,
+            "end": 3814.017,
+            "text": "[KNOX HUMMING]"
+          }
+        ]
+      }
     }
   ]
 }
