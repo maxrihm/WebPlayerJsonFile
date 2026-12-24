@@ -250798,6 +250798,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "25b0cdd7-000e-4beb-9d36-7dfbed91d507",
+      "createdAt": "2026-12-24T01:00:32.073186Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "notions",
+        "startOffset": 24,
+        "endOffset": 31,
+        "cueIndex": 1202,
+        "cueStart": 4615.193,
+        "cueEnd": 4616.777,
+        "cueText": "Others have had similar notions"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4617.433,
+        "bottomCueIndex": 1202,
+        "topCueIndex": -1
+      },
+      "selectedText": "notions",
+      "context": {
+        "bottom": [
+          {
+            "index": 1192,
+            "start": 4573.235,
+            "end": 4575.319,
+            "text": "[PHONE RINGING]"
+          },
+          {
+            "index": 1193,
+            "start": 4575.988,
+            "end": 4577.446,
+            "text": "[MURMURING]"
+          },
+          {
+            "index": 1194,
+            "start": 4579.491,
+            "end": 4580.908,
+            "text": "Welton Academy, hello?"
+          },
+          {
+            "index": 1195,
+            "start": 4582.119,
+            "end": 4583.536,
+            "text": "Yes, he is. Just a moment."
+          },
+          {
+            "index": 1196,
+            "start": 4584.538,
+            "end": 4586.664,
+            "text": "Mr. Nolan, it's for you."
+          },
+          {
+            "index": 1197,
+            "start": 4587.499,
+            "end": 4590.751,
+            "text": "It's God. He says we should have girls at Welton."
+          },
+          {
+            "index": 1198,
+            "start": 4590.961,
+            "end": 4592.42,
+            "text": "[BOYS LAUGHING]"
+          },
+          {
+            "index": 1199,
+            "start": 4607.019,
+            "end": 4608.686,
+            "text": "Wipe that smirk off your face."
+          },
+          {
+            "index": 1200,
+            "start": 4610.522,
+            "end": 4612.565,
+            "text": "If you think, Mr. Dalton, that you're the first"
+          },
+          {
+            "index": 1201,
+            "start": 4612.733,
+            "end": 4615.026,
+            "text": "to try to get thrown out of this school, think again."
+          },
+          {
+            "index": 1202,
+            "start": 4615.193,
+            "end": 4616.777,
+            "text": "Others have had similar notions"
+          },
+          {
+            "index": 1203,
+            "start": 4616.987,
+            "end": 4619.405,
+            "text": "and have failed just as surely as you will fail."
+          },
+          {
+            "index": 1204,
+            "start": 4619.573,
+            "end": 4620.781,
+            "text": "Assume the position."
+          },
+          {
+            "index": 1205,
+            "start": 4634.546,
+            "end": 4636.172,
+            "text": "Count aloud, Mr. Dalton."
+          },
+          {
+            "index": 1206,
+            "start": 4638.759,
+            "end": 4640.217,
+            "text": "[THUD]"
+          },
+          {
+            "index": 1207,
+            "start": 4640.677,
+            "end": 4642.345,
+            "text": "One."
+          },
+          {
+            "index": 1208,
+            "start": 4644.348,
+            "end": 4645.89,
+            "text": "Two."
+          },
+          {
+            "index": 1209,
+            "start": 4651.938,
+            "end": 4653.648,
+            "text": "Three."
+          },
+          {
+            "index": 1210,
+            "start": 4654.858,
+            "end": 4656.233,
+            "text": "Four."
+          },
+          {
+            "index": 1211,
+            "start": 4657.944,
+            "end": 4658.986,
+            "text": "Five."
+          },
+          {
+            "index": 1212,
+            "start": 4659.154,
+            "end": 4661.489,
+            "text": "What is this Dead Poets Society? I want names."
+          }
+        ]
+      }
     }
   ]
 }
