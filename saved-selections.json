@@ -260222,6 +260222,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "82ee103b-b1b4-479b-9d82-7f82aab4c9aa",
+      "createdAt": "2026-12-24T01:33:41.221741Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "bit",
+        "startOffset": 46,
+        "endOffset": 49,
+        "cueIndex": 1408,
+        "cueStart": 5427.63,
+        "cueEnd": 5430.966,
+        "cueText": "MEEKS: So, Charlie, what's this \"getting red\" bit?"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 5430.087,
+        "bottomCueIndex": 1408,
+        "topCueIndex": -1
+      },
+      "selectedText": "bit",
+      "context": {
+        "bottom": [
+          {
+            "index": 1398,
+            "start": 5394.013,
+            "end": 5395.347,
+            "text": "Keep up the school work."
+          },
+          {
+            "index": 1399,
+            "start": 5399.185,
+            "end": 5400.31,
+            "text": "Thanks."
+          },
+          {
+            "index": 1400,
+            "start": 5405.066,
+            "end": 5406.608,
+            "text": "- Baby. - Beautiful baby."
+          },
+          {
+            "index": 1401,
+            "start": 5406.776,
+            "end": 5411.238,
+            "text": "- Henley Hall, here I come. - Excuse me, just a moment."
+          },
+          {
+            "index": 1402,
+            "start": 5411.406,
+            "end": 5413.99,
+            "text": "Yes, you."
+          },
+          {
+            "index": 1403,
+            "start": 5414.158,
+            "end": 5415.742,
+            "text": "Come on, Todd, I'm trying to fix this."
+          },
+          {
+            "index": 1404,
+            "start": 5415.91,
+            "end": 5418.161,
+            "text": "Come on, Nuwanda, we're gonna miss Neil's entrance."
+          },
+          {
+            "index": 1405,
+            "start": 5418.329,
+            "end": 5420.705,
+            "text": "He said something about getting red before we left."
+          },
+          {
+            "index": 1406,
+            "start": 5420.873,
+            "end": 5422.916,
+            "text": "Getting red? What does that mean?"
+          },
+          {
+            "index": 1407,
+            "start": 5423.084,
+            "end": 5425.961,
+            "text": "I... Well, you know Charlie."
+          },
+          {
+            "index": 1408,
+            "start": 5427.63,
+            "end": 5430.966,
+            "text": "MEEKS: So, Charlie, what's this \"getting red\" bit?"
+          },
+          {
+            "index": 1409,
+            "start": 5433.177,
+            "end": 5434.928,
+            "text": "[GROANING THEN LAUGHING]"
+          },
+          {
+            "index": 1410,
+            "start": 5436.18,
+            "end": 5437.973,
+            "text": "What is that?"
+          },
+          {
+            "index": 1411,
+            "start": 5438.141,
+            "end": 5440.934,
+            "text": "It's an Indian warrior symbol for virility."
+          },
+          {
+            "index": 1412,
+            "start": 5441.102,
+            "end": 5444.604,
+            "text": "Makes me feel potent. Like it can drive girls crazy."
+          },
+          {
+            "index": 1413,
+            "start": 5444.772,
+            "end": 5447.065,
+            "text": "Oh, come on, Charlie. The girls are waiting."
+          },
+          {
+            "index": 1414,
+            "start": 5448.025,
+            "end": 5450.652,
+            "text": "- Henley Hall. - Whoa."
+          },
+          {
+            "index": 1415,
+            "start": 5450.82,
+            "end": 5452.904,
+            "text": "[WHISTLING]"
+          },
+          {
+            "index": 1416,
+            "start": 5454.115,
+            "end": 5455.574,
+            "text": "[CHARLIE WOLF WHISTLES]"
+          },
+          {
+            "index": 1417,
+            "start": 5456.826,
+            "end": 5458.493,
+            "text": "Chris."
+          },
+          {
+            "index": 1418,
+            "start": 5460.872,
+            "end": 5463.79,
+            "text": "- What are you doing here? KEATING: Gentlemen, let's go."
+          }
+        ]
+      }
     }
   ]
 }
