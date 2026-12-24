@@ -256422,6 +256422,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "0ae026b4-3491-4aa9-9c0a-1c29f56fae0c",
+      "createdAt": "2026-12-24T01:19:26.569388Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Can I speak to you a minute",
+        "startOffset": 2,
+        "endOffset": 29,
+        "cueIndex": 1308,
+        "cueStart": 5059.429,
+        "cueEnd": 5062.598,
+        "cueText": "- Can I speak to you a minute? - Certainly. Sit down."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 5064.092,
+        "bottomCueIndex": 1308,
+        "topCueIndex": -1
+      },
+      "selectedText": "Can I speak to you a minute",
+      "context": {
+        "bottom": [
+          {
+            "index": 1298,
+            "start": 4989.15,
+            "end": 4992.444,
+            "text": "No, I can't. I have the main part. The performance is tomorrow night."
+          },
+          {
+            "index": 1299,
+            "start": 4992.654,
+            "end": 4996.907,
+            "text": "I don't care if the world comes to an end tomorrow. You are through with that play."
+          },
+          {
+            "index": 1300,
+            "start": 4997.951,
+            "end": 5002.454,
+            "text": "Is that clear?"
+          },
+          {
+            "index": 1301,
+            "start": 5003.289,
+            "end": 5005.04,
+            "text": "Yes, sir."
+          },
+          {
+            "index": 1302,
+            "start": 5013.341,
+            "end": 5016.885,
+            "text": "I made a great many sacrifices to get you here, Neil."
+          },
+          {
+            "index": 1303,
+            "start": 5017.554,
+            "end": 5019.93,
+            "text": "And you will not let me down."
+          },
+          {
+            "index": 1304,
+            "start": 5021.349,
+            "end": 5023.1,
+            "text": "No, sir."
+          },
+          {
+            "index": 1305,
+            "start": 5044.372,
+            "end": 5045.456,
+            "text": "[KNOCKING ON DOOR]"
+          },
+          {
+            "index": 1306,
+            "start": 5045.623,
+            "end": 5047.416,
+            "text": "It's open."
+          },
+          {
+            "index": 1307,
+            "start": 5057.552,
+            "end": 5059.261,
+            "text": "Neil, what's up?"
+          },
+          {
+            "index": 1308,
+            "start": 5059.429,
+            "end": 5062.598,
+            "text": "- Can I speak to you a minute? - Certainly. Sit down."
+          },
+          {
+            "index": 1309,
+            "start": 5065.31,
+            "end": 5068.353,
+            "text": "- I'm sorry, here. - Excuse me."
+          },
+          {
+            "index": 1310,
+            "start": 5070.273,
+            "end": 5073.859,
+            "text": "- Get you some tea? - Tea, sure."
+          },
+          {
+            "index": 1311,
+            "start": 5074.736,
+            "end": 5077.988,
+            "text": "- Like some milk or sugar in that? - No, thanks."
+          },
+          {
+            "index": 1312,
+            "start": 5078.364,
+            "end": 5080.324,
+            "text": "Gosh, they don't give you much room around here."
+          },
+          {
+            "index": 1313,
+            "start": 5080.492,
+            "end": 5082.242,
+            "text": "No, it's part of the monastic oath."
+          },
+          {
+            "index": 1314,
+            "start": 5082.41,
+            "end": 5085.913,
+            "text": "They don't want worldly things distracting me from my teaching."
+          },
+          {
+            "index": 1315,
+            "start": 5089,
+            "end": 5091.543,
+            "text": "- She's pretty. - She's also in London."
+          },
+          {
+            "index": 1316,
+            "start": 5091.711,
+            "end": 5093.712,
+            "text": "Makes it a little difficult."
+          },
+          {
+            "index": 1317,
+            "start": 5093.88,
+            "end": 5096.131,
+            "text": "- How can you stand it? - Stand what?"
+          },
+          {
+            "index": 1318,
+            "start": 5096.299,
+            "end": 5097.966,
+            "text": "You can go anywhere. You can do anything."
+          }
+        ]
+      }
     }
   ]
 }
