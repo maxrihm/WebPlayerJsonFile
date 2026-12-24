@@ -259006,6 +259006,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "2ba0cf16-50a0-44af-a742-5cf36d7eba9f",
+      "createdAt": "2026-12-24T01:25:59.462515Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "CHATTERING",
+        "startOffset": 1,
+        "endOffset": 11,
+        "cueIndex": 1353,
+        "cueStart": 5221.424,
+        "cueEnd": 5222.466,
+        "cueText": "[CHATTERING]"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 5225.317,
+        "bottomCueIndex": 1353,
+        "topCueIndex": -1
+      },
+      "selectedText": "CHATTERING",
+      "context": {
+        "bottom": [
+          {
+            "index": 1343,
+            "start": 5172.375,
+            "end": 5174.793,
+            "text": "You show him that, and if he still doesn't believe you,"
+          },
+          {
+            "index": 1344,
+            "start": 5174.961,
+            "end": 5177.921,
+            "text": "well, by then, you'll be out of school and you can do anything you want."
+          },
+          {
+            "index": 1345,
+            "start": 5180.091,
+            "end": 5181.55,
+            "text": "No."
+          },
+          {
+            "index": 1346,
+            "start": 5182.677,
+            "end": 5184.136,
+            "text": "[SNIFFLES]"
+          },
+          {
+            "index": 1347,
+            "start": 5184.554,
+            "end": 5186.471,
+            "text": "What about the play? The show's tomorrow night."
+          },
+          {
+            "index": 1348,
+            "start": 5186.639,
+            "end": 5189.641,
+            "text": "Then you have to talk to him before tomorrow night."
+          },
+          {
+            "index": 1349,
+            "start": 5192.145,
+            "end": 5193.77,
+            "text": "I..."
+          },
+          {
+            "index": 1350,
+            "start": 5194.272,
+            "end": 5196.398,
+            "text": "- Isn't there an easier way? - No."
+          },
+          {
+            "index": 1351,
+            "start": 5201.905,
+            "end": 5203.822,
+            "text": "I'm trapped."
+          },
+          {
+            "index": 1352,
+            "start": 5204.407,
+            "end": 5206.408,
+            "text": "No, you're not."
+          },
+          {
+            "index": 1353,
+            "start": 5221.424,
+            "end": 5222.466,
+            "text": "[CHATTERING]"
+          },
+          {
+            "index": 1354,
+            "start": 5222.634,
+            "end": 5224.801,
+            "text": "BOY 1: I need my notebook."
+          },
+          {
+            "index": 1355,
+            "start": 5225.428,
+            "end": 5227.554,
+            "text": "BOY 2: I'll see you later, Brian."
+          },
+          {
+            "index": 1356,
+            "start": 5230.016,
+            "end": 5231.683,
+            "text": "Chris."
+          },
+          {
+            "index": 1357,
+            "start": 5233.561,
+            "end": 5234.978,
+            "text": "Hey, Chris."
+          },
+          {
+            "index": 1358,
+            "start": 5235.146,
+            "end": 5238.065,
+            "text": "- Chris Noel, do you know where she is? - I think she's in Room 111."
+          },
+          {
+            "index": 1359,
+            "start": 5238.233,
+            "end": 5239.858,
+            "text": "Thanks."
+          },
+          {
+            "index": 1360,
+            "start": 5242.445,
+            "end": 5244.238,
+            "text": "I know."
+          },
+          {
+            "index": 1361,
+            "start": 5247.45,
+            "end": 5248.533,
+            "text": "Oh, no."
+          },
+          {
+            "index": 1362,
+            "start": 5250.662,
+            "end": 5254.122,
+            "text": "KNOX: Excuse me. Chris. - Knox, what are you doing here?"
+          },
+          {
+            "index": 1363,
+            "start": 5254.29,
+            "end": 5256.124,
+            "text": "I came to apologize for the other night."
+          }
+        ]
+      }
     }
   ]
 }
