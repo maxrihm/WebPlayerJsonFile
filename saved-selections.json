@@ -246542,6 +246542,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "420e685a-2444-4434-ad61-75b214f6df8c",
+      "createdAt": "2026-12-24T00:24:41.019332Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Hell of",
+        "startOffset": 18,
+        "endOffset": 25,
+        "cueIndex": 1115,
+        "cueStart": 4235.94,
+        "cueEnd": 4239.359,
+        "cueText": "- Will do. STEVE: Hell of a guy, your old brother, Mutt."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4238.012,
+        "bottomCueIndex": 1115,
+        "topCueIndex": -1
+      },
+      "selectedText": "Hell of",
+      "context": {
+        "bottom": [
+          {
+            "index": 1105,
+            "start": 4211.207,
+            "end": 4212.248,
+            "text": "[GROANS]"
+          },
+          {
+            "index": 1106,
+            "start": 4212.416,
+            "end": 4213.917,
+            "text": "Now, how the hell is old Mutt anyway?"
+          },
+          {
+            "index": 1107,
+            "start": 4214.084,
+            "end": 4216.002,
+            "text": "STEVE: Yeah, what's old Mutter been up to, huh?"
+          },
+          {
+            "index": 1108,
+            "start": 4216.17,
+            "end": 4217.212,
+            "text": "[COUGHING]"
+          },
+          {
+            "index": 1109,
+            "start": 4217.379,
+            "end": 4219.38,
+            "text": "I don't really know Mutt."
+          },
+          {
+            "index": 1110,
+            "start": 4219.882,
+            "end": 4223.343,
+            "text": "- To the Mighty Mutt. - To Mighty Mutt."
+          },
+          {
+            "index": 1111,
+            "start": 4223.51,
+            "end": 4225.553,
+            "text": "To Mighty Mutt."
+          },
+          {
+            "index": 1112,
+            "start": 4227.973,
+            "end": 4229.015,
+            "text": "[GASPS]"
+          },
+          {
+            "index": 1113,
+            "start": 4229.975,
+            "end": 4232.518,
+            "text": "Well, listen, I gotta go find Patsy."
+          },
+          {
+            "index": 1114,
+            "start": 4232.686,
+            "end": 4235.772,
+            "text": "Say hello to Mutt for me, okay?"
+          },
+          {
+            "index": 1115,
+            "start": 4235.94,
+            "end": 4239.359,
+            "text": "- Will do. STEVE: Hell of a guy, your old brother, Mutt."
+          },
+          {
+            "index": 1116,
+            "start": 4240.986,
+            "end": 4243.947,
+            "text": "Are we gonna have a meeting, or what?"
+          },
+          {
+            "index": 1117,
+            "start": 4244.114,
+            "end": 4247.45,
+            "text": "Yeah, if you guys don't have a meeting, how do we know if we want to join?"
+          },
+          {
+            "index": 1118,
+            "start": 4248.369,
+            "end": 4250.078,
+            "text": "Join?"
+          },
+          {
+            "index": 1119,
+            "start": 4250.746,
+            "end": 4253.331,
+            "text": "Shall I compare thee To a summer's day?"
+          },
+          {
+            "index": 1120,
+            "start": 4253.499,
+            "end": 4256,
+            "text": "Thou art more lovely And more temperate."
+          },
+          {
+            "index": 1121,
+            "start": 4256.168,
+            "end": 4259.837,
+            "text": "- That's so sweet. - I made that up just for you."
+          },
+          {
+            "index": 1122,
+            "start": 4260.005,
+            "end": 4261.798,
+            "text": "You did?"
+          },
+          {
+            "index": 1123,
+            "start": 4262.675,
+            "end": 4265.009,
+            "text": "I'll write one for you too, Gloria."
+          },
+          {
+            "index": 1124,
+            "start": 4268.055,
+            "end": 4275.728,
+            "text": "She walks in beauty like the night"
+          },
+          {
+            "index": 1125,
+            "start": 4275.938,
+            "end": 4279.607,
+            "text": "Of cloudless climes and starry skies"
+          }
+        ]
+      }
     }
   ]
 }
