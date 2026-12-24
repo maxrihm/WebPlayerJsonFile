@@ -245630,6 +245630,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "d3fbaf0b-5644-4f39-a1d8-433dc73dae7d",
+      "createdAt": "2026-12-24T00:19:54.627987Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "suck out",
+        "startOffset": 17,
+        "endOffset": 25,
+        "cueIndex": 1056,
+        "cueStart": 4070.816,
+        "cueEnd": 4074.027,
+        "cueText": "To live deep And suck out all the marrow of life."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4073.955,
+        "bottomCueIndex": 1056,
+        "topCueIndex": -1
+      },
+      "selectedText": "suck out",
+      "context": {
+        "bottom": [
+          {
+            "index": 1046,
+            "start": 4043.831,
+            "end": 4045.29,
+            "text": "Phew."
+          },
+          {
+            "index": 1047,
+            "start": 4045.541,
+            "end": 4048.626,
+            "text": "This desk set wants to fly."
+          },
+          {
+            "index": 1048,
+            "start": 4051.297,
+            "end": 4052.881,
+            "text": "Todd?"
+          },
+          {
+            "index": 1049,
+            "start": 4053.632,
+            "end": 4057.552,
+            "text": "The world's first unmanned flying desk set."
+          },
+          {
+            "index": 1050,
+            "start": 4057.72,
+            "end": 4059.179,
+            "text": "[GRUNTS]"
+          },
+          {
+            "index": 1051,
+            "start": 4060.431,
+            "end": 4061.89,
+            "text": "Whew. Ha, ha."
+          },
+          {
+            "index": 1052,
+            "start": 4062.475,
+            "end": 4064.517,
+            "text": "Oh, my."
+          },
+          {
+            "index": 1053,
+            "start": 4064.685,
+            "end": 4067.187,
+            "text": "Well, I wouldn't worry."
+          },
+          {
+            "index": 1054,
+            "start": 4067.354,
+            "end": 4068.688,
+            "text": "You'll get another one next year."
+          },
+          {
+            "index": 1055,
+            "start": 4068.856,
+            "end": 4070.648,
+            "text": "[LAUGHING]"
+          },
+          {
+            "index": 1056,
+            "start": 4070.816,
+            "end": 4074.027,
+            "text": "To live deep And suck out all the marrow of life."
+          },
+          {
+            "index": 1057,
+            "start": 4074.195,
+            "end": 4075.904,
+            "text": "To put to rout all that was not life."
+          },
+          {
+            "index": 1058,
+            "start": 4076.072,
+            "end": 4077.53,
+            "text": "[WOMEN LAUGHING]"
+          },
+          {
+            "index": 1059,
+            "start": 4078.699,
+            "end": 4080.2,
+            "text": "Oh, my God."
+          },
+          {
+            "index": 1060,
+            "start": 4081.368,
+            "end": 4084.204,
+            "text": "GLORIA: Is this it? CHARLIE: Yeah, this is it."
+          },
+          {
+            "index": 1061,
+            "start": 4084.371,
+            "end": 4086.664,
+            "text": "Go ahead, go on in. It's my cave."
+          },
+          {
+            "index": 1062,
+            "start": 4086.832,
+            "end": 4088.666,
+            "text": "- Watch your step. TINA: We're not gonna slip, are we?"
+          },
+          {
+            "index": 1063,
+            "start": 4088.834,
+            "end": 4090.21,
+            "text": "GLORIA: Uh-oh."
+          },
+          {
+            "index": 1064,
+            "start": 4091.087,
+            "end": 4092.128,
+            "text": "Hi."
+          },
+          {
+            "index": 1065,
+            "start": 4092.588,
+            "end": 4093.713,
+            "text": "- Unh. MEEKS: Hello."
+          },
+          {
+            "index": 1066,
+            "start": 4093.923,
+            "end": 4095.924,
+            "text": "- Hello. - Hi, guys."
+          }
+        ]
+      }
     }
   ]
 }
