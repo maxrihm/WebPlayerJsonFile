@@ -249430,6 +249430,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "059daeb2-91e1-43ec-8fb3-76f00f71f3e3",
+      "createdAt": "2026-12-24T00:54:13.919730Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "mean",
+        "startOffset": 50,
+        "endOffset": 54,
+        "cueIndex": 1174,
+        "cueStart": 4491.487,
+        "cueEnd": 4494.447,
+        "cueText": "And are we just playing around out here, or do we mean what we say?"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4494.113,
+        "bottomCueIndex": 1174,
+        "topCueIndex": -1
+      },
+      "selectedText": "mean",
+      "context": {
+        "bottom": [
+          {
+            "index": 1164,
+            "start": 4465.085,
+            "end": 4466.21,
+            "text": "What?"
+          },
+          {
+            "index": 1165,
+            "start": 4466.378,
+            "end": 4468.754,
+            "text": "- Demanding girls be admitted to Welton. SPAZ: You didn't."
+          },
+          {
+            "index": 1166,
+            "start": 4468.922,
+            "end": 4471.841,
+            "text": "- So we can all stop beating off. - How did you do that?"
+          },
+          {
+            "index": 1167,
+            "start": 4472.009,
+            "end": 4474.01,
+            "text": "I'm one of the proofers. I slipped the article in."
+          },
+          {
+            "index": 1168,
+            "start": 4474.178,
+            "end": 4477.305,
+            "text": "SPAZ: Look, it's over now. - Why? Nobody knows who we are."
+          },
+          {
+            "index": 1169,
+            "start": 4477.514,
+            "end": 4479.682,
+            "text": "Don't you think they're gonna figure out who wrote it?"
+          },
+          {
+            "index": 1170,
+            "start": 4479.85,
+            "end": 4483.352,
+            "text": "They're gonna come to you and ask to know what the Dead Poets Society is."
+          },
+          {
+            "index": 1171,
+            "start": 4483.52,
+            "end": 4485.897,
+            "text": "Charlie, you had no right to do something like that."
+          },
+          {
+            "index": 1172,
+            "start": 4486.064,
+            "end": 4488.357,
+            "text": "It's Nuwanda, Cameron."
+          },
+          {
+            "index": 1173,
+            "start": 4488.567,
+            "end": 4491.277,
+            "text": "GLORIA: That's right, it's Nuwanda."
+          },
+          {
+            "index": 1174,
+            "start": 4491.487,
+            "end": 4494.447,
+            "text": "And are we just playing around out here, or do we mean what we say?"
+          },
+          {
+            "index": 1175,
+            "start": 4494.615,
+            "end": 4497.575,
+            "text": "If all we do is come together and read a bunch of poems to each other,"
+          },
+          {
+            "index": 1176,
+            "start": 4497.743,
+            "end": 4498.868,
+            "text": "what the hell are we doing?"
+          },
+          {
+            "index": 1177,
+            "start": 4499.036,
+            "end": 4501.496,
+            "text": "All right, but you still shouldn't have done it, Charlie."
+          },
+          {
+            "index": 1178,
+            "start": 4501.663,
+            "end": 4504.04,
+            "text": "This could mean trouble. You don't speak for the club."
+          },
+          {
+            "index": 1179,
+            "start": 4504.208,
+            "end": 4506.709,
+            "text": "Hey, would you not worry about your precious little neck?"
+          },
+          {
+            "index": 1180,
+            "start": 4506.877,
+            "end": 4510.129,
+            "text": "If they catch me, I'll tell them I made it up."
+          },
+          {
+            "index": 1181,
+            "start": 4523.602,
+            "end": 4524.727,
+            "text": "[WHISPERING]"
+          },
+          {
+            "index": 1182,
+            "start": 4524.895,
+            "end": 4526.646,
+            "text": "Fine."
+          },
+          {
+            "index": 1183,
+            "start": 4537.157,
+            "end": 4538.783,
+            "text": "Sit."
+          },
+          {
+            "index": 1184,
+            "start": 4544.54,
+            "end": 4545.998,
+            "text": "This week's issue of Welton Honor,"
+          }
+        ]
+      }
     }
   ]
 }
