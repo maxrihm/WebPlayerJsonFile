@@ -254446,6 +254446,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "6e230781-199d-47c4-af24-f765256abfc1",
+      "createdAt": "2026-12-24T01:10:30.989329Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Keep your head about you",
+        "startOffset": 0,
+        "endOffset": 24,
+        "cueIndex": 1265,
+        "cueStart": 4863.942,
+        "cueEnd": 4865.568,
+        "cueText": "Keep your head about you."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4865.499,
+        "bottomCueIndex": 1265,
+        "topCueIndex": -1
+      },
+      "selectedText": "Keep your head about you",
+      "context": {
+        "bottom": [
+          {
+            "index": 1255,
+            "start": 4829.407,
+            "end": 4833.16,
+            "text": "Sucking the marrow out of life doesn't mean choking on the bone."
+          },
+          {
+            "index": 1256,
+            "start": 4834.538,
+            "end": 4838.249,
+            "text": "Sure, there's a time for daring, and there's a time for caution."
+          },
+          {
+            "index": 1257,
+            "start": 4838.416,
+            "end": 4840.334,
+            "text": "And a wise man understands which is called for."
+          },
+          {
+            "index": 1258,
+            "start": 4841.461,
+            "end": 4844.713,
+            "text": "- But I thought you'd like that. - No."
+          },
+          {
+            "index": 1259,
+            "start": 4844.881,
+            "end": 4847.675,
+            "text": "You being expelled from school is not daring to me, it's stupid."
+          },
+          {
+            "index": 1260,
+            "start": 4848.885,
+            "end": 4850.719,
+            "text": "Because you'll miss some golden opportunities."
+          },
+          {
+            "index": 1261,
+            "start": 4850.887,
+            "end": 4852.68,
+            "text": "Yeah, like what?"
+          },
+          {
+            "index": 1262,
+            "start": 4852.848,
+            "end": 4855.933,
+            "text": "Like if nothing else, the opportunity to attend my classes."
+          },
+          {
+            "index": 1263,
+            "start": 4859.521,
+            "end": 4861.313,
+            "text": "Got it, Ace?"
+          },
+          {
+            "index": 1264,
+            "start": 4861.898,
+            "end": 4863.023,
+            "text": "Aye, aye, captain."
+          },
+          {
+            "index": 1265,
+            "start": 4863.942,
+            "end": 4865.568,
+            "text": "Keep your head about you."
+          },
+          {
+            "index": 1266,
+            "start": 4867.195,
+            "end": 4868.612,
+            "text": "That goes for the lot of you."
+          },
+          {
+            "index": 1267,
+            "start": 4868.78,
+            "end": 4871.657,
+            "text": "- Yes, captain. - Yes, captain."
+          },
+          {
+            "index": 1268,
+            "start": 4872.284,
+            "end": 4873.534,
+            "text": "Phone call from God."
+          },
+          {
+            "index": 1269,
+            "start": 4875.62,
+            "end": 4878.163,
+            "text": "If it had been collect, it would have been daring."
+          },
+          {
+            "index": 1270,
+            "start": 4878.331,
+            "end": 4879.915,
+            "text": "[BOYS LAUGHING]"
+          },
+          {
+            "index": 1271,
+            "start": 4880.125,
+            "end": 4881.208,
+            "text": "[DOOR CLICKS]"
+          },
+          {
+            "index": 1272,
+            "start": 4881.376,
+            "end": 4884.044,
+            "text": "All right. Go on, play."
+          },
+          {
+            "index": 1273,
+            "start": 4894.431,
+            "end": 4896.891,
+            "text": "WOMAN: We're trying to rehearse, okay?"
+          },
+          {
+            "index": 1274,
+            "start": 4897.225,
+            "end": 4899.226,
+            "text": "MAN: A good persuasion. Therefore, hear me, Hermia."
+          },
+          {
+            "index": 1275,
+            "start": 4899.394,
+            "end": 4903.147,
+            "text": "WOMAN: Wait, please. Excitement. I don't hear any excitement about this play."
+          }
+        ]
+      }
     }
   ]
 }
