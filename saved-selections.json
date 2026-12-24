@@ -240158,6 +240158,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "131aaa69-05cd-40e8-9727-87ab9878fab2",
+      "createdAt": "2026-12-24T00:01:22.980825Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "Knock it off",
+        "startOffset": 29,
+        "endOffset": 41,
+        "cueIndex": 908,
+        "cueStart": 3563.81,
+        "cueEnd": 3565.602,
+        "cueText": "- That's not funny. CHARLIE: Knock it off."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3565.519,
+        "bottomCueIndex": 908,
+        "topCueIndex": -1
+      },
+      "selectedText": "Knock it off",
+      "context": {
+        "bottom": [
+          {
+            "index": 898,
+            "start": 3476.681,
+            "end": 3478.223,
+            "text": "BOY 1: Yeah. BOY 2: Yeah."
+          },
+          {
+            "index": 899,
+            "start": 3478.85,
+            "end": 3481.143,
+            "text": "KEATING: Don't you forget this."
+          },
+          {
+            "index": 900,
+            "start": 3541.246,
+            "end": 3543.33,
+            "text": "[COUGHING AND LAUGHING]"
+          },
+          {
+            "index": 901,
+            "start": 3543.831,
+            "end": 3547.042,
+            "text": "- Atta boy, Pittsie, inhale deeply. MEEKS: My dad collects a lot of pipes."
+          },
+          {
+            "index": 902,
+            "start": 3547.252,
+            "end": 3550.17,
+            "text": "CHARLIE: Really? Mine's got 30. PITTS: Your parents collect pipes?"
+          },
+          {
+            "index": 903,
+            "start": 3550.338,
+            "end": 3552.172,
+            "text": "Oh, that's really interesting."
+          },
+          {
+            "index": 904,
+            "start": 3552.674,
+            "end": 3555.342,
+            "text": "Come on, Knox. Join in."
+          },
+          {
+            "index": 905,
+            "start": 3555.51,
+            "end": 3557.344,
+            "text": "We're from the government. We're here to help."
+          },
+          {
+            "index": 906,
+            "start": 3557.512,
+            "end": 3559.763,
+            "text": "- What's wrong? - It's Chris."
+          },
+          {
+            "index": 907,
+            "start": 3559.931,
+            "end": 3563.642,
+            "text": "- Here's a picture of Chris for you. - Put that in your pipe and smoke it."
+          },
+          {
+            "index": 908,
+            "start": 3563.81,
+            "end": 3565.602,
+            "text": "- That's not funny. CHARLIE: Knock it off."
+          },
+          {
+            "index": 909,
+            "start": 3565.77,
+            "end": 3567.354,
+            "text": "- Smoke your pipes. - Okay."
+          },
+          {
+            "index": 910,
+            "start": 3567.522,
+            "end": 3568.897,
+            "text": "MEEKS: Neil."
+          },
+          {
+            "index": 911,
+            "start": 3569.065,
+            "end": 3572.234,
+            "text": "Friends, scholars, Welton men."
+          },
+          {
+            "index": 912,
+            "start": 3573.111,
+            "end": 3575.696,
+            "text": "MEEKS: What is that, Neil? - Duh. It's a lamp, Meeks."
+          },
+          {
+            "index": 913,
+            "start": 3575.863,
+            "end": 3578.949,
+            "text": "No, this is the god of the cave."
+          },
+          {
+            "index": 914,
+            "start": 3579.117,
+            "end": 3580.2,
+            "text": "MEEKS: The god of the cave?"
+          },
+          {
+            "index": 915,
+            "start": 3580.368,
+            "end": 3581.868,
+            "text": "[SAXOPHONE PLAYING LOW NOTE]"
+          },
+          {
+            "index": 916,
+            "start": 3583.663,
+            "end": 3584.83,
+            "text": "Charlie, what are you doing?"
+          },
+          {
+            "index": 917,
+            "start": 3584.998,
+            "end": 3586.623,
+            "text": "What do you say we start this meeting?"
+          },
+          {
+            "index": 918,
+            "start": 3586.791,
+            "end": 3588.208,
+            "text": "Yeah, just... I need a light."
+          }
+        ]
+      }
     }
   ]
 }
