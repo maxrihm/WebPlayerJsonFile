@@ -255358,6 +255358,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "8b530713-1857-46e2-a844-bea84507fcf2",
+      "createdAt": "2026-12-24T01:15:10.548982Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "deceived",
+        "startOffset": 21,
+        "endOffset": 29,
+        "cueIndex": 1286,
+        "cueStart": 4946.608,
+        "cueEnd": 4948.984,
+        "cueText": "But you deliberately deceived me."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4948.239,
+        "bottomCueIndex": 1286,
+        "topCueIndex": -1
+      },
+      "selectedText": "deceived",
+      "context": {
+        "bottom": [
+          {
+            "index": 1276,
+            "start": 4903.315,
+            "end": 4905.774,
+            "text": "And take her hand."
+          },
+          {
+            "index": 1277,
+            "start": 4905.942,
+            "end": 4911.906,
+            "text": "Bring her down the stage and stop, and, \"There, gentle Hermia. \" Try again."
+          },
+          {
+            "index": 1278,
+            "start": 4912.073,
+            "end": 4913.115,
+            "text": "[BELL RINGING]"
+          },
+          {
+            "index": 1279,
+            "start": 4913.283,
+            "end": 4915.743,
+            "text": "PITTS: What's for dinner? - Spaghetti and meatballs."
+          },
+          {
+            "index": 1280,
+            "start": 4918.622,
+            "end": 4920.956,
+            "text": "Save some for me."
+          },
+          {
+            "index": 1281,
+            "start": 4922.584,
+            "end": 4925.544,
+            "text": "But, room, fairy! Here comes Oberon."
+          },
+          {
+            "index": 1282,
+            "start": 4928.548,
+            "end": 4931.675,
+            "text": "- Father. - Neil."
+          },
+          {
+            "index": 1283,
+            "start": 4933.678,
+            "end": 4937.681,
+            "text": "- Before you say anything, please let me... - Don't you dare talk back to me."
+          },
+          {
+            "index": 1284,
+            "start": 4939.684,
+            "end": 4942.227,
+            "text": "It's bad enough that you've wasted your time"
+          },
+          {
+            "index": 1285,
+            "start": 4942.395,
+            "end": 4945.689,
+            "text": "with this absurd acting business."
+          },
+          {
+            "index": 1286,
+            "start": 4946.608,
+            "end": 4948.984,
+            "text": "But you deliberately deceived me."
+          },
+          {
+            "index": 1287,
+            "start": 4950.278,
+            "end": 4952.613,
+            "text": "How did you expect to get away with this?"
+          },
+          {
+            "index": 1288,
+            "start": 4955.367,
+            "end": 4957.076,
+            "text": "Answer me."
+          },
+          {
+            "index": 1289,
+            "start": 4958.036,
+            "end": 4961.58,
+            "text": "Who put you up to it? Was it this new man, this, uh, Mr. Keating?"
+          },
+          {
+            "index": 1290,
+            "start": 4961.748,
+            "end": 4964.5,
+            "text": "No, nobody..."
+          },
+          {
+            "index": 1291,
+            "start": 4964.668,
+            "end": 4966.377,
+            "text": "I thought I'd surprise you."
+          },
+          {
+            "index": 1292,
+            "start": 4966.586,
+            "end": 4969.922,
+            "text": "- I've gotten all A's in every class. - So did you think I wasn't gonna find out?"
+          },
+          {
+            "index": 1293,
+            "start": 4970.632,
+            "end": 4973.759,
+            "text": "\"Oh, my niece is in a play with your son,\" says Mrs. Marks."
+          },
+          {
+            "index": 1294,
+            "start": 4973.927,
+            "end": 4975.094,
+            "text": "\"No, no, no,\" I say."
+          },
+          {
+            "index": 1295,
+            "start": 4975.261,
+            "end": 4978.222,
+            "text": "\"You must be mistaken. My son's not in a play. \""
+          },
+          {
+            "index": 1296,
+            "start": 4978.39,
+            "end": 4979.723,
+            "text": "You made a liar out of me, Neil."
+          }
+        ]
+      }
     }
   ]
 }
