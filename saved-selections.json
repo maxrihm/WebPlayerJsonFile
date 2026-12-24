@@ -248670,6 +248670,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "e9fb650c-075a-407d-9087-af4dcb65492d",
+      "createdAt": "2026-12-24T00:51:24.979161Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "to put together",
+        "startOffset": 26,
+        "endOffset": 41,
+        "cueIndex": 1156,
+        "cueStart": 4442.98,
+        "cueEnd": 4445.565,
+        "cueText": "It shouldn't be that hard to put together."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4444.499,
+        "bottomCueIndex": 1156,
+        "topCueIndex": -1
+      },
+      "selectedText": "to put together",
+      "context": {
+        "bottom": [
+          {
+            "index": 1146,
+            "start": 4406.527,
+            "end": 4408.361,
+            "text": "No, Chet, stop it."
+          },
+          {
+            "index": 1147,
+            "start": 4408.529,
+            "end": 4410.321,
+            "text": "CHET: Jesus. CHRIS: Leave him alone."
+          },
+          {
+            "index": 1148,
+            "start": 4410.489,
+            "end": 4412.448,
+            "text": "CHET: Goddamn. - Chet, stop it."
+          },
+          {
+            "index": 1149,
+            "start": 4412.616,
+            "end": 4414.325,
+            "text": "Bastard."
+          },
+          {
+            "index": 1150,
+            "start": 4414.535,
+            "end": 4417.495,
+            "text": "- Knox, are you all right? CHET: Chris, get the hell away from him."
+          },
+          {
+            "index": 1151,
+            "start": 4417.663,
+            "end": 4418.871,
+            "text": "- Chet, you hurt him. CHET: Good."
+          },
+          {
+            "index": 1152,
+            "start": 4419.039,
+            "end": 4422.166,
+            "text": "- I'm sorry. I'm so sorry. - It's okay. It's okay."
+          },
+          {
+            "index": 1153,
+            "start": 4422.334,
+            "end": 4424.21,
+            "text": "Next time I see you, you die."
+          },
+          {
+            "index": 1154,
+            "start": 4427.339,
+            "end": 4429.757,
+            "text": "Go ahead, pass it around."
+          },
+          {
+            "index": 1155,
+            "start": 4438.642,
+            "end": 4442.186,
+            "text": "Me and Pitts are working on a hi-fi system."
+          },
+          {
+            "index": 1156,
+            "start": 4442.98,
+            "end": 4445.565,
+            "text": "It shouldn't be that hard to put together."
+          },
+          {
+            "index": 1157,
+            "start": 4445.732,
+            "end": 4449.485,
+            "text": "Yeah, I might be going to Yale."
+          },
+          {
+            "index": 1158,
+            "start": 4449.987,
+            "end": 4452.155,
+            "text": "But I might not."
+          },
+          {
+            "index": 1159,
+            "start": 4452.614,
+            "end": 4454.657,
+            "text": "Don't you guys miss having girls around here?"
+          },
+          {
+            "index": 1160,
+            "start": 4455.2,
+            "end": 4456.325,
+            "text": "- Yeah. - Yeah."
+          },
+          {
+            "index": 1161,
+            "start": 4456.535,
+            "end": 4458.828,
+            "text": "CHARLIE: That's part of what this club is about."
+          },
+          {
+            "index": 1162,
+            "start": 4458.996,
+            "end": 4461.164,
+            "text": "In fact, I'd like to announce"
+          },
+          {
+            "index": 1163,
+            "start": 4461.331,
+            "end": 4464.584,
+            "text": "I published an article in the school paper in the name of the Dead Poets."
+          },
+          {
+            "index": 1164,
+            "start": 4465.085,
+            "end": 4466.21,
+            "text": "What?"
+          },
+          {
+            "index": 1165,
+            "start": 4466.378,
+            "end": 4468.754,
+            "text": "- Demanding girls be admitted to Welton. SPAZ: You didn't."
+          },
+          {
+            "index": 1166,
+            "start": 4468.922,
+            "end": 4471.841,
+            "text": "- So we can all stop beating off. - How did you do that?"
+          }
+        ]
+      }
     }
   ]
 }
