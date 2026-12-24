@@ -242286,6 +242286,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "5d230eec-0b0b-4d3a-92fb-d301bc2451d8",
+      "createdAt": "2026-12-24T00:11:39.101746Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "their own pace",
+        "startOffset": 60,
+        "endOffset": 74,
+        "cueIndex": 996,
+        "cueStart": 3860.273,
+        "cueEnd": 3864.067,
+        "cueText": "If you noticed, everyone started off with their own stride, their own pace."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 3862.298,
+        "bottomCueIndex": 996,
+        "topCueIndex": -1
+      },
+      "selectedText": "their own pace",
+      "context": {
+        "bottom": [
+          {
+            "index": 986,
+            "start": 3819.19,
+            "end": 3823.026,
+            "text": "No grades at stake, gentlemen. Just take a stroll."
+          },
+          {
+            "index": 987,
+            "start": 3829.534,
+            "end": 3831.409,
+            "text": "There it is."
+          },
+          {
+            "index": 988,
+            "start": 3831.577,
+            "end": 3833.662,
+            "text": "[BOYS CLAPPING]"
+          },
+          {
+            "index": 989,
+            "start": 3840.67,
+            "end": 3842.337,
+            "text": "KEATING [SINGING]: I don't know, but I've been told"
+          },
+          {
+            "index": 990,
+            "start": 3842.505,
+            "end": 3844.256,
+            "text": "BOYS: I don't know, but I've been told"
+          },
+          {
+            "index": 991,
+            "start": 3844.423,
+            "end": 3846.174,
+            "text": "KEATING: Doing poetry is old"
+          },
+          {
+            "index": 992,
+            "start": 3846.342,
+            "end": 3847.634,
+            "text": "BOYS: Doing poetry is old"
+          },
+          {
+            "index": 993,
+            "start": 3847.802,
+            "end": 3854.766,
+            "text": "Left, left, left, right, left."
+          },
+          {
+            "index": 994,
+            "start": 3854.934,
+            "end": 3856.434,
+            "text": "Left, halt."
+          },
+          {
+            "index": 995,
+            "start": 3857.228,
+            "end": 3859.145,
+            "text": "Thank you, gentlemen."
+          },
+          {
+            "index": 996,
+            "start": 3860.273,
+            "end": 3864.067,
+            "text": "If you noticed, everyone started off with their own stride, their own pace."
+          },
+          {
+            "index": 997,
+            "start": 3864.235,
+            "end": 3866.528,
+            "text": "Mr. Pitts, taking his time."
+          },
+          {
+            "index": 998,
+            "start": 3866.696,
+            "end": 3868.488,
+            "text": "He knew he'll get there one day."
+          },
+          {
+            "index": 999,
+            "start": 3868.656,
+            "end": 3870.282,
+            "text": "Mr. Cameron, you could see him thinking,"
+          },
+          {
+            "index": 1000,
+            "start": 3870.449,
+            "end": 3874.035,
+            "text": "\"Is this right? It might be right. I know that... Maybe not. I don't know. \""
+          },
+          {
+            "index": 1001,
+            "start": 3874.203,
+            "end": 3877.622,
+            "text": "Mr. Overstreet's, driven by deeper force."
+          },
+          {
+            "index": 1002,
+            "start": 3877.79,
+            "end": 3879.916,
+            "text": "Yes, we know that."
+          },
+          {
+            "index": 1003,
+            "start": 3880.084,
+            "end": 3882.627,
+            "text": "All right, now, I didn't bring them up here to ridicule them."
+          },
+          {
+            "index": 1004,
+            "start": 3882.795,
+            "end": 3885.297,
+            "text": "I brought them up here to illustrate the point of conformity."
+          },
+          {
+            "index": 1005,
+            "start": 3885.464,
+            "end": 3888.925,
+            "text": "The difficulty in maintaining your own beliefs in the face of others."
+          },
+          {
+            "index": 1006,
+            "start": 3889.093,
+            "end": 3891.219,
+            "text": "Now, those of you, I see the look in your eyes like,"
+          }
+        ]
+      }
     }
   ]
 }
