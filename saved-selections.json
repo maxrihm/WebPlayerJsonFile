@@ -245934,6 +245934,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "6d01504f-c218-4341-9638-c30ef5ddcc77",
+      "createdAt": "2026-12-24T00:20:50.651813Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "pledge",
+        "startOffset": 12,
+        "endOffset": 18,
+        "cueIndex": 1069,
+        "cueStart": 4100.971,
+        "cueEnd": 4103.848,
+        "cueText": "This is the pledge class of the Dead Poets Society."
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 4103.099,
+        "bottomCueIndex": 1069,
+        "topCueIndex": -1
+      },
+      "selectedText": "pledge",
+      "context": {
+        "bottom": [
+          {
+            "index": 1059,
+            "start": 4078.699,
+            "end": 4080.2,
+            "text": "Oh, my God."
+          },
+          {
+            "index": 1060,
+            "start": 4081.368,
+            "end": 4084.204,
+            "text": "GLORIA: Is this it? CHARLIE: Yeah, this is it."
+          },
+          {
+            "index": 1061,
+            "start": 4084.371,
+            "end": 4086.664,
+            "text": "Go ahead, go on in. It's my cave."
+          },
+          {
+            "index": 1062,
+            "start": 4086.832,
+            "end": 4088.666,
+            "text": "- Watch your step. TINA: We're not gonna slip, are we?"
+          },
+          {
+            "index": 1063,
+            "start": 4088.834,
+            "end": 4090.21,
+            "text": "GLORIA: Uh-oh."
+          },
+          {
+            "index": 1064,
+            "start": 4091.087,
+            "end": 4092.128,
+            "text": "Hi."
+          },
+          {
+            "index": 1065,
+            "start": 4092.588,
+            "end": 4093.713,
+            "text": "- Unh. MEEKS: Hello."
+          },
+          {
+            "index": 1066,
+            "start": 4093.923,
+            "end": 4095.924,
+            "text": "- Hello. - Hi, guys."
+          },
+          {
+            "index": 1067,
+            "start": 4096.092,
+            "end": 4099.01,
+            "text": "Meet, uh, Gloria and..."
+          },
+          {
+            "index": 1068,
+            "start": 4099.178,
+            "end": 4100.762,
+            "text": "- Tina. - Tina."
+          },
+          {
+            "index": 1069,
+            "start": 4100.971,
+            "end": 4103.848,
+            "text": "This is the pledge class of the Dead Poets Society."
+          },
+          {
+            "index": 1070,
+            "start": 4104.016,
+            "end": 4105.391,
+            "text": "- Hello. - Hey, how do you do?"
+          },
+          {
+            "index": 1071,
+            "start": 4105.559,
+            "end": 4106.81,
+            "text": "- Hello. - Hi."
+          },
+          {
+            "index": 1072,
+            "start": 4107.019,
+            "end": 4108.728,
+            "text": "CHARLIE: Guys, move, move."
+          },
+          {
+            "index": 1073,
+            "start": 4108.896,
+            "end": 4111.689,
+            "text": "Come on, folks, it's Friday night. Let's get on with the meeting."
+          },
+          {
+            "index": 1074,
+            "start": 4111.857,
+            "end": 4112.899,
+            "text": "MEEKS: Excuse me."
+          },
+          {
+            "index": 1075,
+            "start": 4113.067,
+            "end": 4114.901,
+            "text": "CHARLIE: Guys, I have an announcement to make."
+          },
+          {
+            "index": 1076,
+            "start": 4115.069,
+            "end": 4118.863,
+            "text": "In keeping with the spirit of passionate experimentation of the Dead Poets,"
+          },
+          {
+            "index": 1077,
+            "start": 4119.031,
+            "end": 4121.157,
+            "text": "I'm giving up the name Charles Dalton."
+          },
+          {
+            "index": 1078,
+            "start": 4121.325,
+            "end": 4123.868,
+            "text": "From now on, call me Nuwanda."
+          },
+          {
+            "index": 1079,
+            "start": 4124.078,
+            "end": 4126.454,
+            "text": "- Nuwanda? - Nuwanda?"
+          }
+        ]
+      }
     }
   ]
 }
