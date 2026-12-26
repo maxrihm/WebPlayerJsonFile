@@ -263566,6 +263566,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "5fced6de-4b46-4dd3-89dd-33f8f471bdd7",
+      "createdAt": "2026-12-26T01:13:03.298062Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "bowl",
+        "startOffset": 30,
+        "endOffset": 34,
+        "cueIndex": 1461,
+        "cueStart": 5634.587,
+        "cueEnd": 5639.883,
+        "cueText": "Sometime lurk I in a gossip's bowl, In very likeness of a roasted crab,"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 5638.644,
+        "bottomCueIndex": 1461,
+        "topCueIndex": -1
+      },
+      "selectedText": "bowl",
+      "context": {
+        "bottom": [
+          {
+            "index": 1451,
+            "start": 5574.068,
+            "end": 5577.028,
+            "text": "You are so infuriating."
+          },
+          {
+            "index": 1452,
+            "start": 5599.093,
+            "end": 5600.844,
+            "text": "- Hey, there he is. - Hey, hey, hey."
+          },
+          {
+            "index": 1453,
+            "start": 5601.637,
+            "end": 5603.471,
+            "text": "KEATING: Shh. Boys."
+          },
+          {
+            "index": 1454,
+            "start": 5610.563,
+            "end": 5614.816,
+            "text": "Either I mistake your shape or making quite,"
+          },
+          {
+            "index": 1455,
+            "start": 5614.984,
+            "end": 5619.07,
+            "text": "Or else you are that shrewd and knavish sprite"
+          },
+          {
+            "index": 1456,
+            "start": 5619.238,
+            "end": 5620.488,
+            "text": "Called Robin Goodfellow."
+          },
+          {
+            "index": 1457,
+            "start": 5620.656,
+            "end": 5624.451,
+            "text": "Thou speak'st aright; I am that merry wanderer of the night."
+          },
+          {
+            "index": 1458,
+            "start": 5624.619,
+            "end": 5627.37,
+            "text": "I jest to Oberon and make him smile"
+          },
+          {
+            "index": 1459,
+            "start": 5627.538,
+            "end": 5631.207,
+            "text": "When I a fat and bean-fed horse, pbbt, beguile,"
+          },
+          {
+            "index": 1460,
+            "start": 5631.417,
+            "end": 5634.377,
+            "text": "Neighing in likeness of a filly foal."
+          },
+          {
+            "index": 1461,
+            "start": 5634.587,
+            "end": 5639.883,
+            "text": "Sometime lurk I in a gossip's bowl, In very likeness of a roasted crab,"
+          },
+          {
+            "index": 1462,
+            "start": 5640.051,
+            "end": 5642.844,
+            "text": "And when she drink, against her lips I bob"
+          },
+          {
+            "index": 1463,
+            "start": 5643.012,
+            "end": 5645.597,
+            "text": "And on her wither'd dewlap pour the ale."
+          },
+          {
+            "index": 1464,
+            "start": 5645.806,
+            "end": 5647.766,
+            "text": "He's good. He's really good."
+          },
+          {
+            "index": 1465,
+            "start": 5648.643,
+            "end": 5651.478,
+            "text": "Sometime for three-foot stool mistaketh me;"
+          },
+          {
+            "index": 1466,
+            "start": 5651.646,
+            "end": 5654.272,
+            "text": "Then slip I from her bum, down topples she,"
+          },
+          {
+            "index": 1467,
+            "start": 5654.44,
+            "end": 5657.067,
+            "text": "And 'tailor' cries, and falls into a cough;"
+          },
+          {
+            "index": 1468,
+            "start": 5657.234,
+            "end": 5660.111,
+            "text": "And then the whole quire hold their hips and laugh,"
+          },
+          {
+            "index": 1469,
+            "start": 5660.279,
+            "end": 5664.658,
+            "text": "And waxen in their mirth and neeze and swear"
+          },
+          {
+            "index": 1470,
+            "start": 5664.867,
+            "end": 5667.911,
+            "text": "A merrier hour was never wasted there."
+          },
+          {
+            "index": 1471,
+            "start": 5668.454,
+            "end": 5671.331,
+            "text": "But, room, fairy! Here comes Oberon."
+          }
+        ]
+      }
     }
   ]
 }
