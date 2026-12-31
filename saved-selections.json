@@ -266758,6 +266758,158 @@
           }
         ]
       }
+    },
+    {
+      "id": "6f631f5b-c378-4c19-a9eb-84b99c485824",
+      "createdAt": "2026-12-31T21:23:12.191748Z",
+      "videoName": "Dead.Poets.Society.1989.1080p.BDRip1080p.mkv",
+      "audioTrackName": "Original",
+      "selection": {
+        "rawText": "virtuous",
+        "startOffset": 46,
+        "endOffset": 54,
+        "cueIndex": 1480,
+        "cueStart": 5697.817,
+        "cueEnd": 5701.778,
+        "cueText": "Such separation as may well be said Becomes a virtuous bachelor and a maid,"
+      },
+      "bottomSubPath": "movies\/dead-poets-society-1989\/subtitles\/09-eng.vtt",
+      "capturedAt": {
+        "playbackTime": 5700.909,
+        "bottomCueIndex": 1480,
+        "topCueIndex": -1
+      },
+      "selectedText": "virtuous",
+      "context": {
+        "bottom": [
+          {
+            "index": 1470,
+            "start": 5664.867,
+            "end": 5667.911,
+            "text": "A merrier hour was never wasted there."
+          },
+          {
+            "index": 1471,
+            "start": 5668.454,
+            "end": 5671.331,
+            "text": "But, room, fairy! Here comes Oberon."
+          },
+          {
+            "index": 1472,
+            "start": 5671.499,
+            "end": 5674.542,
+            "text": "And here my mistress. Would that he were gone!"
+          },
+          {
+            "index": 1473,
+            "start": 5678.798,
+            "end": 5681.549,
+            "text": "LYSANDER: Then by your side no bed-room me deny;"
+          },
+          {
+            "index": 1474,
+            "start": 5681.759,
+            "end": 5684.636,
+            "text": "For lying so, Hermia, I do not lie."
+          },
+          {
+            "index": 1475,
+            "start": 5684.845,
+            "end": 5687.472,
+            "text": "HERMIA: Lysander riddles very prettily:"
+          },
+          {
+            "index": 1476,
+            "start": 5687.64,
+            "end": 5689.391,
+            "text": "Now much beshrew my manners and my pride,"
+          },
+          {
+            "index": 1477,
+            "start": 5689.558,
+            "end": 5692.102,
+            "text": "If Hermia meant to say Lysander lied."
+          },
+          {
+            "index": 1478,
+            "start": 5692.269,
+            "end": 5695.105,
+            "text": "But, gentle friend, for love and courtesy"
+          },
+          {
+            "index": 1479,
+            "start": 5695.272,
+            "end": 5697.649,
+            "text": "Lie further off; in human modesty,"
+          },
+          {
+            "index": 1480,
+            "start": 5697.817,
+            "end": 5701.778,
+            "text": "Such separation as may well be said Becomes a virtuous bachelor and a maid,"
+          },
+          {
+            "index": 1481,
+            "start": 5701.987,
+            "end": 5703.78,
+            "text": "and, good night, sweet friend:"
+          },
+          {
+            "index": 1482,
+            "start": 5703.948,
+            "end": 5706.157,
+            "text": "Thy love ne'er alter till thy sweet life end!"
+          },
+          {
+            "index": 1483,
+            "start": 5706.325,
+            "end": 5710.078,
+            "text": "LYSANDER: Amen, amen, to that fair prayer, say I;"
+          },
+          {
+            "index": 1484,
+            "start": 5710.246,
+            "end": 5712.372,
+            "text": "WOMAN: Neil. That's your cue, Neil."
+          },
+          {
+            "index": 1485,
+            "start": 5712.54,
+            "end": 5715.667,
+            "text": "Come on, Neil. Here's your crown. Let's go."
+          },
+          {
+            "index": 1486,
+            "start": 5781.65,
+            "end": 5784.11,
+            "text": "If we shadows have offended,"
+          },
+          {
+            "index": 1487,
+            "start": 5785.905,
+            "end": 5788.323,
+            "text": "Think but this, and all is mended,"
+          },
+          {
+            "index": 1488,
+            "start": 5788.491,
+            "end": 5792.118,
+            "text": "That you have but slumber'd here While these visions did appear."
+          },
+          {
+            "index": 1489,
+            "start": 5792.912,
+            "end": 5796.498,
+            "text": "And this weak and idle theme, No more yielding but a dream,"
+          },
+          {
+            "index": 1490,
+            "start": 5797.792,
+            "end": 5803.713,
+            "text": "Gentles, do not reprehend: If you pardon, we will mend:"
+          }
+        ]
+      }
     }
   ]
 }
